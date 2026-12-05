@@ -1,0 +1,91 @@
+<misterromdescription>
+    <name>Mutant Night (Japan)</name>
+    <region>Japan</region>
+    <homebrew>no</homebrew>
+    <bootleg>no</bootleg>
+    <version></version>
+    <alternative></alternative>
+    <platform></platform>
+    <series>Mutant Night</series>
+    <year>1987</year>
+    <manufacturer>UPL (Kawakus license)</manufacturer>
+    <category>Platform</category>
+
+    <setname>mnightj</setname>
+    <parent>mnight</parent>
+    <mameversion>0289</mameversion>
+    <rbf>UPLFramebuffer</rbf>
+    <about></about>
+
+    <resolution>15kHz</resolution>
+    <rotation>horizontal</rotation>
+    <flip>yes</flip>
+
+    <players>2 (alternating)</players>
+    <joystick>8-way</joystick>
+    <special_controls></special_controls>
+    <num_buttons>2</num_buttons>
+    <buttons names="Attack,Jump,-,-,Coin,Start 1P,Start 2P,Pause,-,-,-" default="A,B,Select,Start,R,L"/>
+
+    <switches default="CF,FF">
+        <dip name="Flip Screen" bits="0" ids="Off,On" values="1,0"/>
+        <dip name="Bonus Life" bits="1" ids="30k and every 50k,50k and every 80k" values="1,0"/>
+        <dip name="Difficulty" bits="2" ids="Normal,Difficult" values="1,0"/>
+        <dip name="Infinite Lives" bits="3" ids="Off,On" values="1,0"/>
+        <dip name="Cabinet" bits="4" ids="Upright,Cocktail"/>
+        <dip name="Demo Sounds" bits="5" ids="Off,On" values="1,0"/>
+        <dip name="Lives" bits="6,7" ids="2,3,4,5" values="2,3,1,0"/>
+        <dip name="Service Mode" bits="8" ids="Off,On" values="1,0"/>
+        <dip name="Coinage" bits="13,15" ids="5C/1C,4C/1C,3C/1C,2C/1C,1C/1C,1C/2C,1C/3C,1C/4C" values="0,1,2,3,7,6,5,4"/>
+    </switches>
+
+    <!-- Index 0: ROM -->
+    <rom index="0" md5="none" zip="mnightj.zip|mnight.zip">
+        <part crc="56678d14" name="1.j19"/>
+        <part crc="2a73f88e" name="2.j17"/>
+        <part crc="c5e42bb4" name="3.j16"/>
+        <part crc="df6a4f7a" name="4.j14"/>
+        <part crc="9c391d1b" name="5.j12"/>
+        <part repeat="0x20000">00</part>
+        <part crc="a0782a31" name="6.j7" offset="0x0" length="0xC000"/>
+    </rom>
+
+    <!-- Index 2: ROM -->
+    <rom index="2" md5="none" zip="mnightj.zip|mnight.zip">
+        <part crc="37b8221f" name="13.b10"/>
+        <part repeat="0x38000">00</part>
+        <part crc="4883059c" name="9.e11"/>
+        <part crc="02b91445" name="8.e12"/>
+        <part crc="9f08d160" name="7.e14"/>
+        <part repeat="0x10000">00</part>
+        <part crc="4d37e0f4" name="12.b20"/>
+        <part crc="b22cbbd3" name="11.b22"/>
+        <part crc="65714070" name="10.b23"/>
+    </rom>
+
+    <!-- Index 1: Config -->
+    <rom index="1">
+        <part>
+            00 00 00 00 FF FF FF CF FF FF 80 80 80 00 01 80
+            13 14 00 00 16 00 11 12 04 03 02 01 05 06 00 00
+            0C 0B 0A 09 0D 0E 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            07
+        </part>
+    </rom>
+
+    <!-- Index 3: Hiscore -->
+    <rom index="3" md5="none">
+        <part>
+            14 CE FE 00 00 FF 00 02 00 02 00 01 11 11 00 00
+            00 00 C0 99 00 41 00 20
+            00 00 C0 E6 00 03 00 00
+        </part>
+    </rom>
+    <!-- Index 4: NVRAM -->
+    <rom index="4"></rom>
+    <nvram index="4" size="68"></nvram>
+
+    <remark>Mutant Night (Japan) (UPL (Kawakus License))</remark>
+    <mratimestamp>20261030000000</mratimestamp>
+</misterromdescription>

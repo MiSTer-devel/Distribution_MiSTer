@@ -1,0 +1,83 @@
+<misterromdescription>
+    <name>Nova 2001 (US)</name>
+    <region>US</region>
+    <homebrew>no</homebrew>
+    <bootleg>no</bootleg>
+    <version></version>
+    <alternative></alternative>
+    <platform></platform>
+    <series>Nova 2001</series>
+    <year>1983</year>
+    <manufacturer>UPL (Universal license)</manufacturer>
+    <category>Shooter</category>
+
+    <setname>nova2001u</setname>
+    <parent>nova2001</parent>
+    <mameversion>0289</mameversion>
+    <rbf>UPLFramebuffer</rbf>
+    <about></about>
+
+    <resolution>15kHz</resolution>
+    <rotation>horizontal</rotation>
+    <flip>yes</flip>
+
+    <players>2 (alternating)</players>
+    <joystick>8-way</joystick>
+    <special_controls></special_controls>
+    <num_buttons>2</num_buttons>
+    <buttons names="Fire,Game Pause,-,-,Coin,Start 1P,Start 2P,Pause,-,-,-" default="A,B,Select,Start,R,L"/>
+
+    <switches default="FE,F8">
+        <dip name="Cabinet" bits="0" ids="Upright,Cocktail"/>
+        <dip name="Lives" bits="1" ids="3,4" values="1,0"/>
+        <dip name="1st Bonus Life" bits="2" ids="20K,30K" values="1,0"/>
+        <dip name="Extra Bonus Life" bits="3,4" ids="60K,70K,90K,None" values="3,2,1,0"/>
+        <dip name="Coinage" bits="5,6" ids="2C/1C,2C/2C,1C/1C,1C/2C" values="2,0,3,1"/>
+        <dip name="Free Play" bits="7" ids="Off,On" values="1,0"/>
+        <dip name="Difficulty" bits="8,9" ids="Easy,Medium,Hard,Hardest" values="0,3,2,1"/>
+        <dip name="Demo Sounds" bits="10" ids="Off,On" values="1,0"/>
+        <dip name="High Score Names" bits="11" ids="3 Letters,8 Letters"/>
+        <dip name="Service Mode" bits="15" ids="Off,On" values="1,0"/>
+    </switches>
+
+    <!-- Index 0: ROM -->
+    <rom index="0" md5="none" zip="nova2001u.zip|nova2001.zip">
+        <part crc="b79461bd" name="nova2001.1"/>
+        <part crc="fab87144" name="nova2001.2"/>
+        <part crc="b2849038" name="3.6f"/>
+        <part crc="6b5bb12d" name="4.6g" offset="0x0" length="0x1000"/>
+        <part crc="6b5bb12d" name="4.6g" offset="0x0" length="0x1000"/>
+        <part crc="8ea576e8" name="nova2001.5"/>
+        <part crc="0c61656c" name="nova2001.6"/>
+        <part crc="9ebd8806" name="7.12n"/>
+        <part crc="d1b18389" name="8.12l"/>
+        <part repeat="0x59000">00</part>
+        <part crc="a2fac5cd" name="nova2001.clr"/>
+    </rom>
+
+    <!-- Index 1: Config -->
+    <rom index="1">
+        <part>
+            01 04 00 00 FF FF FF FE F8 FF 80 80 80 00 01 80
+            01 02 03 04 00 00 06 05 09 0A 0B 0C 00 00 0E 0D
+            11 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            12
+        </part>
+    </rom>
+
+    <!-- Index 3: Hiscore -->
+    <rom index="3" md5="none">
+        <part>
+            14 CE FE 00 00 FF 00 02 00 02 00 01 11 11 00 00
+            00 00 A0 AC 00 07 22 14
+            00 00 E0 7D 00 37 00 20
+        </part>
+    </rom>
+    <!-- Index 4: NVRAM -->
+    <rom index="4"></rom>
+    <nvram index="4" size="62"></nvram>
+
+    <remark>Nova 2001 (US) (UPL (Universal License))</remark>
+    <mratimestamp>20261030000000</mratimestamp>
+</misterromdescription>

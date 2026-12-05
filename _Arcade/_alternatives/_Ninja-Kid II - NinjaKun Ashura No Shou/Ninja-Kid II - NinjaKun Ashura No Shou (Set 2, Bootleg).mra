@@ -1,0 +1,94 @@
+<misterromdescription>
+    <name>Ninja-Kid II / NinjaKun Ashura No Shou (Set 2, Bootleg?)</name>
+    <region>World</region>
+    <homebrew>no</homebrew>
+    <bootleg>no</bootleg>
+    <version></version>
+    <alternative></alternative>
+    <platform></platform>
+    <series>Ninja-Kid II</series>
+    <year>1987</year>
+    <manufacturer>UPL</manufacturer>
+    <category>Platform</category>
+
+    <setname>ninjakd2a</setname>
+    <parent>ninjakd2</parent>
+    <mameversion>0289</mameversion>
+    <rbf>UPLFramebuffer</rbf>
+    <about></about>
+
+    <resolution>15kHz</resolution>
+    <rotation>horizontal</rotation>
+    <flip>yes</flip>
+
+    <players>2 (alternating)</players>
+    <joystick>8-way</joystick>
+    <special_controls></special_controls>
+    <num_buttons>2</num_buttons>
+    <buttons names="Attack,Jump,-,-,Coin,Start 1P,Start 2P,Pause,-,-,-" default="A,B,Select,Start,R,L"/>
+
+    <switches default="6F,FD">
+        <dip name="Flip Screen" bits="0" ids="Off,On" values="1,0"/>
+        <dip name="Bonus Life" bits="1,2" ids="20000 and every 50000,30000 and every 50000,50000 and every 50000,None" values="2,3,1,0"/>
+        <dip name="Allow Continue" bits="3" ids="No,Yes"/>
+        <dip name="Demo Sounds" bits="4" ids="Off,On" values="1,0"/>
+        <dip name="Difficulty" bits="5" ids="Normal,Hard" values="1,0"/>
+        <dip name="Lives" bits="6" ids="3,4" values="1,0"/>
+        <dip name="Language" bits="7" ids="English,Japanese"/>
+        <dip name="Service Mode" bits="8" ids="Off,On" values="1,0"/>
+        <dip name="Cabinet" bits="9" ids="Upright,Cocktail"/>
+        <dip name="Credit Service" bits="10" ids="Off,On"/>
+        <dip name="Coin B" bits="11,12" ids="2 Coins/1 Credit; 6/4,1 Coin/1 Credit; 3/4,1 Coin/2 Credits; 2/6; 3/10,1 Coin/3 Credits; 3/12,2C/1C,1C/1C,1C/2C,1C/3C" values="0,3,2,1,0,3,2,1"/>
+        <dip name="Coin A" bits="13,15" ids="5 Coins/1 Credit; 15/4,4 Coins/1 Credit; 12/4,3 Coins/1 Credit; 9/4,2 Coins/1 Credit; 6/4,1 Coin/1 Credit; 3/4,1 Coin/2 Credits; 2/6; 3/10,1 Coin/3 Credits; 3/12,1C/4C,5C/1C,4C/1C,3C/1C,2C/1C,1C/1C,1C/2C,1C/3C,1C/4C" values="0,1,2,3,7,6,5,4,0,1,2,3,7,6,5,4"/>
+    </switches>
+
+    <!-- Index 0: ROM -->
+    <rom index="0" md5="none" zip="ninjakd2a.zip|ninjakd2.zip">
+        <part crc="e6adca65" name="1.3s"/>
+        <part crc="d9284bd1" name="2.3q"/>
+        <part crc="ad275654" name="3.3r"/>
+        <part crc="e7692a77" name="4.3p"/>
+        <part crc="960725fb" name="5.3m"/>
+        <part crc="7bfe6c9e" name="nk2_06.bin" offset="0x0" length="0x8000"/>
+        <part repeat="0x18000">00</part>
+        <part crc="7bfe6c9e" name="nk2_06.bin" offset="0x8000" length="0x8000"/>
+    </rom>
+
+    <!-- Index 2: ROM -->
+    <rom index="2" md5="none" zip="ninjakd2a.zip|ninjakd2.zip">
+        <part crc="db5657a9" name="12.5n"/>
+        <part crc="c1d2d170" name="9.6c"/>
+        <part repeat="0x28000">00</part>
+        <part crc="1b79c50a" name="8.6l"/>
+        <part crc="0be5cd13" name="7.6n"/>
+        <part repeat="0x20000">00</part>
+        <part crc="41a714b3" name="11.2n"/>
+        <part crc="c913c4ab" name="10.2r"/>
+    </rom>
+
+    <!-- Index 1: Config -->
+    <rom index="1">
+        <part>
+            00 00 00 00 FF FF FF 6F FD FF 80 80 80 00 01 80
+            13 14 00 00 16 00 11 12 04 03 02 01 05 06 00 00
+            0C 0B 0A 09 0D 0E 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            01
+        </part>
+    </rom>
+
+    <!-- Index 3: Hiscore -->
+    <rom index="3" md5="none">
+        <part>
+            01 7F CA 00 00 FF 00 02 00 02 00 01 11 11 00 00
+            00 00 E0 F4 00 03 00 00
+            00 00 E0 4E 00 64 31 20
+        </part>
+    </rom>
+    <!-- Index 4: NVRAM -->
+    <rom index="4"></rom>
+    <nvram index="4" size="103"></nvram>
+
+    <remark>Ninja-Kid II / NinjaKun Ashura No Shou (Set 2, Bootleg?) (UPL)</remark>
+    <mratimestamp>20261030000000</mratimestamp>
+</misterromdescription>

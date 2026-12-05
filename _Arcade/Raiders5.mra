@@ -1,0 +1,79 @@
+<misterromdescription>
+    <name>Raiders5</name>
+    <region>World</region>
+    <homebrew>no</homebrew>
+    <bootleg>no</bootleg>
+    <version></version>
+    <alternative></alternative>
+    <platform></platform>
+    <series>Raiders5</series>
+    <year>1985</year>
+    <manufacturer>UPL</manufacturer>
+    <category>Maze</category>
+
+    <setname>raiders5</setname>
+    <parent>raiders5</parent>
+    <mameversion>0289</mameversion>
+    <rbf>UPLFramebuffer</rbf>
+    <about></about>
+
+    <resolution>15kHz</resolution>
+    <rotation>horizontal</rotation>
+    <flip>yes</flip>
+
+    <players>2 (alternating)</players>
+    <joystick>4-way</joystick>
+    <special_controls></special_controls>
+    <num_buttons>1</num_buttons>
+    <buttons names="Fire,-,-,-,Coin,Start 1P,Start 2P,Pause,-,-,-" default="A,Select,Start,R,L"/>
+
+    <switches default="FF,FF,FE">
+        <dip name="Service Mode" bits="6" ids="Off,On" values="1,0"/>
+        <dip name="Coinage" bits="8,10" ids="4C/1C,3C/1C,4C/2C,2C/1C,3C/2C,2C/2C,1C/1C,1C/2C" values="4,5,0,6,1,2,7,3"/>
+        <dip name="High Score Names" bits="11" ids="3 Letters,8 Letters"/>
+        <dip name="Allow Continue" bits="12" ids="No,Yes"/>
+        <dip name="Free Play" bits="14" ids="Off,On" values="1,0"/>
+        <dip name="Unlimited Lives (If Free Play)" bits="15" ids="Off,On" values="1,0"/>
+        <dip name="Cabinet" bits="16" ids="Upright,Cocktail"/>
+        <dip name="Lives" bits="17,18" ids="2,3,4,5" values="0,3,2,1"/>
+        <dip name="1st Bonus" bits="19" ids="30000,40000" values="1,0"/>
+        <dip name="2nd Bonus" bits="20,21" ids="Every 50000,Every 70000,Every 90000,None" values="3,2,1,0"/>
+        <dip name="Exercise" bits="22" ids="Off,On"/>
+        <dip name="Difficulty" bits="23" ids="Normal,Hard" values="1,0"/>
+    </switches>
+
+    <!-- Index 0: ROM -->
+    <rom index="0" md5="none" zip="raiders5.zip">
+        <part crc="47cea11f" name="raiders5.1"/>
+        <part crc="eb2ff410" name="raiders5.2"/>
+        <part crc="30041d58" name="raiders3.11f"/>
+        <part crc="e441931c" name="raiders4.11g"/>
+        <part crc="c0895090" name="raiders5.11n"/>
+    </rom>
+
+    <!-- Index 1: Config -->
+    <rom index="1">
+        <part>
+            01 05 00 00 FF FF FF FE FF FF 80 00 01 02 80 80
+            03 04 02 01 05 13 00 00 0B 0C 0A 09 0D 14 00 11
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            17
+        </part>
+    </rom>
+
+    <!-- Index 3: Hiscore -->
+    <rom index="3" md5="none">
+        <part>
+            0B 18 0A 00 00 FF 00 02 00 02 00 01 11 11 00 00
+            00 00 E0 75 00 37 00 55
+            00 00 88 8C 00 07 22 10
+        </part>
+    </rom>
+    <!-- Index 4: NVRAM -->
+    <rom index="4"></rom>
+    <nvram index="4" size="62"></nvram>
+
+    <remark>Raiders5 (UPL)</remark>
+    <mratimestamp>20261030000000</mratimestamp>
+</misterromdescription>

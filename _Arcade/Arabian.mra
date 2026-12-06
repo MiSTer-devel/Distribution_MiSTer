@@ -1,0 +1,81 @@
+<misterromdescription>
+    <name>Arabian</name>
+    <region>World</region>
+    <homebrew>no</homebrew>
+    <bootleg>no</bootleg>
+    <version></version>
+    <alternative></alternative>
+    <platform></platform>
+    <series>Arabian</series>
+    <year>1983</year>
+    <manufacturer>Sun Electronics</manufacturer>
+    <category>Maze</category>
+
+    <setname>arabian</setname>
+    <parent>arabian</parent>
+    <mameversion>0289</mameversion>
+    <rbf>Arabian</rbf>
+    <about></about>
+
+    <resolution>15kHz</resolution>
+    <rotation>vertical (ccw)</rotation>
+    <flip>yes</flip>
+
+    <players>2 (alternating)</players>
+    <joystick>8-way</joystick>
+    <special_controls></special_controls>
+    <num_buttons>1</num_buttons>
+    <buttons names="Fire,-,-,-,Coin,Start 1P,Start 2P,Pause,-,-,-" default="A,Select,Start,R,L"/>
+
+    <switches default="00,06,FD">
+        <dip name="Service Mode" bits="2" ids="Off,On"/>
+        <dip name="Lives" bits="8" ids="3,5"/>
+        <dip name="Cabinet" bits="9" ids="Upright,Cocktail" values="1,0"/>
+        <dip name="Flip Screen" bits="10" ids="Off,On" values="1,0"/>
+        <dip name="Difficulty" bits="11" ids="Easy,Hard"/>
+        <dip name="Coinage" bits="12,15" ids="A 2/1 B 2/1,A 2/1 B 1/3,A 1/1 B 1/1,A 1/1 B 1/2,A 1/1 B 1/3,A 1/1 B 1/4,A 1/1 B 1/5,A 1/1 B 1/6,A 1/2 B 1/2,A 1/2 B 1/4,A 1/2 B 1/5,A 1/2 B 1/6,A 1/2 B 1/10,A 1/2 B 1/11,A 1/2 B 1/12,Free Play" values="1,2,0,3,4,5,6,7,8,9,10,14,11,12,13,15"/>
+        <dip name="Coin Counters" bits="16" ids="1,2" values="1,0"/>
+        <dip name="Demo Sounds" bits="17" ids="Off,On" values="1,0"/>
+        <dip name="Bonus Life" bits="18,19" ids="30k 70k 40k+,20k only,40k only,None" values="3,1,2,0"/>
+    </switches>
+
+    <!-- Index 1: Config -->
+    <rom index="1">
+        <part>
+            00 10 00 00 00 06 F1 F0 F0 F0 F0 FD 00 01 80 80
+            80 80 80 02 11 12 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 13 14 16 00 00 00 00 04 03 01 02
+            00 00 00 00 05 00 00 00 00 00 00 00 0C 0B 09 0A
+            00 00 00 00 0D 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00
+        </part>
+    </rom>
+
+    <!-- Index 0: ROM -->
+    <rom index="0" md5="none" zip="arabian.zip">
+        <part crc="5e1c98b8" name="ic1rev2.87"/>
+        <part crc="092f587e" name="ic2rev2.88"/>
+        <part crc="15145f23" name="ic3rev2.89"/>
+        <part crc="32b77b44" name="ic4rev2.90"/>
+        <part crc="c4637822" name="tvg-91.ic84"/>
+        <part crc="f7c6866d" name="tvg-92.ic85"/>
+        <part crc="71acd48d" name="tvg-93.ic86"/>
+        <part crc="82160b9a" name="tvg-94.ic87"/>
+        <part crc="8869611e" name="sun-8212.ic3"/>
+    </rom>
+
+    <!-- Index 3: Hiscore -->
+    <rom index="3" md5="none">
+        <part>
+            00 55 50 00 00 FF 00 02 00 02 00 01 11 11 00 00
+            00 00 D3 84 00 3C 00 00
+            00 00 D3 BD 00 01 01 01
+        </part>
+    </rom>
+    <!-- Index 4: NVRAM -->
+    <rom index="4"></rom>
+    <nvram index="4" size="61"></nvram>
+
+    <remark>Arabian (Sun Electronics)</remark>
+    <mratimestamp>20261030000000</mratimestamp>
+</misterromdescription>

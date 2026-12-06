@@ -1,0 +1,109 @@
+<misterromdescription>
+    <name>Atomic Robo-Kid (Japan, Type-2, Set 2)</name>
+    <region>Japan</region>
+    <homebrew>no</homebrew>
+    <bootleg>no</bootleg>
+    <version></version>
+    <alternative></alternative>
+    <platform></platform>
+    <series>Atomic Robo-Kid</series>
+    <year>1988</year>
+    <manufacturer>UPL</manufacturer>
+    <category>Platform</category>
+
+    <setname>robokidj2</setname>
+    <parent>robokid</parent>
+    <mameversion>0289</mameversion>
+    <rbf>UPLFramebuffer</rbf>
+    <about></about>
+
+    <resolution>15kHz</resolution>
+    <rotation>horizontal</rotation>
+    <flip>yes</flip>
+
+    <players>2 (alternating)</players>
+    <joystick>8-way</joystick>
+    <special_controls></special_controls>
+    <num_buttons>2</num_buttons>
+    <buttons names="Attack,Jump,-,-,Coin,Start 1P,Start 2P,Pause,-,-,-" default="A,B,Select,Start,R,L"/>
+
+    <switches default="CF,FF">
+        <dip name="Flip Screen" bits="0" ids="Off,On" values="1,0"/>
+        <dip name="Difficulty" bits="2" ids="Normal,Hard" values="1,0"/>
+        <dip name="Free Play" bits="3" ids="Off,On" values="1,0"/>
+        <dip name="Cabinet" bits="4" ids="Upright,Cocktail"/>
+        <dip name="Demo Sounds" bits="5" ids="Off,On" values="1,0"/>
+        <dip name="Lives" bits="6,7" ids="2,3,4,5" values="2,3,1,0"/>
+        <dip name="Bonus Life" bits="1" ids="30000 and every 50000,50000 and every 80000" values="1,0"/>
+        <dip name="Service Mode" bits="8" ids="Off,On" values="1,0"/>
+        <dip name="Coinage" bits="13,15" ids="5C/1C,4C/1C,3C/1C,2C/1C,1C/1C,1C/2C,1C/3C,1C/4C" values="0,1,2,3,7,6,5,4"/>
+    </switches>
+
+    <!-- Index 0: ROM -->
+    <rom index="0" md5="none" zip="robokidj2.zip|robokid.zip">
+        <part crc="969fb951" name="1_rom29.18j" offset="0x0" length="0x8000"/>
+        <part crc="969fb951" name="1_rom29.18j" offset="0x0" length="0x10000"/>
+        <part crc="c0228b63" name="2_rom30.18k"/>
+        <part crc="05295ec3" name="robokid3.15k"/>
+        <part crc="3bc3977f" name="robokid4.12k"/>
+        <part crc="f490a2e9" name="robokid.k7" offset="0x0" length="0xC000"/>
+    </rom>
+
+    <!-- Index 2: ROM -->
+    <rom index="2" md5="none" zip="robokidj2.zip|robokid.zip">
+        <part crc="fac59c3f" name="robokid.b9"/>
+        <part repeat="0x38000">00</part>
+        <part crc="ba61f5ab" name="robokid.15f"/>
+        <part crc="d9b399ce" name="robokid.16f"/>
+        <part crc="afe432b9" name="robokid.17f"/>
+        <part crc="a0aa2a84" name="robokid.18f"/>
+        <part crc="02220421" name="robokid.19c"/>
+        <part crc="02d59bc2" name="robokid.20c"/>
+        <part crc="2fa29b99" name="robokid.17d"/>
+        <part crc="ae15ce02" name="robokid.18d"/>
+        <part crc="784b089e" name="robokid.19d"/>
+        <part crc="b0b395ed" name="robokid.20d"/>
+        <part crc="0f9071c6" name="robokid.19f"/>
+        <part repeat="0x10000">00</part>
+        <part crc="0ab45f94" name="robokid.12c"/>
+        <part crc="029bbd4a" name="robokid.14c"/>
+        <part crc="7de67ebb" name="robokid.15c"/>
+        <part crc="53c0e582" name="robokid.16c"/>
+        <part crc="0cae5a1e" name="robokid.17c"/>
+        <part crc="56ac7c8a" name="robokid.18c"/>
+        <part crc="cd632a4d" name="robokid.15d"/>
+        <part crc="18d92b2b" name="robokid.16d"/>
+        <part crc="e64d1c10" name="robokid.12a"/>
+        <part crc="8f9371e4" name="robokid.14a"/>
+        <part crc="469204e7" name="robokid.15a"/>
+        <part crc="4e340815" name="robokid.16a"/>
+        <part crc="f0863106" name="robokid.17a"/>
+        <part crc="fdff7441" name="robokid.18a"/>
+    </rom>
+
+    <!-- Index 1: Config -->
+    <rom index="1">
+        <part>
+            00 00 00 00 FF FF FF CF FF FF 80 80 80 00 01 80
+            13 14 00 00 16 00 11 12 04 03 02 01 05 06 00 00
+            0C 0B 0A 09 0D 0E 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            0B
+        </part>
+    </rom>
+
+    <!-- Index 3: Hiscore -->
+    <rom index="3" md5="none">
+        <part>
+            25 5C 06 00 00 FF 00 02 00 02 00 01 11 11 00 00
+            00 00 E0 A4 00 41 00 20
+            00 00 E0 F3 00 03 00 00
+        </part>
+    </rom>
+    <!-- Index 4: NVRAM -->
+    <rom index="4"></rom>
+    <nvram index="4" size="68"></nvram>
+
+    <remark>Atomic Robo-Kid (Japan, Type-2, Set 2) (UPL)</remark>
+    <mratimestamp>20261030000000</mratimestamp>
+</misterromdescription>

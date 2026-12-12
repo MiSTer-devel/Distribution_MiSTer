@@ -1,0 +1,89 @@
+<misterromdescription>
+    <name>Markham</name>
+    <region>World</region>
+    <homebrew>no</homebrew>
+    <bootleg>no</bootleg>
+    <version></version>
+    <alternative></alternative>
+    <platform></platform>
+    <series>Markham</series>
+    <year>1983</year>
+    <manufacturer>Sun Electronics</manufacturer>
+    <category>Shooter</category>
+
+    <setname>markham</setname>
+    <parent>markham</parent>
+    <mameversion>0289</mameversion>
+    <rbf>Kangaroo</rbf>
+    <about></about>
+
+    <resolution>15kHz</resolution>
+    <rotation>horizontal</rotation>
+    <flip>yes</flip>
+
+    <players>2 (alternating)</players>
+    <joystick>8-way</joystick>
+    <special_controls></special_controls>
+    <num_buttons>2</num_buttons>
+    <buttons names="Fire,Button 2,-,-,Coin,Start 1P,Start 2P,Pause,-,-,-" default="A,B,Select,Start,R,L"/>
+
+    <switches default="02,7E,00">
+        <dip name="Lives" bits="0" ids="3,5"/>
+        <dip name="Cabinet" bits="1" ids="Upright,Cocktail" values="1,0"/>
+        <dip name="Flip Screen" bits="2" ids="Off,On"/>
+        <dip name="Coin Chutes" bits="3" ids="Individual,Common"/>
+        <dip name="Coinage" bits="4,7" ids="1C 1C / 1C 1C,2C 1C / 2C 1C,2C 1C / 1C 3C,1C 1C / 1C 2C,1C 1C / 1C 3C,1C 1C / 1C 4C,1C 1C / 1C 5C,1C 1C / 1C 6C,1C 2C / 1C 2C,1C 2C / 1C 4C,1C 2C / 1C 5C,1C 2C / 1C 10C,1C 2C / 1C 11C,1C 2C / 1C 12C,1C 2C / 1C 6C,Free Play"/>
+        <dip name="Bonus Life" bits="8,9" ids="None,20000,20000; Every 50000,20000; Every 80000"/>
+        <dip name="Demo Sounds" bits="10" ids="Off,On"/>
+        <dip name="Freeze" bits="15" ids="Off,On"/>
+        <dip name="Service Mode" bits="20" ids="Off,On"/>
+    </switches>
+
+    <!-- Index 1: Config -->
+    <rom index="1">
+        <part>
+            01 00 00 00 02 7E 00 00 00 FF 00 01 80 80 02 80
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            04 03 01 02 05 06 00 00 0C 0B 09 0A 0D 0E 00 00
+            11 12 13 14 00 00 00 16 00 00 00 00 00 00 00 00
+        </part>
+    </rom>
+
+    <!-- Index 0: ROM -->
+    <rom index="0" md5="none" zip="markham.zip">
+        <part crc="59391637" name="tv3.9"/>
+        <part crc="1837bcce" name="tvg4.10"/>
+        <part crc="651da602" name="tvg5.11"/>
+        <part repeat="0x4000">00</part>
+        <part crc="c5299766" name="tvg1.5"/>
+        <part crc="b216300a" name="tvg2.6"/>
+        <part repeat="0x2000">00</part>
+        <part crc="ab933ae5" name="tvg6.84"/>
+        <part crc="ce8edda7" name="tvg7.85"/>
+        <part crc="74d1536a" name="tvg8.86"/>
+        <part repeat="0x6000">00</part>
+        <part crc="42168675" name="tvg9.87"/>
+        <part crc="fa9feb67" name="tvg10.88"/>
+        <part crc="71f3dd49" name="tvg11.89"/>
+        <part repeat="0x8800">00</part>
+        <part crc="89d09126" name="14-3.99"/>
+        <part crc="e1cafe6c" name="14-4.100"/>
+        <part crc="2d444fa6" name="14-5.101"/>
+        <part crc="3ad8306d" name="14-1.61"/>
+        <part crc="12a4f1ff" name="14-2.115"/>
+    </rom>
+
+    <!-- Index 3: Hiscore -->
+    <rom index="3" md5="none">
+        <part>
+            00 07 AD 00 00 FF 00 02 00 02 00 01 11 11 00 00
+            00 00 C0 C4 00 3C 2A 00
+        </part>
+    </rom>
+    <!-- Index 4: NVRAM -->
+    <rom index="4"></rom>
+    <nvram index="4" size="60"></nvram>
+
+    <remark>Markham (Sun Electronics)</remark>
+    <mratimestamp>20261030000000</mratimestamp>
+</misterromdescription>

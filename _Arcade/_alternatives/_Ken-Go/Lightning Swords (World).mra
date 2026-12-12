@@ -1,0 +1,95 @@
+<misterromdescription>
+    <name>Lightning Swords (World)</name>
+    <mameversion>0287</mameversion>
+    <setname>ltswords</setname>
+    <year>1991</year>
+    <manufacturer>Irem</manufacturer>
+    <category>Hack and Slash</category>
+    <rbf>IremM84</rbf>
+    <rotation>horizontal</rotation>
+
+    <joystick>8-way</joystick>
+    <num_buttons>2</num_buttons>
+    <buttons default="B,A,Start,Select,R,L" names="Button 1,Button 2,-,-,Start,Coin,Pause,SS,P2 Start"></buttons>
+    <switches default="40,00">
+        <dip bits="0,1" ids="3,2,4,5" name="Lives"></dip>
+        <dip bits="2,3" ids="Normal,Easy,Hard,Very Easy" name="Difficulty"></dip>
+        <dip bits="5" ids="Yes,No" name="Allow Continue"></dip>
+        <dip bits="6" ids="Off,On" name="Demo Sounds"></dip>
+        <dip bits="7" ids="Off,On" name="Service Mode"></dip>
+        <dip bits="8" ids="Off,On" name="Flip Screen"></dip>
+        <dip bits="11" ids="Mode 1,Mode 2" name="Coin Mode"></dip>
+        <dip bits="12,15" ids="1C/1C,2C/1C,3C/1C,4C/1C,5C/1C,6C/1C,1C/2C,1C/3C,1C/4C,1C/5C,1C/6C,2C/3C,3C/2C,4C/3C,2 Start/1 Continue,Free Play" name="Coinage (Mode 1)"></dip>
+    </switches>
+
+    <rom index="0" zip="ltswords.zip" md5="None">
+        <!-- board type: secure V35, M84, kengo_map -->
+        <part>35</part>
+
+        <!-- maincpu: 256K, loaded twice so the reset vector at FFFF0 reads its top (rtl/pal.sv) -->
+        <part>00 08 00 00</part>
+        <interleave output="16">
+            <part name="h0.ic55" crc="22f342b2" map="10"/>
+            <part name="l0.ic61" crc="0210d592" map="01"/>
+        </interleave>
+        <interleave output="16">
+            <part name="h0.ic55" crc="22f342b2" map="10"/>
+            <part name="l0.ic61" crc="0210d592" map="01"/>
+        </interleave>
+
+        <!-- sprites -->
+        <part>01 08 00 00</part>
+        <interleave output="32">
+            <part name="ken_m31.ic31" crc="e00b95a6" map="0001"/>
+            <part name="ken_m21.ic21" crc="d7722f87" map="0010"/>
+            <part name="ken_m32.ic32" crc="30a844c4" map="0100"/>
+            <part name="ken_m22.ic22" crc="a00dac85" map="1000"/>
+        </interleave>
+
+        <!-- tiles -->
+        <part>02 08 00 00</part>
+        <interleave output="32">
+            <part name="ken_m51.ic51" crc="1646cf4f" map="0001"/>
+            <part name="ken_m57.ic57" crc="a9f88d90" map="0010"/>
+            <part name="ken_m66.ic66" crc="e9d17645" map="0100"/>
+            <part name="ken_m64.ic64" crc="df46709b" map="1000"/>
+        </interleave>
+
+        <!-- V35 opcode table (MAME gunforce_decryption_table) -->
+        <part>04 00 01 00</part>
+        <part>
+            ff 90 90 2c 90 90 43 88 90 13 0a bd ba 60 ea 90
+            90 90 f2 29 b3 22 90 0c a9 5f 9d 07 90 90 0b bb
+            8a 90 90 90 3a 3c 5a 38 99 90 f8 89 90 91 90 55
+            ac 40 73 90 59 90 fc 90 50 fa 90 25 90 34 47 b7
+            90 90 90 49 90 0f 8b 05 c3 a5 bf 83 86 c5 90 90
+            08 77 24 b4 90 92 90 3b 5e b6 80 0d 2e ab e7 90
+            48 90 ad c0 90 1b c6 a3 04 90 90 90 16 b0 7d 98
+            87 46 8c 90 90 fe 90 cf 90 68 84 90 d2 90 18 51
+            76 a4 36 52 fb 90 b9 90 90 b1 1c 21 e6 b5 17 27
+            3d 45 be ae 90 4a 0e e5 90 58 1f 61 f3 02 90 e8
+            90 90 90 f7 56 96 aa bc 4f 90 90 79 d0 90 2a 12
+            4e b8 90 41 90 90 d3 90 2d 33 f6 90 90 14 90 32
+            5d a8 53 26 2b 20 81 75 7f 3e 90 90 00 93 90 b2
+            57 90 a0 90 39 90 90 72 90 01 42 74 9c 1e 90 5b
+            90 f9 90 2f 85 90 eb a2 90 e2 11 90 4b 7e 90 78
+            90 90 09 a1 03 90 23 c1 8e e9 d1 7c 90 90 c7 06
+        </part>
+
+        <!-- samples -->
+        <part>05 02 00 00</part>
+        <part name="ken_m14.ic14" crc="6651e9b7"/>
+
+        <!-- sound cpu -->
+        <part>08 01 00 00</part>
+        <part name="ken_d-sp-.ic17" crc="233ca1cf"/>
+    </rom>
+    <!-- hiscore.dat (MAME): one 130 byte table, start/end check values 10/20 -->
+    <rom index="3" md5="none">
+        <part>
+            0F 00 00 00 0F FF 00 01 00 0F 00 01 00 01 0F 00
+            00 0e 09 f2 82 10 20 00
+        </part>
+    </rom>
+    <nvram index="4" size="130"></nvram>
+</misterromdescription>

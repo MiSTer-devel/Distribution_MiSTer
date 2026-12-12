@@ -1,0 +1,75 @@
+<misterromdescription>
+    <name>Dog Fight (Orca, Prototype)</name>
+    <region>World</region>
+    <homebrew>no</homebrew>
+    <bootleg>no</bootleg>
+    <version></version>
+    <alternative></alternative>
+    <platform></platform>
+    <series>Dog Fight</series>
+    <year>1983</year>
+    <manufacturer>Orca</manufacturer>
+    <category>Shooter</category>
+
+    <setname>dogfightp</setname>
+    <parent>dogfight</parent>
+    <mameversion>0289</mameversion>
+    <rbf>Vastar</rbf>
+    <about></about>
+
+    <resolution>15kHz</resolution>
+    <rotation>vertical (ccw)</rotation>
+    <flip>yes</flip>
+
+    <players>2 (alternating)</players>
+    <joystick>8-way</joystick>
+    <special_controls></special_controls>
+    <num_buttons>2</num_buttons>
+    <buttons names="Fire,Bomb,-,-,Coin,Start 1P,Start 2P,Pause,-,-,-" default="A,B,Select,Start,R,L"/>
+
+    <switches default="BF,FF">
+        <dip name="Lives" bits="0,1" ids="3,4,5,6" values="3,2,1,0"/>
+        <dip name="Unknown" bits="2" ids="Off,On"/>
+        <dip name="Show Author Credits" bits="3" ids="No,Yes" values="1,0"/>
+        <dip name="Slow Motion (Cheat)" bits="4" ids="Off,On" values="1,0"/>
+        <dip name="Bonus Life" bits="5" ids="20000 50000,40000 70000" values="1,0"/>
+        <dip name="Cabinet" bits="6" ids="Upright,Cocktail"/>
+        <dip name="Freeze" bits="7" ids="Off,On" values="1,0"/>
+        <dip name="Coin A" bits="8,10" ids="2C/1C,3C/2C,1C/1C,1C/2C,1C/3C,1C/4C,1C/6C,Free Play" values="2,1,7,6,5,4,3,0"/>
+        <dip name="Coin B" bits="11,13" ids="5C/1C,4C/1C,3C/1C,2C/1C,1C/1C,3C/4C,1C/2C,1C/3C" values="0,1,2,3,7,4,6,5"/>
+        <dip name="Unknown" bits="14" ids="Off,On"/>
+        <dip name="Unknown" bits="15" ids="Off,On"/>
+    </switches>
+
+    <!-- Index 1: Config -->
+    <rom index="1">
+        <part>
+            02 10 00 00 00 00 00 BF FF FF 80 80 80 00 01 80
+            03 04 01 02 05 06 00 00 0B 0C 09 0A 0D 0E 00 00
+            11 12 17 13 14 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+        </part>
+    </rom>
+
+    <!-- Index 0: ROM -->
+    <rom index="0" md5="none" zip="dogfightp.zip|dogfight.zip">
+        <part crc="03f21fc8" name="1.4f"/>
+        <part crc="5f93c5fc" name="4.4k"/>
+        <part crc="1739b24e" name="2.4h"/>
+        <part crc="8f3fda8d" name="5.4l"/>
+        <part crc="5bdf8ddc" name="3.4j"/>
+        <part crc="7c445c30" name="6.4n"/>
+        <part repeat="0x2000">00</part>
+        <part crc="61c14b5d" name="7.2f"/>
+        <part repeat="0x1000">00</part>
+        <part crc="c62f2ea1" name="8.4r" offset="0x0" length="0x800"/>
+        <part crc="ffe05fee" name="9.7m"/>
+        <part crc="2cb51793" name="10.7p"/>
+        <part repeat="0x7C00">00</part>
+        <part crc="aa839a24" name="blue.2a.82s123"/>
+        <part crc="596ae457" name="pink.2b.82s123"/>
+    </rom>
+
+    <remark>Dog Fight (Orca, Prototype)</remark>
+    <mratimestamp>20261211000000</mratimestamp>
+</misterromdescription>

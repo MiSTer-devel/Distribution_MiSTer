@@ -1,0 +1,73 @@
+<misterromdescription>
+    <name>Dog Fight</name>
+    <region>World</region>
+    <homebrew>no</homebrew>
+    <bootleg>no</bootleg>
+    <version></version>
+    <alternative></alternative>
+    <platform></platform>
+    <series>Dog Fight</series>
+    <year>1983</year>
+    <manufacturer>Orca / Thunderbolt</manufacturer>
+    <category>Shooter</category>
+
+    <setname>dogfight</setname>
+    <parent>dogfight</parent>
+    <mameversion>0289</mameversion>
+    <rbf>Vastar</rbf>
+    <about></about>
+
+    <resolution>15kHz</resolution>
+    <rotation>vertical (ccw)</rotation>
+    <flip>yes</flip>
+
+    <players>2 (alternating)</players>
+    <joystick>8-way</joystick>
+    <special_controls></special_controls>
+    <num_buttons>1</num_buttons>
+    <buttons names="Fire,-,-,-,Coin,Start 1P,Start 2P,Pause,-,-,-" default="A,Select,Start,R,L"/>
+
+    <switches default="00,40">
+        <dip name="Coin B" bits="0,2" ids="2C/1C,3C/2C,1C/1C,1C/2C,1C/3C,1C/4C,1C/6C,Free Play" values="5,6,0,1,2,3,4,7"/>
+        <dip name="Coin A" bits="3,5" ids="5C/1C,4C/1C,3C/1C,2C/1C,1C/1C,3C/4C,1C/2C,1C/3C" values="7,6,5,4,0,3,1,2"/>
+        <dip name="Unknown" bits="6" ids="Off,On"/>
+        <dip name="Unknown" bits="7" ids="Off,On"/>
+        <dip name="Lives" bits="8,9" ids="3,4,5,6"/>
+        <dip name="Unused" bits="10" ids="Off,On"/>
+        <dip name="Unused" bits="11" ids="Off,On"/>
+        <dip name="Invulnerability (Cheat)" bits="12" ids="Off,On"/>
+        <dip name="Bonus Life" bits="13" ids="20000 50000,40000 70000"/>
+        <dip name="Cabinet" bits="14" ids="Upright,Cocktail" values="1,0"/>
+        <dip name="Freeze" bits="15" ids="Off,On"/>
+    </switches>
+
+    <!-- Index 1: Config -->
+    <rom index="1">
+        <part>
+            06 10 00 00 00 00 00 40 FF FF 80 80 00 01 80 80
+            13 14 0C 0B 00 00 00 00 12 11 17 04 00 0D 05 03
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+        </part>
+    </rom>
+
+    <!-- Index 0: ROM -->
+    <rom index="0" md5="none" zip="dogfight.zip">
+        <part crc="ad24b28b" name="df-2.4f"/>
+        <part crc="cd172707" name="df-3.4h"/>
+        <part crc="874dc6bf" name="df-5.4n"/>
+        <part crc="d8aa3d6d" name="df-4.4m"/>
+        <part repeat="0x2000">00</part>
+        <part crc="dcbb1c5b" name="df-1.4n"/>
+        <part repeat="0x1000">00</part>
+        <part crc="3059b515" name="df-6.3s"/>
+        <part crc="ffe05fee" name="df-7.7n"/>
+        <part crc="2cb51793" name="df-8.7r"/>
+        <part repeat="0x7C00">00</part>
+        <part crc="69a35aa5" name="mmi6331.2a"/>
+        <part crc="596ae457" name="mmi6331.2b"/>
+    </rom>
+
+    <remark>Dog Fight (Thunderbolt) (Orca / Thunderbolt)</remark>
+    <mratimestamp>20261211000000</mratimestamp>
+</misterromdescription>

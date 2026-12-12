@@ -1,0 +1,66 @@
+<misterromdescription>
+    <name>Zodiack</name>
+    <region>World</region>
+    <homebrew>no</homebrew>
+    <bootleg>no</bootleg>
+    <version></version>
+    <alternative></alternative>
+    <platform></platform>
+    <series>Zodiack</series>
+    <year>1983</year>
+    <manufacturer>Orca (Esco Trading Co., Inc. license)</manufacturer>
+    <category>Shooter</category>
+
+    <setname>zodiack</setname>
+    <parent>zodiack</parent>
+    <mameversion>0289</mameversion>
+    <rbf>Vastar</rbf>
+    <about></about>
+
+    <resolution>15kHz</resolution>
+    <rotation>vertical (ccw)</rotation>
+    <flip>yes</flip>
+
+    <players>2 (alternating)</players>
+    <joystick>8-way</joystick>
+    <special_controls></special_controls>
+    <num_buttons>1</num_buttons>
+    <buttons names="Fire,-,-,-,Coin,Start 1P,Start 2P,Pause,-,-,-" default="A,Select,Start,R,L"/>
+
+    <switches default="00,40">
+        <dip name="Lives" bits="8,9" ids="3,4,5,6"/>
+        <dip name="Coinage" bits="10,12" ids="2C/1C,2 Coins/1 Credit  3 Coins/2 Credits,1C/1C,1C/2C,1C/3C,1C/4C,1C/6C,Free Play" values="5,6,0,1,2,3,4,7"/>
+        <dip name="Bonus Life" bits="13" ids="20000 50000,40000 70000"/>
+        <dip name="Cabinet" bits="14" ids="Upright,Cocktail" values="1,0"/>
+        <dip name="Unknown" bits="15" ids="Off,On"/>
+    </switches>
+
+    <!-- Index 1: Config -->
+    <rom index="1">
+        <part>
+            06 10 00 00 00 00 00 40 FF FF 80 80 80 01 80 80
+            13 14 0C 0B 09 02 0A 00 00 11 00 04 01 0D 05 03
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+        </part>
+    </rom>
+
+    <!-- Index 0: ROM -->
+    <rom index="0" md5="none" zip="zodiack.zip">
+        <part crc="a2125e99" name="ovg30c.2"/>
+        <part crc="aee2b77f" name="ovg30c.3"/>
+        <part crc="1debb278" name="ovg30c.6"/>
+        <part repeat="0x3800">00</part>
+        <part crc="2d3c3baf" name="ovg20c.1"/>
+        <part repeat="0x1000">00</part>
+        <part crc="ed9d3be7" name="ovg40c.7"/>
+        <part crc="88269c94" name="orca40c.8"/>
+        <part crc="a3bd40c9" name="orca40c.9"/>
+        <part repeat="0x7C00">00</part>
+        <part crc="703821b8" name="ovg40c.2a"/>
+        <part crc="21f77ec7" name="ovg40c.2b"/>
+    </rom>
+
+    <remark>Zodiack (Orca (Esco Trading Co., Inc. License))</remark>
+    <mratimestamp>20261211000000</mratimestamp>
+</misterromdescription>

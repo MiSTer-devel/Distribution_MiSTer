@@ -1,0 +1,86 @@
+<misterromdescription>
+    <name>Omega Fighter (Set 2)</name>
+    <region>World</region>
+    <homebrew>no</homebrew>
+    <bootleg>no</bootleg>
+    <version></version>
+    <alternative></alternative>
+    <platform></platform>
+    <series>Omega Fighter</series>
+    <year>1989</year>
+    <manufacturer>UPL</manufacturer>
+    <category>Shooter</category>
+
+    <setname>omegafa</setname>
+    <parent>omegaf</parent>
+    <mameversion>0289</mameversion>
+    <rbf>UPLFramebuffer</rbf>
+    <about></about>
+
+    <resolution>15kHz</resolution>
+    <rotation>vertical (ccw)</rotation>
+    <flip>yes</flip>
+
+    <players>2 (alternating)</players>
+    <joystick>8-way</joystick>
+    <special_controls></special_controls>
+    <num_buttons>2</num_buttons>
+    <buttons names="Attack,Jump,-,-,Coin,Start 1P,Start 2P,Pause,-,-,-" default="A,B,Select,Start,R,L"/>
+
+    <switches default="FF,FF">
+        <dip name="Flip Screen" bits="0" ids="Off,On" values="1,0"/>
+        <dip name="Difficulty" bits="1,2" ids="Easy,Normal,Hard,Hardest" values="0,3,1,2"/>
+        <dip name="Service Mode" bits="3" ids="Off,On" values="1,0"/>
+        <dip name="Demo Sounds" bits="5" ids="Off,On"/>
+        <dip name="Lives" bits="6,7" ids="2,3,4,5" values="0,3,1,2"/>
+        <dip name="Bonus Life" bits="8,9" ids="200000,300000,500000,1000000" values="0,3,1,2"/>
+        <dip name="Coin B" bits="10,12" ids="5C/1C,4C/1C,3C/1C,2C/1C,1C/1C,1C/2C,1C/3C,1C/4C" values="0,4,2,6,7,3,5,1"/>
+        <dip name="Coin A" bits="13,15" ids="5C/1C,4C/1C,3C/1C,2C/1C,1C/1C,1C/2C,1C/3C,1C/4C" values="0,4,2,6,7,3,5,1"/>
+    </switches>
+
+    <!-- Index 1: Config -->
+    <rom index="1">
+        <part>
+            00 10 00 00 FF FF FF FF FF FF 80 80 80 00 01 80
+            13 14 00 00 16 16 11 12 04 03 02 01 05 06 00 00
+            0C 0B 0A 09 0D 0E 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            0E
+        </part>
+    </rom>
+
+    <!-- Index 0: ROM -->
+    <rom index="0" md5="none" zip="omegafa.zip|omegaf.zip">
+        <part crc="f53acd66" name="5_1.3l" offset="0x0" length="0x8000"/>
+        <part crc="f53acd66" name="5_1.3l" offset="0x0" length="0x20000"/>
+        <part crc="6277735c" name="6.4l"/>
+        <part crc="d40fc8d5" name="7.7m" offset="0x0" length="0xC000"/>
+    </rom>
+
+    <!-- Index 2: ROM -->
+    <rom index="2" md5="none" zip="omegafa.zip|omegaf.zip">
+        <part crc="9e2d8152" name="4.18h"/>
+        <part repeat="0x38000">00</part>
+        <part crc="0bd2a5d1" name="8.23m"/>
+        <part repeat="0x20000">00</part>
+        <part crc="21f8a32e" name="2back1.27b"/>
+        <part crc="6210ddcc" name="1back2.15b"/>
+        <part crc="c31cae56" name="3back3.5f"/>
+    </rom>
+
+    <!-- Index 3: Hiscore -->
+    <rom index="3" md5="none">
+        <part>
+            15 2B 1A 00 00 FF 00 02 00 02 00 01 11 11 00 00
+            00 00 F8 80 00 7F 00 24
+            00 00 F7 D4 00 03 00 00
+            00 00 F7 D5 00 01 20 20
+        </part>
+    </rom>
+    <!-- Index 4: NVRAM -->
+    <rom index="4"></rom>
+    <nvram index="4" size="131"></nvram>
+
+    <remark>Omega Fighter (Set 2) (UPL)</remark>
+    <mratimestamp>20261030000000</mratimestamp>
+</misterromdescription>

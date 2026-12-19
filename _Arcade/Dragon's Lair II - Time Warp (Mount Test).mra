@@ -1,0 +1,44 @@
+<misterromdescription>
+    <name>Dragon's Lair II - Time Warp (Mount Test)</name>
+    <region>US</region>
+    <homebrew>no</homebrew>
+    <bootleg>no</bootleg>
+    <version>3.19</version>
+    <alternative></alternative>
+    <platform></platform>
+    <series>Dragon's Lair</series>
+    <year>1991</year>
+    <manufacturer>Leland</manufacturer>
+    <category>LaserDisc</category>
+
+    <setname same_dir="1">dlair2</setname>
+    <parent>dlair2</parent>
+    <mameversion>0270</mameversion>
+    <rbf>LaserdiscGames</rbf>
+    <about></about>
+
+    <resolution>15kHz</resolution>
+    <rotation>horizontal</rotation>
+    <flip>no</flip>
+
+    <players>1</players>
+    <joystick>4-way</joystick>
+    <special_controls></special_controls>
+    <num_buttons>1</num_buttons>
+    <buttons names="Sword,-,-,Service,Coin,Start 1P,Start 2P,Pause" default="A,Y,Select,Start,R,L"/>
+
+    <!-- Index 1: Config -->
+    <rom index="1">
+        <part>04 00</part>
+    </rom>
+
+    <!-- Index 0: ROM -->
+    <rom index="0" md5="none" zip="dlair2.zip">
+        <part crc="e9453a1b" name="dl2_319.bin"/>
+    </rom>
+
+    <file type="s" index="0" path="DragonsLair2.dlv" delay="1"/>
+
+    <remark>Dragon's Lair II - Time Warp (Leland)</remark>
+    <mratimestamp>20261015000000</mratimestamp>
+</misterromdescription>

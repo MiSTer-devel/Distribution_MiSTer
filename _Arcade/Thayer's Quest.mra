@@ -1,0 +1,64 @@
+<misterromdescription>
+    <name>Thayer's Quest</name>
+    <region>US</region>
+    <homebrew>no</homebrew>
+    <bootleg>no</bootleg>
+    <version>Set 1</version>
+    <alternative></alternative>
+    <platform></platform>
+    <series>Thayer's Quest</series>
+    <year>1984</year>
+    <manufacturer>RDI Video Systems</manufacturer>
+    <category>LaserDisc</category>
+
+    <setname same_dir="1">thayers</setname>
+    <parent>thayers</parent>
+    <mameversion>0289</mameversion>
+    <rbf>LaserdiscGames</rbf>
+    <about></about>
+
+    <resolution>15kHz</resolution>
+    <rotation>horizontal</rotation>
+    <flip>no</flip>
+
+    <players>1</players>
+    <joystick></joystick>
+    <special_controls>keypad</special_controls>
+    <num_buttons>4</num_buttons>
+    <buttons names="Choice 1,Choice 2,Choice 3,Choice 4,Coin,Items,Drop Item,Pause" default="A,B,X,Y,Select,Start,R,L"/>
+
+    <switches default="FD,0F">
+        <dip bits="0,2" name="Time Per Coin" ids="Free Play,30 Seconds,45 Seconds,60 Seconds,70 Seconds,80 Seconds,95 Seconds,110 Seconds"/>
+        <dip bits="3"  name="Coins To Start" ids="2 Coins,1 Coin"/>
+        <dip bits="4"  name="Lives" ids="5,3"/>
+        <dip bits="5"  name="Attract Mode Audio" ids="Muted,Enabled"/>
+        <dip bits="6"  name="- Attract Audio Rate" ids="One Out of 8 Times,Always On"/>
+        <dip bits="8"  name="Self Diagnostics" ids="On,Off"/>
+        <dip bits="11" name="LD Player" ids="PR-7820,LD-V1000"/>
+    </switches>
+
+    <!-- Index 1: Config -->
+    <rom index="1">
+        <part>02 03</part>
+    </rom>
+
+    <!-- Index 0: ROM -->
+    <rom index="0" md5="none" zip="thayers.zip">
+        <part crc="82df5d89" name="tq_u33.bin"/>
+        <part repeat="0x4000">00</part>
+        <part crc="e8e7f566" name="tq_u1.bin"/>
+    </rom>
+
+    <!-- Index 2: ROM -->
+    <rom index="2" md5="none" zip="thayers.zip">
+        <part crc="6748e6b3" name="tq_cop.bin"/>
+    </rom>
+
+    <!-- Index 5: ROM -->
+    <rom index="5" md5="none" zip="ldv1000.zip">
+        <part crc="31ec4687" name="z03_1001_vyw-053_v1-0.bin"/>
+    </rom>
+
+    <remark>Thayer's Quest (RDI Video Systems) - conversion kit for Dragon's Lair / Space Ace cabinets</remark>
+    <mratimestamp>20260905000000</mratimestamp>
+</misterromdescription>

@@ -1,0 +1,73 @@
+<misterromdescription>
+    <name>Kram</name>
+    <region>World</region>
+    <homebrew>no</homebrew>
+    <bootleg>no</bootleg>
+    <version></version>
+    <alternative></alternative>
+    <platform></platform>
+    <series>Kram</series>
+    <year>1982</year>
+    <manufacturer>Taito America Corporation</manufacturer>
+    <category>Breakout</category>
+
+    <setname>krama</setname>
+    <parent>kram</parent>
+    <mameversion>0289</mameversion>
+    <rbf>Qix</rbf>
+    <about></about>
+
+    <resolution>15kHz</resolution>
+    <rotation>horizontal</rotation>
+    <flip>yes</flip>
+
+    <players>2 (alternating)</players>
+    <joystick>8-way</joystick>
+    <special_controls></special_controls>
+    <num_buttons>0</num_buttons>
+    <buttons names="Walls,Bustout,Test Advance,-,Coin,Start 1P,Start 2P,Pause,-,-,-,-,Test Next Line,Test Slew Up,Test Slew Down" default="A,B,X,Select,Start,R,L"/>
+
+    <switches default="">
+
+    </switches>
+
+    <!-- Index 1: Config -->
+    <rom index="1">
+        <part>
+            03 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00
+        </part>
+    </rom>
+
+    <!-- Index 0: ROM -->
+    <rom index="0" md5="none" zip="krama.zip|kram.zip">
+        <part crc="a2eac1ff" name="ks14"/>
+        <part crc="4b2c175e" name="ks15"/>
+        <part crc="9500a05d" name="ks16"/>
+        <part crc="c752a3a1" name="ks17"/>
+        <part crc="79158b03" name="ks18"/>
+        <part crc="053c5e09" name="ks19"/>
+        <part crc="1c472080" name="ks5"/>
+        <part crc="b8926622" name="ks6"/>
+        <part crc="c98a7485" name="ks7"/>
+        <part crc="1127c4e4" name="ks8"/>
+        <part crc="d3bc8b5e" name="ks9"/>
+        <part crc="e0426444" name="ks10"/>
+        <part repeat="0x2800">00</part>
+        <part crc="c46530c8" name="ks27"/>
+    </rom>
+
+    <!-- Index 2: ROM -->
+    <rom index="2" md5="none" zip="krama.zip|kram.zip">
+        <part crc="e53d97b7" name="ks101.dat"/>
+    </rom>
+
+    <!-- Index 4: NVRAM -->
+    <rom index="4"></rom>
+    <nvram index="4" size="1024"></nvram>
+
+    <remark>Kram (Taito America Corporation)</remark>
+    <mratimestamp>20261030000000</mratimestamp>
+</misterromdescription>

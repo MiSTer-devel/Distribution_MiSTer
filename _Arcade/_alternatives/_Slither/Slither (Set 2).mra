@@ -1,0 +1,67 @@
+<misterromdescription>
+    <name>Slither (Set 2)</name>
+    <region>World</region>
+    <homebrew>no</homebrew>
+    <bootleg>no</bootleg>
+    <version></version>
+    <alternative></alternative>
+    <platform></platform>
+    <series>Slither</series>
+    <year>1982</year>
+    <manufacturer>Century II (GDI license)</manufacturer>
+    <category>Shooter</category>
+
+    <setname>slithera</setname>
+    <parent>slither</parent>
+    <mameversion>0289</mameversion>
+    <rbf>Qix</rbf>
+    <about></about>
+
+    <resolution>15kHz</resolution>
+    <rotation>vertical (ccw)</rotation>
+    <flip>yes</flip>
+
+    <players>2 (alternating)</players>
+    <joystick>Trackball</joystick>
+    <special_controls></special_controls>
+    <num_buttons>0</num_buttons>
+    <buttons names="Fire Up,Fire Down,Test Advance,-,Coin,1 Player,2 Player,Pause,-,-,-,-,Test Next Line,Test Slew Up,Test Slew Down" default="A,B,X,Select,Start,R,L"/>
+
+    <switches default="">
+
+    </switches>
+
+    <!-- Index 1: Config -->
+    <rom index="1">
+        <part>
+            05 10 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00
+        </part>
+    </rom>
+
+    <!-- Index 0: ROM -->
+    <rom index="0" md5="none" zip="slithera.zip|slither.zip">
+        <part repeat="0x3800">00</part>
+        <part crc="3dfff970" name="u31.cpu"/>
+        <part crc="8cbc5af8" name="u30.cpu"/>
+        <part crc="98c14510" name="u29.cpu"/>
+        <part crc="2762f612" name="u28.cpu"/>
+        <part crc="9306d5b1" name="u27.cpu"/>
+        <part repeat="0x3000">00</part>
+        <part crc="e4c60a57" name="u41.cpu"/>
+        <part crc="5dcec622" name="u40.cpu"/>
+        <part crc="69829c2a" name="u39.cpu"/>
+        <part crc="423adfef" name="u38a.cpu"/>
+        <part crc="55d31c96" name="u37.cpu"/>
+        <part crc="5ac4e244" name="u36a.cpu"/>
+    </rom>
+
+    <!-- Index 4: NVRAM -->
+    <rom index="4"></rom>
+    <nvram index="4" size="1024"></nvram>
+
+    <remark>Slither (Set 2) (Century II (GDI License))</remark>
+    <mratimestamp>20261030000000</mratimestamp>
+</misterromdescription>

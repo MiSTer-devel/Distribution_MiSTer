@@ -1,0 +1,100 @@
+<misterromdescription>
+    <name>Ikki</name>
+    <region>Japan</region>
+    <homebrew>no</homebrew>
+    <bootleg>no</bootleg>
+    <version></version>
+    <alternative></alternative>
+    <platform></platform>
+    <series>Ikki</series>
+    <year>1985</year>
+    <manufacturer>Sun Electronics</manufacturer>
+    <category>Action</category>
+
+    <setname>ikki</setname>
+    <parent>ikki</parent>
+    <mameversion>0289</mameversion>
+    <rbf>Kangaroo</rbf>
+    <about></about>
+
+    <resolution>15kHz</resolution>
+    <rotation>horizontal</rotation>
+    <flip>yes</flip>
+
+    <players>2 (alternating)</players>
+    <joystick>8-way</joystick>
+    <special_controls></special_controls>
+    <num_buttons>1</num_buttons>
+    <buttons names="Fire,-,-,-,Coin,Start 1P,Start 2P,Pause,-,-,-" default="A,Select,Start,R,L"/>
+
+    <switches default="00,00">
+        <dip name="Lives" bits="0" ids="3,5"/>
+        <dip name="2 Players Game" bits="1" ids="2 Credits,1 Credit"/>
+        <dip name="Flip Screen" bits="2" ids="Off,On"/>
+        <dip name="Unknown 1-4" bits="3" ids="Off,On"/>
+        <dip name="Coin1 / Coin2" bits="4,7" ids="1C 1C / 1C 1C,2C 1C / 2C 1C,2C 1C / 1C 3C,1C 1C / 1C 2C,1C 1C / 1C 3C,1C 1C / 1C 4C,1C 1C / 1C 5C,1C 1C / 1C 6C,1C 2C / 1C 2C,1C 2C / 1C 4C,1C 2C / 1C 5C,1C 2C / 1C 10C,1C 2C / 1C 11C,1C 2C / 1C 12C,1C 2C / 1C 6C,Free Play"/>
+        <dip name="Demo Sounds" bits="8" ids="Off,On" values="1,0"/>
+        <dip name="Difficulty" bits="9,10" ids="1 (Normal),2,3,4 (Difficult)"/>
+        <dip name="Unknown 2-4" bits="11" ids="Off,On"/>
+        <dip name="Unknown 2-5" bits="12" ids="Off,On"/>
+        <dip name="Unknown 2-6" bits="13" ids="Off,On"/>
+        <dip name="Unknown 2-7" bits="14" ids="Off,On"/>
+        <dip name="Freeze" bits="15" ids="Off,On"/>
+    </switches>
+
+    <!-- Index 1: Config -->
+    <rom index="1">
+        <part>
+            01 00 00 08 00 00 00 00 00 FF 00 01 80 80 80 80
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            04 03 01 02 05 00 00 00 0C 0B 09 0A 0D 00 00 00
+            11 12 13 14 00 00 00 16 00 00 00 00 00 00 00 00
+        </part>
+    </rom>
+
+    <!-- Index 0: ROM -->
+    <rom index="0" md5="none" zip="ikki.zip">
+        <part crc="cb28167c" name="tvg17_1" offset="0x0" length="0x2000"/>
+        <part crc="756c7450" name="tvg17_2"/>
+        <part crc="91f0a8b6" name="tvg17_3"/>
+        <part crc="696fcf7d" name="tvg17_4"/>
+        <part crc="cb28167c" name="tvg17_1" offset="0x2000" length="0x2000"/>
+        <part crc="22bdb40e" name="tvg17_5"/>
+        <part repeat="0x4000">00</part>
+        <part crc="45c9087a" name="tvg17_8"/>
+        <part crc="0e9efeba" name="tvg17_7"/>
+        <part crc="dc8aa269" name="tvg17_6"/>
+        <part crc="35012775" name="tvg17_11"/>
+        <part crc="2e510b4e" name="tvg17_10"/>
+        <part crc="c594f3c5" name="tvg17_9"/>
+        <part repeat="0x2800">00</part>
+        <part crc="dbcd3bec" name="prom17_3"/>
+        <part crc="9eb7b6cf" name="prom17_4"/>
+        <part crc="9b30a7f3" name="prom17_5"/>
+        <part crc="962e619d" name="prom17_6"/>
+        <part crc="b1f5148c" name="prom17_7"/>
+        <part repeat="0x100">00</part>
+        <part crc="ca0af30c" name="prom17_1"/>
+        <part crc="f3c55174" name="prom17_2"/>
+    </rom>
+
+    <!-- Index 3: Hiscore -->
+    <rom index="3" md5="none">
+        <part>
+            00 0C CB 00 00 FF 00 02 00 02 00 01 11 11 00 00
+            00 00 C0 10 00 1E 22 00
+            00 00 D6 1B 00 01 2A 2A
+            00 00 D6 5B 00 01 04 04
+            00 00 D6 9B 00 01 00 00
+            00 00 D6 DB 00 01 00 00
+            00 00 D7 1B 00 01 00 00
+            00 00 D7 5B 00 01 00 00
+        </part>
+    </rom>
+    <!-- Index 4: NVRAM -->
+    <rom index="4"></rom>
+    <nvram index="4" size="36"></nvram>
+
+    <remark>Ikki (Japan) (Sun Electronics)</remark>
+    <mratimestamp>20261030000000</mratimestamp>
+</misterromdescription>

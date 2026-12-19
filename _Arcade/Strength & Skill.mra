@@ -1,0 +1,98 @@
+<misterromdescription>
+    <name>Strength & Skill</name>
+    <region>World</region>
+    <homebrew>no</homebrew>
+    <bootleg>no</bootleg>
+    <version></version>
+    <alternative></alternative>
+    <platform></platform>
+    <series>Strength & Skill</series>
+    <year>1984</year>
+    <manufacturer>Sun Electronics</manufacturer>
+    <category>Sports</category>
+
+    <setname>strnskil</setname>
+    <parent>strnskil</parent>
+    <mameversion>0289</mameversion>
+    <rbf>Kangaroo</rbf>
+    <about></about>
+
+    <resolution>15kHz</resolution>
+    <rotation>horizontal</rotation>
+    <flip>yes</flip>
+
+    <players>2 (alternating)</players>
+    <joystick>8-way</joystick>
+    <special_controls></special_controls>
+    <num_buttons>2</num_buttons>
+    <buttons names="Fire,Button 2,-,-,Coin,Start 1P,Start 2P,Pause,-,-,-" default="A,B,Select,Start,R,L"/>
+
+    <switches default="00,00,00">
+        <dip name="Demo Sounds" bits="0" ids="Off,On" values="1,0"/>
+        <dip name="Unknown 1-2" bits="1" ids="Off,On"/>
+        <dip name="Flip Screen" bits="2" ids="Off,On"/>
+        <dip name="Coin Chutes" bits="3" ids="Individual,Common"/>
+        <dip name="Coinage" bits="4,7" ids="1C 1C / 1C 1C,2C 1C / 2C 1C,2C 1C / 1C 3C,1C 1C / 1C 2C,1C 1C / 1C 3C,1C 1C / 1C 4C,1C 1C / 1C 5C,1C 1C / 1C 6C,1C 2C / 1C 2C,1C 2C / 1C 4C,1C 2C / 1C 5C,1C 2C / 1C 10C,1C 2C / 1C 11C,1C 2C / 1C 12C,1C 2C / 1C 6C,Free Play"/>
+        <dip name="Difficulty" bits="8" ids="Normal,Hard"/>
+        <dip name="Unknown 2-2" bits="9" ids="Off,On"/>
+        <dip name="Unknown 2-3" bits="10" ids="Off,On"/>
+        <dip name="Unknown 2-4" bits="11" ids="Off,On"/>
+        <dip name="Unknown 2-5" bits="12" ids="Off,On"/>
+        <dip name="Unknown 2-6" bits="13" ids="Off,On"/>
+        <dip name="Unknown 2-7" bits="14" ids="Off,On"/>
+        <dip name="Freeze" bits="15" ids="Off,On"/>
+        <dip name="Service Mode" bits="21" ids="Off,On"/>
+    </switches>
+
+    <!-- Index 1: Config -->
+    <rom index="1">
+        <part>
+            01 00 00 04 00 00 00 00 00 FF 00 01 80 80 02 80
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            04 03 01 02 05 06 00 00 0C 0B 09 0A 0D 0E 00 00
+            11 12 13 14 00 00 00 16 00 00 00 00 00 00 00 00
+        </part>
+    </rom>
+
+    <!-- Index 0: ROM -->
+    <rom index="0" md5="none" zip="strnskil.zip">
+        <part crc="31fd793a" name="tvg3.7" offset="0x0" length="0x2000"/>
+        <part crc="c58315b5" name="tvg4.8"/>
+        <part crc="29e7ded5" name="tvg5.9"/>
+        <part crc="8b126a4b" name="tvg6.10"/>
+        <part crc="31fd793a" name="tvg3.7" offset="0x2000" length="0x2000"/>
+        <part crc="b586b753" name="tvg1.2"/>
+        <part crc="8bd71bb6" name="tvg2.3"/>
+        <part repeat="0x2000">00</part>
+        <part crc="ee3bd593" name="tvg7.90"/>
+        <part crc="1b265360" name="tvg8.92"/>
+        <part crc="776c7ca6" name="tvg9.94"/>
+        <part repeat="0x6000">00</part>
+        <part crc="68b9d888" name="tvg12.102"/>
+        <part crc="7f2179ff" name="tvg11.101"/>
+        <part crc="321ad963" name="tvg10.100"/>
+        <part repeat="0x8800">00</part>
+        <part crc="dbcd3bec" name="15-3.prm"/>
+        <part crc="9eb7b6cf" name="15-4.prm"/>
+        <part crc="9b30a7f3" name="15-5.prm"/>
+        <part crc="d4f5b3d7" name="15-1.prm"/>
+        <part crc="cdffede9" name="15-2.prm"/>
+        <part repeat="0x100">00</part>
+        <part crc="ec4faf5b" name="15-6.prm"/>
+    </rom>
+
+    <!-- Index 3: Hiscore -->
+    <rom index="3" md5="none">
+        <part>
+            00 26 61 00 00 FF 00 02 00 02 00 01 11 11 00 00
+            00 00 C0 C4 00 1E 22 00
+            00 00 C4 30 00 60 09 00
+        </part>
+    </rom>
+    <!-- Index 4: NVRAM -->
+    <rom index="4"></rom>
+    <nvram index="4" size="126"></nvram>
+
+    <remark>Strength & Skill (Sun Electronics)</remark>
+    <mratimestamp>20261030000000</mratimestamp>
+</misterromdescription>

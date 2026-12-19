@@ -1,0 +1,74 @@
+<misterromdescription>
+    <name>Funky Bee</name>
+    <region>World</region>
+    <homebrew>no</homebrew>
+    <bootleg>no</bootleg>
+    <version></version>
+    <alternative></alternative>
+    <platform></platform>
+    <series>Funky Bee</series>
+    <year>1982</year>
+    <manufacturer>Orca</manufacturer>
+    <category>Shooter</category>
+
+    <setname>funkybee</setname>
+    <parent>funkybee</parent>
+    <mameversion>0289</mameversion>
+    <rbf>Vastar</rbf>
+    <about></about>
+
+    <resolution>15kHz</resolution>
+    <rotation>vertical (cw)</rotation>
+    <flip>yes</flip>
+
+    <players>2 (alternating)</players>
+    <joystick>8-way</joystick>
+    <special_controls></special_controls>
+    <num_buttons>1</num_buttons>
+    <buttons names="Fire,-,-,-,Coin,Start 1P,Start 2P,Pause,-,-,-" default="A,Select,Start,R,L"/>
+
+    <switches default="E4,7F">
+        <dip name="Freeze" bits="5" ids="Off,On" values="1,0"/>
+        <dip name="Coin A" bits="8,9" ids="1C/1C,1C/2C,1C/3C,1C/4C" values="3,2,1,0"/>
+        <dip name="Coin B" bits="10,11" ids="2C/1C,1C/1C,2C/3C,1C/6C" values="2,3,1,0"/>
+        <dip name="Lives" bits="12,13" ids="3,4,5,6" values="3,2,1,0"/>
+        <dip name="Bonus Life" bits="14" ids="20000,None" values="1,0"/>
+        <dip name="Cabinet" bits="15" ids="Upright,Cocktail"/>
+    </switches>
+
+    <!-- Index 1: Config -->
+    <rom index="1">
+        <part>
+            41 90 00 00 E4 00 FF 7F 00 FF 00 80 80 01 80 80
+            11 12 00 13 14 00 00 00 03 04 01 02 05 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            0B 0C 09 0A 0D 00 00 00 00 00 00 00 00 00 00 00
+        </part>
+    </rom>
+
+    <!-- Index 0: ROM -->
+    <rom index="0" md5="none" zip="funkybee.zip">
+        <part crc="3372cb33" name="funkybee.1"/>
+        <part crc="7bf7c62f" name="funkybee.3"/>
+        <part crc="8cc0fe8e" name="funkybee.2"/>
+        <part crc="1e1aac26" name="funkybee.4"/>
+        <part repeat="0xC000">00</part>
+        <part crc="86126655" name="funkybee.5"/>
+        <part crc="5fffd323" name="funkybee.6"/>
+        <part crc="e2cf5fe2" name="funkybee.clr"/>
+    </rom>
+
+    <!-- Index 3: Hiscore -->
+    <rom index="3" md5="none">
+        <part>
+            01 10 40 00 00 FF 00 02 00 02 00 01 11 11 00 00
+            00 00 82 8B 00 2D 00 0C
+        </part>
+    </rom>
+    <!-- Index 4: NVRAM -->
+    <rom index="4"></rom>
+    <nvram index="4" size="45"></nvram>
+
+    <remark>Funky Bee (Orca)</remark>
+    <mratimestamp>20261211000000</mratimestamp>
+</misterromdescription>

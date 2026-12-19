@@ -1,0 +1,80 @@
+<misterromdescription>
+    <name>Penguin-Kun Wars (Japan, Set 1)</name>
+    <region>Japan</region>
+    <homebrew>no</homebrew>
+    <bootleg>no</bootleg>
+    <version></version>
+    <alternative></alternative>
+    <platform></platform>
+    <series>Penguin-Kun Wars</series>
+    <year>1985</year>
+    <manufacturer>UPL</manufacturer>
+    <category>Sports</category>
+
+    <setname>pkunwarj</setname>
+    <parent>pkunwar</parent>
+    <mameversion>0289</mameversion>
+    <rbf>UPLFramebuffer</rbf>
+    <about></about>
+
+    <resolution>15kHz</resolution>
+    <rotation>horizontal</rotation>
+    <flip>yes</flip>
+
+    <players>2 (simultaneous)</players>
+    <joystick>2-way</joystick>
+    <special_controls></special_controls>
+    <num_buttons>1</num_buttons>
+    <buttons names="Hit,-,-,-,Coin,Start 1P,Start 2P,Pause,-,-,-" default="A,Select,Start,R,L"/>
+
+    <switches default="FF,FB">
+        <dip name="Service Mode" bits="6" ids="Off,On" values="1,0"/>
+        <dip name="Coinage" bits="8,9" ids="3C/1C,2C/1C,1C/1C,1C/2C" values="0,2,3,1"/>
+        <dip name="Cabinet" bits="10" ids="Upright,Cocktail"/>
+        <dip name="Demo Sounds" bits="11" ids="Off,On"/>
+        <dip name="Difficulty" bits="12,13" ids="Easy,Medium,Hard,Hardest" values="1,3,2,0"/>
+        <dip name="Flip Screen" bits="14" ids="Off,On" values="1,0"/>
+        <dip name="Free Play" bits="15" ids="Off,On" values="1,0"/>
+    </switches>
+
+    <!-- Index 1: Config -->
+    <rom index="1">
+        <part>
+            01 00 00 00 FF FF FB FF FF FF 80 00 01 80 80 80
+            03 04 05 00 00 13 00 00 0B 0C 0D 00 00 14 00 11
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            14
+        </part>
+    </rom>
+
+    <!-- Index 0: ROM -->
+    <rom index="0" md5="none" zip="pkunwarj.zip|pkunwar.zip">
+        <part crc="357f3ef3" name="pgunwar.6"/>
+        <part crc="0092e49e" name="pgunwar.5"/>
+        <part crc="428d3b92" name="pkwar.01y"/>
+        <part crc="ce1da7bc" name="pkwar.02y"/>
+        <part crc="a2a43443" name="pgunwar.2"/>
+        <part crc="061dfca8" name="pkwar.04y"/>
+        <part repeat="0x30000">00</part>
+        <part crc="56faebea" name="pkwar.03r"/>
+        <part repeat="0x1F000">00</part>
+        <part crc="af0fc5e2" name="pkwar.col"/>
+    </rom>
+
+    <!-- Index 3: Hiscore -->
+    <rom index="3" md5="none">
+        <part>
+            16 6D 7C 00 00 FF 00 02 00 02 00 01 11 11 00 00
+            00 00 C1 87 00 3C 00 00
+            00 00 C1 D6 00 02 00 20
+            00 00 C1 D8 00 01 00 00
+        </part>
+    </rom>
+    <!-- Index 4: NVRAM -->
+    <rom index="4"></rom>
+    <nvram index="4" size="63"></nvram>
+
+    <remark>Penguin-Kun Wars (Japan, Set 1) (UPL)</remark>
+    <mratimestamp>20261030000000</mratimestamp>
+</misterromdescription>

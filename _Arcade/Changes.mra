@@ -1,0 +1,83 @@
+<misterromdescription>
+    <name>Changes</name>
+    <region>World</region>
+    <homebrew>no</homebrew>
+    <bootleg>no</bootleg>
+    <version></version>
+    <alternative></alternative>
+    <platform></platform>
+    <series>Changes</series>
+    <year>1982</year>
+    <manufacturer>Orca</manufacturer>
+    <category>Maze</category>
+
+    <setname>changes</setname>
+    <parent>changes</parent>
+    <mameversion>0289</mameversion>
+    <rbf>Vastar</rbf>
+    <about></about>
+
+    <resolution>15kHz</resolution>
+    <rotation>horizontal</rotation>
+    <flip>yes</flip>
+
+    <players>2 (alternating)</players>
+    <joystick>8-way</joystick>
+    <special_controls></special_controls>
+    <num_buttons>0</num_buttons>
+    <buttons names="-,-,-,-,Coin,Start 1P,Start 2P,Pause,-,-,-" default="Select,Start,R,L"/>
+
+    <switches default="40">
+        <dip name="Lives" bits="0,1" ids="3,4,5,6"/>
+        <dip name="Coinage" bits="2,3" ids="1C/1C,Free Play" values="0,3"/>
+        <dip name="1st Bonus Life" bits="4" ids="20000,40000"/>
+        <dip name="2nd Bonus Life" bits="5" ids="50000,100000"/>
+        <dip name="Cabinet" bits="6" ids="Upright,Cocktail" values="1,0"/>
+        <dip name="Unknown" bits="7" ids="Off,On"/>
+    </switches>
+
+    <!-- Index 1: Config -->
+    <rom index="1">
+        <part>
+            30 00 00 01 00 00 00 40 FF FF 80 80 80 00 80 80
+            01 02 00 00 00 00 03 04 09 0A 00 00 00 00 0B 0C
+            11 00 13 14 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+        </part>
+    </rom>
+
+    <!-- Index 0: ROM -->
+    <rom index="0" md5="none" zip="changes.zip">
+        <part crc="56f83813" name="changes.1"/>
+        <part crc="0e627f0b" name="changes.2"/>
+        <part crc="ff8291e9" name="changes.3"/>
+        <part crc="a8e9aa22" name="changes.4"/>
+        <part crc="f4198e9e" name="changes.5"/>
+        <part repeat="0x7000">00</part>
+        <part crc="985c9db4" name="changes.6"/>
+        <part repeat="0x2000">00</part>
+        <part crc="2204194e" name="changes.7"/>
+        <part repeat="0x2000">00</part>
+        <part crc="f693c153" name="changes.1b"/>
+        <part crc="f8331705" name="changes.1c"/>
+    </rom>
+
+    <!-- Index 3: Hiscore -->
+    <rom index="3" md5="none">
+        <part>
+            00 AE B8 52 00 FF 00 02 00 02 00 01 11 11 00 00
+            00 00 89 9A 00 06 26 27
+            00 00 89 BA 00 06 00 00
+            00 00 8A 1A 00 06 26 27
+            00 00 8A 3A 00 06 00 00
+            00 00 8A 9A 00 06 26 27
+            00 00 8A BA 00 06 00 00
+        </part>
+    </rom>
+    <!-- Index 4: NVRAM -->
+    <rom index="4"></rom>
+    <nvram index="4" size="36"></nvram>
+
+    <remark>Changes (Orca)</remark>
+    <mratimestamp>20261211000000</mratimestamp>
+</misterromdescription>

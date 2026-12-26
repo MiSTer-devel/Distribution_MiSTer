@@ -1,0 +1,87 @@
+<misterromdescription>
+    <name>Fire Shark (Korea, Set 1, Easier)</name>
+    <setname>fireshrkd</setname>
+    <rbf>Toaplan1</rbf>
+    <mameversion>0288</mameversion>
+    <year>1990</year>
+    <manufacturer>Toaplan (Dooyong license)</manufacturer>
+    <players>2</players>
+    <joystick>8-way</joystick>
+    <rotation>Vertical (CCW)</rotation>
+    <region>Korea</region>
+
+    <switches default="00,00,00">
+        <!-- DSWA -->
+        <dip name="Unknown (SW1-1)" bits="0" ids="Off,On"/>
+        <dip name="Flip Screen" bits="1" ids="Off,On"/>
+        <dip name="Service Mode" bits="2" ids="Off,On"/>
+        <dip name="Demo Sounds" bits="3" ids="Off,On" values="1,0"/>
+        <dip name="Coin A (Notice No)" bits="4,5" ids="4C/1C,3C/1C,2C/1C,1C/1C" values="3,2,1,0"/>
+        <dip name="Coin A (Notice Yes)" bits="4,5" ids="2C/1C,1C/1C,2C/3C,1C/2C" values="2,0,3,1"/>
+        <dip name="Coin B (Notice No)" bits="6,7" ids="1C/2C,1C/3C,1C/4C,1C/6C"/>
+        <dip name="Coin B (Notice Yes)" bits="6,7" ids="2C/1C,1C/1C,2C/3C,1C/2C" values="2,0,3,1"/>
+        <!-- DSWB -->
+        <dip name="Difficulty" bits="8,9" ids="Easy,Medium,Hard,Hardest" values="1,0,2,3"/>
+        <dip name="Bonus Life" bits="10,11" ids="50K every 150K,70K every 200K,100K,None" values="1,0,2,3"/>
+        <dip name="Lives" bits="12,13" ids="2,3,4,5" values="3,0,2,1"/>
+        <dip name="Invulnerability" bits="14" ids="Off,On"/>
+        <dip name="Allow Continue" bits="15" ids="No,Yes" values="1,0"/>
+        <!-- TJUMP -->
+        <dip name="Show Territory Notice" bits="16,17" ids="No,Yes" values="3,0"/>
+        <dip name="Unknown (JP3)" bits="18" ids="Off,On"/>
+        <dip name="Unknown (JP4)" bits="19" ids="Off,On"/>
+    </switches>
+
+    <buttons names="Shot,Bomb,-,-,Start,Coin,Pause,Slow Scroll,-,Save State" default="A,B,Start,Select,R,Y,L"/>
+
+    <rom index="1">
+        <part>06</part>
+    </rom>
+
+    <rom index="0" zip="fireshrkd.zip|fireshrk.zip" md5="None">
+        <!-- maincpu - starts at 0x0 -->
+        <interleave output="16">
+            <part name="o17_09dyn.8j" crc="e25eee27" map="01"/>
+            <part name="o17_10dyn.8l" crc="c4c58cf6" map="10"/>
+        </interleave>
+        <part repeat="0x20000"> FF</part>
+        <interleave output="16">
+            <part name="o17_11ii.7j" crc="6beac378" map="01"/>
+            <part name="o17_12ii.7l" crc="6adb6eb5" map="10"/>
+        </interleave>
+
+        <!-- gfx1 - starts at 0x80000 -->
+        <interleave output="32">
+            <part name="o17_05.12j" crc="565315f8" map="0001"/>
+            <part name="o17_06.13j" crc="95262d4c" map="0010"/>
+            <part name="o17_07.12l" crc="4c4b735c" map="0100"/>
+            <part name="o17_08.13l" crc="95c6586c" map="1000"/>
+        </interleave>
+        <part repeat="0x80000"> FF</part>
+
+        <!-- gfx2 - starts at 0x180000 -->
+        <interleave output="32">
+            <part name="o17_01.1d" crc="ea12e491" map="0001"/>
+            <part name="o17_02.3d" crc="32a13a9f" map="0010"/>
+            <part name="o17_03.5d" crc="68723dc9" map="0100"/>
+            <part name="o17_04.7d" crc="fe0ecb13" map="1000"/>
+        </interleave>
+        <part repeat="0x80000"> FF</part>
+
+        <!-- audiocpu - starts at 0x280000 -->
+        <part name="hd647180_tp-017.8m" crc="43523032"/>
+
+        <!-- Total 0x288000 bytes - 2592 kBytes -->
+    </rom>
+
+    <rom index="3" md5="none">
+        <!-- high scores: MAME hiscore.dat 2836416, fireshrkd; header, then address, length, first, last per line -->
+        <part>
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 0C 1A E8 01 94 00 01
+            00 0C 1C 29 00 01 2D 2D
+            00 0C 1D C5 00 1D 2D 00
+        </part>
+    </rom>
+    <nvram index="4" size="434"/>
+</misterromdescription>

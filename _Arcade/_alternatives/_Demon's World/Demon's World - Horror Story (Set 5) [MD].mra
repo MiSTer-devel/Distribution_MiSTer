@@ -1,0 +1,93 @@
+<misterromdescription>
+    <name>Demon's World / Horror Story (Set 5)</name>
+    <setname>demonwld4</setname>
+    <rbf>Toaplan1</rbf>
+    <mameversion>0288</mameversion>
+    <year>1989</year>
+    <manufacturer>Toaplan</manufacturer>
+    <players>2</players>
+    <joystick>8-way</joystick>
+    <rotation>Horizontal</rotation>
+    <region>Japan</region>
+
+    <switches default="00,00,02">
+        <!-- DSWA -->
+        <!-- bit 0 Unused: Unused in MAME 0.288, left out -->
+        <dip name="Flip Screen" bits="1" ids="Off,On"/>
+        <dip name="Service Mode" bits="2" ids="Off,On"/>
+        <dip name="Demo Sounds" bits="3" ids="Off,On" values="1,0"/>
+        <dip name="Coin A (World)" bits="4,5" ids="4C/1C,3C/1C,2C/1C,1C/1C" values="3,2,1,0"/>
+        <dip name="Coin A (Other)" bits="4,5" ids="2C/1C,1C/1C,2C/3C,1C/2C" values="2,0,3,1"/>
+        <dip name="Coin B (World)" bits="6,7" ids="1C/2C,1C/3C,1C/4C,1C/6C"/>
+        <dip name="Coin B (Other)" bits="6,7" ids="2C/1C,1C/1C,2C/3C,1C/2C" values="2,0,3,1"/>
+        <!-- DSWB -->
+        <dip name="Difficulty" bits="8,9" ids="Easy,Medium,Hard,Hardest" values="1,0,2,3"/>
+        <dip name="Bonus Life" bits="10,11" ids="30K every 100K,50K and 100K,100K only,None"/>
+        <dip name="Lives" bits="12,13" ids="1,2,3,5" values="3,2,0,1"/>
+        <dip name="Invulnerability" bits="14" ids="Off,On"/>
+        <!-- bit 15 Unused: Unused in MAME 0.288, left out -->
+        <!-- TJUMP -->
+        <dip name="Territory" bits="16,17" ids="World/Taito Japan,US/Toaplan,US/Taito America,Japan/Taito Corp" values="2,3,1,0"/>
+        <dip name="Unknown (JP3)" bits="18" ids="Off,On"/>
+        <dip name="Unknown (JP4)" bits="19" ids="Off,On"/>
+    </switches>
+
+    <buttons names="Shot,Jump,Rapid Shot,-,Start,Coin,Pause,Slow Scroll,-,Save State" default="A,B,X,Start,Select,R,Y,L"/>
+
+    <rom index="1">
+        <part>08</part>
+    </rom>
+
+    <rom index="0" zip="demonwld4.zip|demonwld.zip" md5="None">
+        <!-- maincpu - starts at 0x0 -->
+        <interleave output="16">
+            <part name="o16-10.bin" crc="6f7468e0" map="01"/>
+            <part name="o16-09.bin" crc="a572f5f7" map="10"/>
+        </interleave>
+        <part repeat="0x40000">FF</part>
+
+        <!-- gfx1 - starts at 0x80000 -->
+        <interleave output="32">
+            <part name="rom05" crc="6506c982" map="0001"/>
+            <part name="rom07" crc="a3a0d993" map="0010"/>
+            <part name="rom06" crc="4fc5e5f3" map="0100"/>
+            <part name="rom08" crc="eb53ab09" map="1000"/>
+        </interleave>
+        <part repeat="0x80000"> FF</part>
+
+        <!-- gfx2 - starts at 0x180000 -->
+        <interleave output="32">
+            <part name="rom01" crc="1b3724e9" map="0001"/>
+            <part name="rom02" crc="7b20a44d" map="0010"/>
+            <part name="rom03" crc="2cacdcd0" map="0100"/>
+            <part name="rom04" crc="76fd3201" map="1000"/>
+        </interleave>
+
+        <!-- copy of audiocpu + dsp at 0x200000, so SDRAM matches the standalone image below 0x209000 -->
+        <part name="rom11" crc="397eca1b"/>
+        <interleave output="16">
+            <part name="dsp_21.bin" crc="2d135376" map="01"/>
+            <part name="dsp_22.bin" crc="79389a71" map="10"/>
+        </interleave>
+        <part repeat="0x77000"> 00</part>
+
+        <!-- audiocpu - starts at 0x280000 -->
+        <part name="rom11" crc="397eca1b"/>
+        <!-- dsp - starts at 0x288000 -->
+        <interleave output="16">
+            <part name="dsp_21.bin" crc="2d135376" map="01"/>
+            <part name="dsp_22.bin" crc="79389a71" map="10"/>
+        </interleave>
+        <!-- Total 0x289000 bytes (2596 KiB) -->
+    </rom>
+
+    <rom index="3" md5="none">
+        <!-- high scores: MAME hiscore.dat 2836416, demonwld4; header, then address, length, first, last per line -->
+        <part>
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 C0 01 C2 00 C8 00 2D
+            00 C0 01 BE 00 04 00 00
+        </part>
+    </rom>
+    <nvram index="4" size="204"/>
+</misterromdescription>

@@ -1,0 +1,54 @@
+<misterromdescription>
+    <name>Pipi &amp; Bibis / Whoopee!! (prototype)</name>
+    <setname>pipibibsp</setname>
+    <rbf>Toaplan2</rbf>
+    <mameversion>0288</mameversion>
+    <year>1991</year>
+    <manufacturer>Toaplan</manufacturer>
+    <players>2</players>
+    <joystick>4-way</joystick>
+    <rotation>Horizontal</rotation>
+    <region>World</region>
+
+    <buttons names="Attack,Gal Cancel,-,Start,Coin,Pause,-,-,-,Savestates,Service,Test" default="A,B,Start,Select,R,L,,"/>
+    <switches default="00,00,02,00">
+        <dip name="Unused" bits="0" ids="Off,On" values="0,1"/>
+        <dip name="Flip Screen" bits="1" ids="Off,On" values="0,1"/>
+        <dip name="Service Mode" bits="2" ids="Off,On" values="0,1"/>
+        <dip name="Demo Sounds" bits="3" ids="Off,On" values="1,0"/>
+        <dip name="Coin A (Europe)" bits="4,5" ids="4C/1C,3C/1C,2C/1C,1C/1C" values="3,2,1,0"/>
+        <dip name="Coin A (Other)" bits="4,5" ids="2C/1C,1C/1C,2C/3C,1C/2C" values="2,0,3,1"/>
+        <dip name="Coin B (Europe)" bits="6,7" ids="1C/2C,1C/3C,1C/4C,1C/6C" values="0,1,2,3"/>
+        <dip name="Coin B (Other)" bits="6,7" ids="2C/1C,1C/1C,2C/3C,1C/2C" values="2,0,3,1"/>
+        <dip name="Difficulty" bits="8,9" ids="Easy,Normal,Hard,Very Hard" values="1,0,2,3"/>
+        <dip name="Bonus Life" bits="10,11" ids="None,200k only,200k/300k,150k/200k" values="3,2,0,1"/>
+        <dip name="Lives" bits="12,13" ids="1,2,3,5" values="3,2,0,1"/>
+        <dip name="Stop Mode" bits="14" ids="Off,On" values="0,1"/>
+        <dip name="Unused" bits="15" ids="Off,On" values="0,1"/>
+        <dip name="Region" bits="16,18" ids="World,Europe,USA,Japan (Ryouta K.),Hong Kong (Honest),Spain/Portugal (APM),World (Ryouta K.)" values="2,5,4,0,1,6,7"/>
+        <dip name="Nudity" bits="19" ids="Low,High but censored" values="1,0"/>
+    </switches>
+
+    <rom index="1">
+        <part>02 01</part>
+    </rom>
+    <rom index="5">
+        <part>01 03 02 00 a0 05 3a b1 05 d8 00 01 00 00 05 d9 00 03 05 00 05 e4 00 46 00 ff</part>
+    </rom>
+    <nvram index="2" size="82"/>
+    <rom index="0" zip="pipibibsp.zip|pipibibs.zip">
+        <interleave output="16">
+            <part name="pip_cpu_e" crc="ae3205bd" map="01"/>
+            <part name="pip_cpu_o" crc="241669a9" map="10"/>
+        </interleave>
+        <part repeat="0x40000">00</part>
+        <part name="cg_01_l" crc="21d1ef46"/>
+        <part name="cg_01_h" crc="d5726328"/>
+        <part repeat="0x80000">FF</part>
+        <part name="cg_23_l" crc="114d41d0"/>
+        <part name="cg_23_h" crc="e0468152"/>
+        <part repeat="0x80000">FF</part>
+        <part name="pip_snd" crc="8ebf183b"/>
+        <part repeat="0x78000">FF</part>
+    </rom>
+</misterromdescription>

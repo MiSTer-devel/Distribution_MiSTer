@@ -1,0 +1,77 @@
+<misterromdescription>
+    <name>Hoccer</name>
+    <region>World</region>
+    <homebrew>no</homebrew>
+    <bootleg>no</bootleg>
+    <version></version>
+    <alternative></alternative>
+    <platform></platform>
+    <series>Hoccer</series>
+    <year>1983</year>
+    <manufacturer>Eastern Micro Electronics, Inc.</manufacturer>
+    <category>Sports</category>
+
+    <setname>hoccer</setname>
+    <parent>hoccer</parent>
+    <mameversion>0289</mameversion>
+    <rbf>Vastar</rbf>
+    <about></about>
+
+    <resolution>15kHz</resolution>
+    <rotation>vertical (cw)</rotation>
+    <flip>yes</flip>
+
+    <players>2 (alternating)</players>
+    <joystick>8-way</joystick>
+    <special_controls></special_controls>
+    <num_buttons>1</num_buttons>
+    <buttons names="Fire,-,-,-,Coin,Start 1P,Start 2P,Pause,-,-,-" default="A,Select,Start,R,L"/>
+
+    <switches default="04">
+        <dip name="Cabinet" bits="0" ids="Upright,Cocktail"/>
+        <dip name="Flip Screen" bits="1" ids="Off,On"/>
+        <dip name="Difficulty" bits="2,3" ids="Easy,Normal,Hard,Hardest"/>
+        <dip name="Lives" bits="4,5" ids="3,4,5,6"/>
+        <dip name="Coinage" bits="6,7" ids="2C/1C,1C/1C,1C/2C,1C/3C" values="3,0,1,2"/>
+    </switches>
+
+    <!-- Index 1: Config -->
+    <rom index="1">
+        <part>
+            21 90 00 03 00 00 00 04 FF FF 80 80 80 00 80 80
+            01 02 00 00 00 00 03 04 09 0A 00 00 00 00 0B 0C
+            11 12 13 14 05 0D 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+        </part>
+    </rom>
+
+    <!-- Index 0: ROM -->
+    <rom index="0" md5="none" zip="hoccer.zip">
+        <part crc="12e96635" name="hr1.cpu"/>
+        <part crc="cf1fc328" name="hr2.cpu"/>
+        <part crc="048a0659" name="hr3.cpu"/>
+        <part crc="9a788a2c" name="hr4.cpu"/>
+        <part repeat="0x4000">00</part>
+        <part crc="02808294" name="hr.c"/>
+        <part repeat="0x2000">00</part>
+        <part crc="d33aa980" name="hr.d"/>
+        <part repeat="0x2000">00</part>
+        <part crc="896521d7" name="hr.1b"/>
+        <part crc="2efdd70b" name="hr.1c"/>
+    </rom>
+
+    <!-- Index 3: Hiscore -->
+    <rom index="3" md5="none">
+        <part>
+            00 57 5C 29 00 FF 00 02 00 02 00 01 11 11 00 00
+            00 00 85 50 00 32 00 01
+            00 00 85 CA 00 06 00 00
+        </part>
+    </rom>
+    <!-- Index 4: NVRAM -->
+    <rom index="4"></rom>
+    <nvram index="4" size="56"></nvram>
+
+    <remark>Hoccer (Newer) (Eastern Micro Electronics, Inc.)</remark>
+    <mratimestamp>20261211000000</mratimestamp>
+</misterromdescription>

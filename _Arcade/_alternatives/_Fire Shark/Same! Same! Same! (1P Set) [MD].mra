@@ -1,0 +1,86 @@
+<misterromdescription>
+    <name>Same! Same! Same! (1P Set)</name>
+    <setname>samesame</setname>
+    <rbf>Toaplan1</rbf>
+    <mameversion>0288</mameversion>
+    <year>1989</year>
+    <manufacturer>Toaplan</manufacturer>
+    <players>2</players>
+    <joystick>8-way</joystick>
+    <rotation>Vertical (CCW)</rotation>
+    <region>Japan</region>
+
+    <switches default="01,00,00">
+        <!-- DSWA -->
+        <dip name="Cabinet" bits="0" ids="Cocktail,Upright"/>
+        <dip name="Flip Screen" bits="1" ids="Off,On"/>
+        <dip name="Service Mode" bits="2" ids="Off,On"/>
+        <dip name="Demo Sounds" bits="3" ids="Off,On" values="1,0"/>
+        <dip name="Coin A" bits="4,5" ids="2C/1C,1C/1C,2C/3C,1C/2C" values="2,0,3,1"/>
+        <dip name="Coin B" bits="6,7" ids="2C/1C,1C/1C,2C/3C,1C/2C" values="2,0,3,1"/>
+        <!-- DSWB -->
+        <dip name="Difficulty" bits="8,9" ids="Easy,Medium,Hard,Hardest" values="1,0,2,3"/>
+        <dip name="Bonus Life" bits="10,11" ids="50K every 150K,70K every 200K,100K,None" values="1,0,2,3"/>
+        <dip name="Lives" bits="12,13" ids="2,3,4,5" values="3,0,2,1"/>
+        <dip name="Invulnerability" bits="14" ids="Off,On"/>
+        <dip name="Allow Continue" bits="15" ids="No,Yes" values="1,0"/>
+        <!-- TJUMP -->
+        <dip name="Unknown (JP1)" bits="16" ids="Off,On"/>
+        <dip name="Unknown (JP2)" bits="17" ids="Off,On"/>
+        <dip name="Unknown (JP3)" bits="18" ids="Off,On"/>
+        <dip name="Unknown (JP4)" bits="19" ids="Off,On"/>
+    </switches>
+
+    <buttons names="Shot,Bomb,-,-,Start,Coin,Pause,Slow Scroll,-,Save State" default="A,B,Start,Select,R,Y,L"/>
+
+    <rom index="1">
+        <part>06</part>
+    </rom>
+
+    <rom index="0" zip="samesame.zip|fireshrk.zip" md5="None">
+        <!-- maincpu - starts at 0x0 -->
+        <interleave output="16">
+            <part name="o17_09.8j" crc="3f69e437" map="01"/>
+            <part name="o17_10.8l" crc="4e723e0a" map="10"/>
+        </interleave>
+        <part repeat="0x30000"> FF</part>
+        <interleave output="16">
+            <part name="o17_11.7j" crc="be07d101" map="01"/>
+            <part name="o17_12.7l" crc="ef698811" map="10"/>
+        </interleave>
+
+        <!-- gfx1 - starts at 0x80000 -->
+        <interleave output="32">
+            <part name="o17_05.12j" crc="565315f8" map="0001"/>
+            <part name="o17_06.13j" crc="95262d4c" map="0010"/>
+            <part name="o17_07.12l" crc="4c4b735c" map="0100"/>
+            <part name="o17_08.13l" crc="95c6586c" map="1000"/>
+        </interleave>
+        <part repeat="0x80000"> FF</part>
+
+        <!-- gfx2 - starts at 0x180000 -->
+        <interleave output="32">
+            <part name="o17_01.1d" crc="ea12e491" map="0001"/>
+            <part name="o17_02.3d" crc="32a13a9f" map="0010"/>
+            <part name="o17_03.5d" crc="68723dc9" map="0100"/>
+            <part name="o17_04.7d" crc="fe0ecb13" map="1000"/>
+        </interleave>
+        <part repeat="0x80000"> FF</part>
+
+        <!-- audiocpu - starts at 0x280000 -->
+        <part name="hd647180_tp-017.8m" crc="43523032"/>
+
+        <!-- Total 0x288000 bytes - 2592 kBytes -->
+    </rom>
+
+    <rom index="3" md5="none">
+        <!-- high scores: MAME hiscore.dat 2836416, samesame; header, then address, length, first, last per line -->
+        <part>
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 0C 17 78 01 94 00 01
+            00 0C 18 B9 00 01 26 26
+            00 0C 1A 4F 00 21 2D 00
+        </part>
+    </rom>
+    <nvram index="4" size="438"/>
+</misterromdescription>

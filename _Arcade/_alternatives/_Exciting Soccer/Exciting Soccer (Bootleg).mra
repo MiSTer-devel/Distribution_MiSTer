@@ -1,0 +1,83 @@
+<misterromdescription>
+    <name>Exciting Soccer (Bootleg)</name>
+    <region>World</region>
+    <homebrew>no</homebrew>
+    <bootleg>yes</bootleg>
+    <version></version>
+    <alternative></alternative>
+    <platform></platform>
+    <series>Exciting Soccer</series>
+    <year>1983</year>
+    <manufacturer>bootleg (Kazutomi)</manufacturer>
+    <category>Sports</category>
+
+    <setname>exctsccrb</setname>
+    <parent>exctsccr</parent>
+    <mameversion>0289</mameversion>
+    <rbf>ChampionBaseball</rbf>
+    <about></about>
+
+    <resolution>15kHz</resolution>
+    <rotation>vertical (ccw)</rotation>
+    <flip>yes</flip>
+
+    <players>2 (alternating)</players>
+    <joystick>8-way</joystick>
+    <special_controls></special_controls>
+    <num_buttons>2</num_buttons>
+    <buttons names="Kick,Chase,-,-,Coin,Start 1P,Start 2P,Pause,-,-,-" default="A,B,Select,Start,R,L"/>
+
+    <switches default="13">
+        <dip name="Coinage" bits="0,1" ids="2C/1C,A 1C/1C B 3C/1C,A 1C/2C B 1C/4C,A 1C/3C B 1C/6C" values="2,3,1,0"/>
+        <dip name="Demo Sounds" bits="2" ids="Off,On" values="1,0"/>
+        <dip name="Cabinet" bits="3" ids="Upright,Cocktail"/>
+        <dip name="Difficulty" bits="4" ids="Easy,Hard" values="1,0"/>
+        <dip name="Game Time" bits="5,6" ids="1 Min.,2 Min.,3 Min.,4 Min." values="1,0,3,2"/>
+    </switches>
+
+    <!-- Index 1: Config -->
+    <rom index="1">
+        <part>
+            0A 10 00 00 FF FF FF 13 FF FF 80 80 80 00 80 80
+            05 00 00 06 01 03 04 02 0D 00 00 0E 09 0B 0C 0A
+            13 14 11 12 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+        </part>
+    </rom>
+
+    <!-- Index 0: ROM -->
+    <rom index="0" md5="none" zip="exctsccrb.zip|exctsccr.zip">
+        <part crc="997c6a82" name="es-1.e2"/>
+        <part crc="5c66e792" name="es-2.g2"/>
+        <part crc="e0d504c0" name="es-3.h2"/>
+        <part repeat="0x2000">00</part>
+        <part crc="99e87b78" name="es-a.k2"/>
+        <part crc="8b3db794" name="es-b.l2"/>
+        <part crc="7bed2f81" name="es-c.m2"/>
+        <part repeat="0xA000">00</part>
+        <part crc="c342229b" name="4_a5.bin"/>
+        <part crc="eda40e32" name="6_c5.bin"/>
+        <part crc="35f4f8c9" name="5_b5.bin"/>
+        <part crc="7f9cace2" name="2_k5.bin"/>
+        <part crc="db2d9e0d" name="3_l5.bin"/>
+        <part crc="b77931ac" name="alpha-8201_44801a75_2f25.bin"/>
+        <part crc="d9b10bf0" name="prom1.e1"/>
+        <part crc="b5db1c2c" name="prom3.k5"/>
+        <part crc="8a9c0edf" name="prom2.8r"/>
+    </rom>
+
+    <!-- Index 3: Hiscore -->
+    <rom index="3" md5="none">
+        <part>
+            00 31 80 00 00 FF 00 02 00 02 00 01 11 11 00 00
+            00 00 8C 90 00 30 4D 00
+            00 00 8C 60 00 03 02 00
+        </part>
+    </rom>
+    <!-- Index 4: NVRAM -->
+    <rom index="4"></rom>
+    <nvram index="4" size="51"></nvram>
+
+    <remark>Exciting Soccer (Bootleg) (Kazutomi Bootleg)</remark>
+    <mratimestamp>20261030000000</mratimestamp>
+</misterromdescription>

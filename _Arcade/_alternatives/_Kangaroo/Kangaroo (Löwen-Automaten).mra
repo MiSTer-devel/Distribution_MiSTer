@@ -1,0 +1,87 @@
+<misterromdescription>
+    <name>Kangaroo (Löwen-Automaten)</name>
+    <region>World</region>
+    <homebrew>no</homebrew>
+    <bootleg>no</bootleg>
+    <version></version>
+    <alternative></alternative>
+    <platform></platform>
+    <series>Kangaroo</series>
+    <year>1982</year>
+    <manufacturer>Sun Electronics (Löwen-Automaten license)</manufacturer>
+    <category>Platform</category>
+
+    <setname>kangarool</setname>
+    <parent>kangaroo</parent>
+    <mameversion>0289</mameversion>
+    <rbf>Kangaroo</rbf>
+    <about></about>
+
+    <resolution>15kHz</resolution>
+    <rotation>vertical (cw)</rotation>
+    <flip>yes</flip>
+
+    <players>2 (alternating)</players>
+    <joystick>8-way</joystick>
+    <special_controls></special_controls>
+    <num_buttons>2</num_buttons>
+    <buttons names="Jump,Punch,-,-,Coin,Start 1P,Start 2P,Pause,-,-,-" default="A,B,Select,Start,R,L"/>
+
+    <switches default="00,00,00">
+        <dip name="Lives" bits="0" ids="3,5"/>
+        <dip name="Difficulty" bits="1" ids="Easy,Hard"/>
+        <dip name="Bonus Life" bits="2,3" ids="10000 30000,20000 40000,10000,None" values="2,3,1,0"/>
+        <dip name="Coinage" bits="4,7" ids="A 2C/1C B 2C/1C,A 2C/1C B 1C/3C,A 1C/1C B 1C/1C,A 1C/1C B 1C/2C,A 1C/1C B 1C/3C,A 1C/1C B 1C/4C,A 1C/1C B 1C/5C,A 1C/1C B 1C/6C,A 1C/2C B 1C/2C,A 1C/2C B 1C/4C,A 1C/2C B 1C/5C,A 1C/2C B 1C/6C,A 1C/2C B 1C/10C,A 1C/2C B 1C/11C,A 1C/2C B 1C/12C,Free Play" values="1,2,0,3,4,5,6,7,8,9,10,14,11,12,13,15"/>
+        <dip name="Music" bits="13" ids="Off,On" values="1,0"/>
+        <dip name="Cabinet" bits="14" ids="Upright,Cocktail"/>
+        <dip name="Flip Screen" bits="15" ids="Off,On"/>
+        <dip name="Service Mode" bits="23" ids="Off,On"/>
+    </switches>
+
+    <!-- Index 1: Config -->
+    <rom index="1">
+        <part>
+            00 90 00 03 00 00 00 00 FF FF 00 01 02 80 80 80
+            00 00 00 00 00 00 00 00 16 13 14 11 12 00 00 00
+            04 03 01 02 06 00 00 00 0C 0B 09 0A 0E 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+        </part>
+    </rom>
+
+    <!-- Index 0: ROM -->
+    <rom index="0" md5="none" zip="kangarool.zip|kangaroo.zip">
+        <part crc="0d18c581" name="tvg_75.ic7"/>
+        <part crc="5978d37a" name="tvg_76.ic8"/>
+        <part crc="522d1097" name="tvg_77.ic9"/>
+        <part crc="063da970" name="tvg_78.ic10"/>
+        <part crc="9e5cf8ca" name="tvg_79.ic16"/>
+        <part crc="62df0271" name="tvg_80.ic17"/>
+        <part repeat="0x4000">00</part>
+        <part crc="fb449bfd" name="tvg_81.ic24"/>
+        <part repeat="0x5000">00</part>
+        <part crc="c0446ca6" name="tvg_83.ic76"/>
+        <part crc="72c52695" name="tvg_85.ic77"/>
+        <part crc="e4cb26c2" name="tvg_84.ic52"/>
+        <part crc="9e6a599f" name="tvg_86.ic53"/>
+        <part repeat="0x14000">00</part>
+        <part crc="57766f69" name="tvg_82.ic28"/>
+        <part repeat="0x1800">00</part>
+        <part crc="04ca58ee" name="mb8841_477m.ic29"/>
+    </rom>
+
+    <!-- Index 3: Hiscore -->
+    <rom index="3" md5="none">
+        <part>
+            02 F9 B8 00 00 FF 00 02 00 02 00 01 11 11 00 00
+            00 00 E1 A0 00 3C 00 00
+            00 00 E3 00 00 06 00 00
+            00 00 E3 02 00 01 05 05
+        </part>
+    </rom>
+    <!-- Index 4: NVRAM -->
+    <rom index="4"></rom>
+    <nvram index="4" size="67"></nvram>
+
+    <remark>Kangaroo (Löwen-Automaten) (Sun Electronics (Löwen-Automaten License))</remark>
+    <mratimestamp>20261030000000</mratimestamp>
+</misterromdescription>

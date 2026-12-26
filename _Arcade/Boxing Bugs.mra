@@ -1,0 +1,42 @@
+<misterromdescription>
+	<name>Boxing Bugs</name>
+	<setname>boxingb</setname>
+	<year>1981</year>
+	<manufacturer>Cinematronics</manufacturer>
+	<category>Shooter</category>
+	<rbf>CineColor</rbf>
+	<rotation>horizontal</rotation>
+	<players>2</players>
+	<joystick>Rotary</joystick>
+	<num_buttons>3</num_buttons>
+	<mameversion>0244</mameversion>
+	<buttons names="Cannon,Glove,Start 1/Panic,Start 2/Panic,Coin,Pause" default="A,B,Start,Select,R,L"/>
+	<switches default="EF">
+		<dip name="Coinage" bits="0,1" ids="1 Coin 1 Credit,2 Coins 1 Credit,2 Coins 3 Credits,4 Coins 3 Credits" values="3,1,2,0"/>
+		<dip name="Lives" bits="2" ids="3,5" values="1,0"/>
+		<dip name="Bonus Life" bits="3" ids="30000,50000" values="0,1"/>
+		<dip name="Demo Sounds" bits="4" ids="On,Off" values="0,1"/>
+		<dip name="Free Play" bits="5" ids="Off,On" values="1,0"/>
+		<dip name="Service Mode" bits="6" ids="Off,On" values="1,0"/>
+		<dip name="Bookkeeping" bits="7" ids="Off,On" values="1,0"/>
+	</switches>
+	<rom index="1"><part>01</part></rom>
+	<rom index="0" zip="boxingb.zip" type="merged|nonmerged" md5="none">
+		<interleave output="16">
+			<part name="u1a" crc="d3115b0f" map="01"/>
+			<part name="u1b" crc="3a44268d" map="10"/>
+		</interleave>
+		<interleave output="16">
+			<part name="u2a" crc="c97a9cbb" map="01"/>
+			<part name="u2b" crc="98d34ff5" map="10"/>
+		</interleave>
+		<interleave output="16">
+			<part name="u3a" crc="5bb3269b" map="01"/>
+			<part name="u3b" crc="85bf83ad" map="10"/>
+		</interleave>
+		<interleave output="16">
+			<part name="u4a" crc="25b51799" map="01"/>
+			<part name="u4b" crc="7f41de6a" map="10"/>
+		</interleave>
+	</rom>
+</misterromdescription>

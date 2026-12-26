@@ -1,0 +1,82 @@
+<misterromdescription>
+    <name>Champion Base Ball Part-2</name>
+    <region>World</region>
+    <homebrew>no</homebrew>
+    <bootleg>no</bootleg>
+    <version></version>
+    <alternative></alternative>
+    <platform></platform>
+    <series>Champion Base Ball Part-2</series>
+    <year>1983</year>
+    <manufacturer>Alpha Denshi Co. (Sega license)</manufacturer>
+    <category>Sports</category>
+
+    <setname>champbb2</setname>
+    <parent>champbb2</parent>
+    <mameversion>0289</mameversion>
+    <rbf>ChampionBaseball</rbf>
+    <about></about>
+
+    <resolution>15kHz</resolution>
+    <rotation>horizontal</rotation>
+    <flip>yes</flip>
+
+    <players>2 (alternating)</players>
+    <joystick>8-way</joystick>
+    <special_controls></special_controls>
+    <num_buttons>3</num_buttons>
+    <buttons names="Throw,Steal,Changes,-,Coin,Start 1P,Start 2P,Pause,-,-,-" default="A,B,X,Select,Start,R,L"/>
+
+    <switches default="26">
+        <dip name="Coinage" bits="0,1" ids="A 2/1 B 3/2,A 1/1 B 2/1,A 1/2 B 1/6,A 1/3 B 1/6" values="3,2,1,0"/>
+        <dip name="Flip Screen" bits="2" ids="Off,On" values="1,0"/>
+        <dip name="Demo Sounds" bits="3" ids="Off,On" values="1,0"/>
+        <dip name="Cabinet" bits="4" ids="Upright,Cocktail"/>
+        <dip name="Difficulty" bits="5" ids="Easy,Hard" values="1,0"/>
+    </switches>
+
+    <!-- Index 1: Config -->
+    <rom index="1">
+        <part>
+            04 00 00 00 FF FF FF 26 FF FF 80 80 80 00 80 80
+            05 00 07 06 01 03 04 02 0D 00 0F 0E 09 0B 0C 0A
+            13 14 11 12 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+        </part>
+    </rom>
+
+    <!-- Index 0: ROM -->
+    <rom index="0" md5="none" zip="champbb2.zip">
+        <part crc="528e3c78" name="epr5932"/>
+        <part crc="17b6057e" name="epr5929"/>
+        <part crc="b6570a90" name="epr5930"/>
+        <part repeat="0x1800">00</part>
+        <part crc="0592434d" name="epr5931"/>
+        <part crc="26ab3e16" name="epr5933"/>
+        <part crc="7c01715f" name="epr5934"/>
+        <part crc="3c911786" name="epr5935"/>
+        <part repeat="0xA000">00</part>
+        <part crc="c4a4df75" name="epr5936"/>
+        <part repeat="0x2000">00</part>
+        <part crc="5c80ec42" name="epr5937"/>
+        <part repeat="0x2000">00</part>
+        <part crc="edabac6c" name="alpha-8302_44801b35.bin"/>
+        <part crc="f5ce825e" name="pr5957"/>
+        <part crc="872dd450" name="pr5956"/>
+    </rom>
+
+    <!-- Index 3: Hiscore -->
+    <rom index="3" md5="none">
+        <part>
+            02 9C 40 00 00 FF 00 02 00 02 00 01 11 11 00 00
+            00 00 8C 30 00 2F 40 00
+            00 00 8C 5C 00 01 05 05
+        </part>
+    </rom>
+    <!-- Index 4: NVRAM -->
+    <rom index="4"></rom>
+    <nvram index="4" size="48"></nvram>
+
+    <remark>Champion Base Ball Part-2 (Set 1) (Alpha Denshi Co. (Sega License))</remark>
+    <mratimestamp>20261030000000</mratimestamp>
+</misterromdescription>

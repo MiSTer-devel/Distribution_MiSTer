@@ -1,0 +1,88 @@
+<misterromdescription>
+    <name>Ninjakun Majou No Bouken</name>
+    <region>World</region>
+    <homebrew>no</homebrew>
+    <bootleg>no</bootleg>
+    <version></version>
+    <alternative></alternative>
+    <platform></platform>
+    <series>Ninja-Kun</series>
+    <year>1984</year>
+    <manufacturer>UPL (Taito license)</manufacturer>
+    <category>Platform</category>
+
+    <setname>ninjakun</setname>
+    <parent>ninjakun</parent>
+    <mameversion>0289</mameversion>
+    <rbf>UPLFramebuffer</rbf>
+    <about></about>
+
+    <resolution>15kHz</resolution>
+    <rotation>horizontal</rotation>
+    <flip>yes</flip>
+
+    <players>2 (alternating)</players>
+    <joystick>2-way</joystick>
+    <special_controls></special_controls>
+    <num_buttons>2</num_buttons>
+    <buttons names="Shuriken,Jump,-,-,Coin,Start 1P,Start 2P,Pause,-,-,-" default="A,B,Select,Start,R,L"/>
+
+    <switches default="3F,AC,EF">
+        <dip name="Service Mode" bits="6" ids="Off,On"/>
+        <dip name="Cabinet" bits="8" ids="Upright,Cocktail"/>
+        <dip name="Lives" bits="9,10" ids="2,3,4,5" values="1,2,3,0"/>
+        <dip name="First Bonus" bits="11" ids="30000,40000" values="1,0"/>
+        <dip name="Second Bonus" bits="12,13" ids="No Bonus,Every 30000,Every 50000,Every 70000" values="0,1,3,2"/>
+        <dip name="Demo Sounds" bits="14" ids="Off,On" values="1,0"/>
+        <dip name="Difficulty" bits="15" ids="Normal,Hard" values="1,0"/>
+        <dip name="Coinage" bits="16,18" ids="4C/1C,3C/1C,4C/2C,2C/1C,3C/2C,2C/2C,1C/1C,1C/2C" values="4,5,0,6,1,2,7,3"/>
+        <dip name="High Score Names" bits="19" ids="3 Letters,8 Letters"/>
+        <dip name="Allow Continue" bits="20" ids="No,Yes" values="1,0"/>
+        <dip name="Free Play" bits="22" ids="Off,On" values="1,0"/>
+        <dip name="Infinite Lives (If Free Play)" bits="23" ids="Off,On" values="1,0"/>
+    </switches>
+
+    <!-- Index 1: Config -->
+    <rom index="1">
+        <part>
+            01 00 00 00 3F 3F F3 AC EF FF 80 00 80 01 02 80
+            03 04 06 05 00 13 00 00 0B 0C 0E 0D 00 14 00 11
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            16
+        </part>
+    </rom>
+
+    <!-- Index 0: ROM -->
+    <rom index="0" md5="none" zip="ninjakun.zip">
+        <part crc="1c1dc141" name="ninja-1.7a"/>
+        <part crc="39cc7d37" name="ninja-2.7b"/>
+        <part crc="d542bfe3" name="ninja-3.7d"/>
+        <part crc="a57385c6" name="ninja-4.7e"/>
+        <part crc="a74c4297" name="ninja-6.7n"/>
+        <part crc="53a72039" name="ninja-7.7p"/>
+        <part crc="4a99d857" name="ninja-8.7s"/>
+        <part crc="dede49e4" name="ninja-9.7t"/>
+        <part crc="0d55664a" name="ninja-10.2c"/>
+        <part crc="12ff9597" name="ninja-11.2d"/>
+        <part crc="e9b75807" name="ninja-12.4c"/>
+        <part crc="1760ed2c" name="ninja-13.4d"/>
+        <part repeat="0x30000">00</part>
+        <part crc="164a42c4" name="ninja-5.7h"/>
+    </rom>
+
+    <!-- Index 3: Hiscore -->
+    <rom index="3" md5="none">
+        <part>
+            39 ED 9C 00 00 FF 00 02 00 02 00 01 11 11 00 00
+            00 00 E0 A3 00 37 00 20
+            00 00 C0 8C 00 07 22 10
+        </part>
+    </rom>
+    <!-- Index 4: NVRAM -->
+    <rom index="4"></rom>
+    <nvram index="4" size="62"></nvram>
+
+    <remark>Ninjakun Majou No Bouken (UPL (Taito License))</remark>
+    <mratimestamp>20261030000000</mratimestamp>
+</misterromdescription>

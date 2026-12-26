@@ -1,0 +1,87 @@
+<misterromdescription>
+    <name>Net Wars</name>
+    <region>World</region>
+    <homebrew>no</homebrew>
+    <bootleg>no</bootleg>
+    <version></version>
+    <alternative></alternative>
+    <platform></platform>
+    <series>Net Wars</series>
+    <year>1983</year>
+    <manufacturer>Orca (Esco Trading Co license)</manufacturer>
+    <category>Shooter</category>
+
+    <setname>netwars</setname>
+    <parent>netwars</parent>
+    <mameversion>0289</mameversion>
+    <rbf>Vastar</rbf>
+    <about></about>
+
+    <resolution>15kHz</resolution>
+    <rotation>vertical (cw)</rotation>
+    <flip>yes</flip>
+
+    <players>2 (alternating)</players>
+    <joystick>4-way</joystick>
+    <special_controls></special_controls>
+    <num_buttons>1</num_buttons>
+    <buttons names="Fire,-,-,-,Coin,Start 1P,Start 2P,Pause,-,-,-" default="A,Select,Start,R,L"/>
+
+    <switches default="00,40">
+        <dip name="Difficulty" bits="1" ids="Easy,Hard"/>
+        <dip name="Lives" bits="8,9" ids="3,4,5,6"/>
+        <dip name="Coinage" bits="10,12" ids="2C/1C,3C/2C,1C/1C,1C/2C,1C/3C,1C/4C,1C/6C,Free Play" values="5,6,0,1,2,3,4,7"/>
+        <dip name="Bonus Life" bits="13" ids="20k and 50k,40k and 70k"/>
+        <dip name="Cabinet" bits="14" ids="Upright,Cocktail" values="1,0"/>
+        <dip name="Reset on Check Error" bits="15" ids="No,Yes" values="1,0"/>
+    </switches>
+
+    <!-- Index 1: Config -->
+    <rom index="1">
+        <part>
+            85 91 00 01 00 00 00 40 FF FF 80 80 00 01 80 80
+            13 14 0B 0C 09 02 0A 00 00 11 00 04 01 0D 05 03
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+        </part>
+    </rom>
+
+    <!-- Index 0: ROM -->
+    <rom index="0" md5="none" zip="netwars.zip">
+        <part crc="8e782991" name="netw3.4f"/>
+        <part crc="6e219f61" name="netw4.4h"/>
+        <part repeat="0x4000">00</part>
+        <part crc="53939e16" name="netw1.4n"/>
+        <part crc="c096317a" name="netw2.4r"/>
+        <part repeat="0x2000">00</part>
+        <part crc="87b65625" name="netw10.4e"/>
+        <part crc="830d0218" name="netw9.4d"/>
+        <part repeat="0x2000">00</part>
+        <part crc="2320277e" name="netw8.4b"/>
+        <part crc="25cc5b7f" name="netw7.4a"/>
+        <part crc="f3ae1fe2" name="mmi6301.1f"/>
+        <part crc="c44c3771" name="mmi6301.1h"/>
+    </rom>
+
+    <!-- Index 3: Hiscore -->
+    <rom index="3" md5="none">
+        <part>
+            04 8B 40 00 00 FF 00 02 00 02 00 01 11 11 00 00
+            00 00 58 90 00 06 00 00
+            00 00 80 40 00 01 24 24
+            00 00 80 60 00 01 00 00
+            00 00 80 80 00 01 00 00
+            00 00 80 A0 00 01 00 00
+            00 00 80 C0 00 01 00 00
+            00 00 80 E0 00 01 01 01
+            00 00 81 00 00 01 24 24
+            00 00 81 10 00 01 24 24
+        </part>
+    </rom>
+    <!-- Index 4: NVRAM -->
+    <rom index="4"></rom>
+    <nvram index="4" size="14"></nvram>
+
+    <remark>Net Wars (Orca (Esco Trading Co License))</remark>
+    <mratimestamp>20261211000000</mratimestamp>
+</misterromdescription>

@@ -1,0 +1,78 @@
+<misterromdescription>
+    <name>Zoo Keeper (Set 2)</name>
+    <region>World</region>
+    <homebrew>no</homebrew>
+    <bootleg>no</bootleg>
+    <version></version>
+    <alternative></alternative>
+    <platform></platform>
+    <series>Zoo Keeper</series>
+    <year>1982</year>
+    <manufacturer>Taito America Corporation</manufacturer>
+    <category>Action</category>
+
+    <setname>zookeep2</setname>
+    <parent>zookeep</parent>
+    <mameversion>0289</mameversion>
+    <rbf>Qix</rbf>
+    <about></about>
+
+    <resolution>15kHz</resolution>
+    <rotation>horizontal</rotation>
+    <flip>yes</flip>
+
+    <players>2 (alternating)</players>
+    <joystick>8-way</joystick>
+    <special_controls></special_controls>
+    <num_buttons>0</num_buttons>
+    <buttons names="Jump,-,Test Advance,-,Coin,Start 1P,Start 2P,Pause,-,-,-,-,Test Next Line,Test Slew Up,Test Slew Down" default="A,X,Select,Start,R,L"/>
+
+    <switches default="">
+
+    </switches>
+
+    <!-- Index 1: Config -->
+    <rom index="1">
+        <part>
+            04 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00
+        </part>
+    </rom>
+
+    <!-- Index 0: ROM -->
+    <rom index="0" md5="none" zip="zookeep2.zip|zookeep.zip">
+        <part crc="4e40d8dc" name="za12.u12"/>
+        <part crc="eebd5248" name="za13.u13"/>
+        <part crc="fab43297" name="za14.u14"/>
+        <part crc="ef8cd67c" name="za15.u15"/>
+        <part crc="ccfc15bc" name="za16.u16"/>
+        <part crc="358013f4" name="za17.u17"/>
+        <part crc="37886afe" name="za18.u18"/>
+        <part crc="ec01760e" name="za19.red.u19"/>
+        <part crc="dc0c3cbd" name="za5.u5"/>
+        <part crc="27c787dd" name="za6.u6"/>
+        <part crc="1479f480" name="za7.u7"/>
+        <part crc="4c96cdb2" name="za8.u8"/>
+        <part crc="a4f7d9e0" name="za9.u9"/>
+        <part crc="05df1a5a" name="za10.u10"/>
+        <part crc="cc4d0aee" name="za3.u3"/>
+        <part crc="ec3b10b1" name="za4.u4"/>
+        <part crc="779b8558" name="za25.u25"/>
+        <part crc="60a810ce" name="za26.u26"/>
+        <part crc="99ed424e" name="za27.u27"/>
+    </rom>
+
+    <!-- Index 2: ROM -->
+    <rom index="2" md5="none" zip="zookeep2.zip|zookeep.zip">
+        <part crc="364d3557" name="za_coin.bin"/>
+    </rom>
+
+    <!-- Index 4: NVRAM -->
+    <rom index="4"></rom>
+    <nvram index="4" size="1024"></nvram>
+
+    <remark>Zoo Keeper (Set 2) (Taito America Corporation)</remark>
+    <mratimestamp>20261030000000</mratimestamp>
+</misterromdescription>

@@ -1,0 +1,74 @@
+<misterromdescription>
+    <name>Armed Police Unit Gallop (Japan, M84 hardware)</name>
+    <mameversion>0287</mameversion>
+    <parent>cosmccop</parent>
+    <setname>gallop</setname>
+    <year>1991</year>
+    <manufacturer>Irem</manufacturer>
+    <category>Shooter</category>
+    <rbf>IremM84</rbf>
+    <rotation>horizontal</rotation>
+
+    <joystick>8-way</joystick>
+    <num_buttons>2</num_buttons>
+    <buttons default="B,A,Start,Select,R,L" names="Button 1,Button 2,-,-,Start,Coin,Pause,SS,P2 Start"></buttons>
+    <switches default="40,06">
+        <dip bits="0,1" ids="3,2,4,5" name="Lives"></dip>
+        <dip bits="2,3" ids="Normal,Easy,Hard,Very Easy" name="Difficulty"></dip>
+        <dip bits="5" ids="Yes,No" name="Allow Continue"></dip>
+        <dip bits="6" ids="Off,On" name="Demo Sounds"></dip>
+        <dip bits="7" ids="Off,On" name="Service Mode"></dip>
+        <dip bits="8" ids="Off,On" name="Flip Screen"></dip>
+        <dip bits="9,10" ids="Cocktail,Unknown,Upright (2P),Upright" name="Cabinet"></dip>
+        <dip bits="11" ids="Mode 1,Mode 2" name="Coin Mode"></dip>
+        <dip bits="12,15" ids="1C/1C,2C/1C,3C/1C,4C/1C,5C/1C,6C/1C,1C/2C,1C/3C,1C/4C,1C/5C,1C/6C,2C/3C,3C/2C,4C/3C,2 Start/1 Continue,Free Play" name="Coinage (Mode 1)"></dip>
+    </switches>
+
+    <rom index="0" zip="gallop.zip|cosmccop.zip" md5="None">
+        <!-- board type: plain V35, M84, kengo_map -->
+        <part>15</part>
+
+        <!-- maincpu: 512K -->
+        <part>00 08 00 00</part>
+        <interleave output="16">
+            <part name="cc_d-h0-.ic55" crc="dac9eec3" map="10"/>
+            <part name="cc_d-l0-.ic61" crc="10e37ee1" map="01"/>
+        </interleave>
+
+        <!-- sprites -->
+        <part>01 08 00 00</part>
+        <interleave output="32">
+            <part name="cc_b-n0-.ic31" crc="9d99deaa" map="0001"/>
+            <part name="cc_b-n1-.ic21" crc="7eb083ed" map="0010"/>
+            <part name="cc_b-n2-.ic32" crc="9421489e" map="0100"/>
+            <part name="cc_b-n3-.ic22" crc="920ec735" map="1000"/>
+        </interleave>
+
+        <!-- tiles -->
+        <part>02 08 00 00</part>
+        <interleave output="32">
+            <part name="cc_d-g00-.ic51" crc="e7f3d772" map="0001"/>
+            <part name="cc_d-g10-.ic57" crc="418b4e4c" map="0010"/>
+            <part name="cc_d-g20-.ic66" crc="a4b558eb" map="0100"/>
+            <part name="cc_d-g30-.ic64" crc="f64a3166" map="1000"/>
+        </interleave>
+
+        <!-- samples -->
+        <part>05 02 00 00</part>
+        <part name="cc_d-v0-.ic14" crc="6247bade"/>
+
+        <!-- sound cpu -->
+        <part>08 01 00 00</part>
+        <part name="cc_d-sp-.ic17" crc="3e3ace60"/>
+    </rom>
+    <!-- hiscore.dat (MAME), the cosmccop entries; they also match Gallop (M84), checked in the sim -->
+    <rom index="3" md5="none">
+        <part>
+            0F 00 00 00 0F FF 00 01 00 0F 00 01 00 01 0F 00
+            00 0e 3c 5e 6e 10 41 00
+            00 0e 3d 72 03 10 06 00
+            00 0e 3d 18 3c 00 5a 00
+        </part>
+    </rom>
+    <nvram index="4" size="173"></nvram>
+</misterromdescription>

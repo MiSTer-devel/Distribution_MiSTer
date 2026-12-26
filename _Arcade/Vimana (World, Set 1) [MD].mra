@@ -1,0 +1,76 @@
+<misterromdescription>
+    <name>Vimana (World, Set 1)</name>
+    <setname>vimana</setname>
+    <rbf>Toaplan1</rbf>
+    <mameversion>0288</mameversion>
+    <year>1991</year>
+    <manufacturer>Toaplan</manufacturer>
+    <players>2</players>
+    <joystick>8-way</joystick>
+    <rotation>Vertical (CCW)</rotation>
+    <region>Europe</region>
+
+    <switches default="00,00,02">
+        <!-- DSWA -->
+        <!-- bit 0 Unused: Unused in MAME 0.288, left out -->
+        <dip name="Flip Screen" bits="1" ids="Off,On"/>
+        <dip name="Service Mode" bits="2" ids="Off,On"/>
+        <dip name="Demo Sounds" bits="3" ids="Off,On" values="1,0"/>
+        <dip name="Coin A (Europe)" bits="4,5" ids="4C/1C,3C/1C,2C/1C,1C/1C" values="3,2,1,0"/>
+        <dip name="Coin A (Other)" bits="4,5" ids="2C/1C,1C/1C,2C/3C,1C/2C" values="2,0,3,1"/>
+        <dip name="Coin B (Europe)" bits="6,7" ids="1C/2C,1C/3C,1C/4C,1C/6C"/>
+        <dip name="Coin B (Other)" bits="6,7" ids="2C/1C,1C/1C,2C/3C,1C/2C" values="2,0,3,1"/>
+        <!-- DSWB -->
+        <dip name="Difficulty" bits="8,9" ids="Easy,Normal,Hard,Very Hard" values="1,0,2,3"/>
+        <dip name="Bonus Life" bits="10,11" ids="70k 270k 200k+,100k 350k 250k+,100k Only,200k Only"/>
+        <dip name="Lives" bits="12,13" ids="2,3,4,5" values="3,0,2,1"/>
+        <dip name="Invulnerability" bits="14" ids="Off,On"/>
+        <dip name="Allow Continue" bits="15" ids="No,Yes" values="1,0"/>
+        <!-- TJUMP -->
+        <dip name="Region" bits="16,19" ids="Europe,USA,USA (Romstar),Japan (Tecmo),Japan (Tecmo),Korea,Hong Kong,Hong Kong (Honest),Taiwan,Taiwan (Spacy),???,???,???,???,???,???" values="2,1,7,0,15,4,3,8,5,6,9,10,11,12,13,14"/>
+    </switches>
+
+    <buttons names="Shot,Circle Bomb,-,-,Start,Coin,Pause,Slow Scroll,Fast Scroll,Save State" default="A,B,Start,Select,R,Y,X,L"/>
+
+    <rom index="1">
+        <part>05</part>
+    </rom>
+
+    <rom index="0" zip="vimana.zip" md5="None">
+        <!-- maincpu - starts at 0x0 -->
+        <interleave output="16">
+            <part name="tp-019_07a.12h" crc="5a4bf73e" map="01"/>
+            <part name="tp-019-08a.12k" crc="03ba27e8" map="10"/>
+        </interleave>
+        <part repeat="0x40000"> FF</part>
+
+        <!-- gfx1 - starts at 0x80000 -->
+        <interleave output="32">
+            <part name="tp-019_rom6.24f" crc="2886878d" map="0001"/>
+            <part name="tp-019_rom5.22f" crc="61a63d7a" map="0010"/>
+            <part name="tp-019_rom4.20f" crc="b0515768" map="0100"/>
+            <part name="tp-019_rom3.18f" crc="0b539131" map="1000"/>
+        </interleave>
+        <part repeat="0x80000"> FF</part>
+
+        <!-- gfx2 - starts at 0x180000 -->
+        <interleave output="32">
+            <part name="tp-019_rom1.20a" crc="cdde26cd" map="0021"/>
+            <part name="tp-019_rom2.20b" crc="1dbfc118" map="2100"/>
+        </interleave>
+
+        <!-- audiocpu - starts at 0x280000 -->
+        <part name="hd647180_tp-019.4m" crc="41a97ebe"/>
+
+        <!-- Total 0x288000 bytes - 2592 kBytes -->
+    </rom>
+
+    <rom index="3" md5="none">
+        <!-- high scores: MAME hiscore.dat 2836416, vimana; header, then address, length, first, last per line -->
+        <part>
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 48 01 98 00 F4 00 41
+        </part>
+    </rom>
+    <nvram index="4" size="244"/>
+</misterromdescription>

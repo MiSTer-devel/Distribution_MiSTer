@@ -1,0 +1,95 @@
+<misterromdescription>
+    <name>BanBam</name>
+    <region>World</region>
+    <homebrew>no</homebrew>
+    <bootleg>no</bootleg>
+    <version></version>
+    <alternative></alternative>
+    <platform></platform>
+    <series>BanBam</series>
+    <year>1984</year>
+    <manufacturer>Sun Electronics</manufacturer>
+    <category>Maze</category>
+
+    <setname>banbam</setname>
+    <parent>banbam</parent>
+    <mameversion>0289</mameversion>
+    <rbf>Kangaroo</rbf>
+    <about></about>
+
+    <resolution>15kHz</resolution>
+    <rotation>horizontal</rotation>
+    <flip>yes</flip>
+
+    <players>2 (alternating)</players>
+    <joystick>4-way</joystick>
+    <special_controls></special_controls>
+    <num_buttons>1</num_buttons>
+    <buttons names="Fire,-,-,-,Coin,Start 1P,Start 2P,Pause,-,-,-" default="A,Select,Start,R,L"/>
+
+    <switches default="02,70,00">
+        <dip name="Lives" bits="0" ids="3,5"/>
+        <dip name="Cabinet" bits="1" ids="Upright,Cocktail" values="1,0"/>
+        <dip name="Flip Screen" bits="2" ids="Off,On"/>
+        <dip name="Coin Chutes" bits="3" ids="Individual,Common"/>
+        <dip name="Coinage" bits="4,7" ids="1C 1C / 1C 1C,2C 1C / 2C 1C,2C 1C / 1C 3C,1C 1C / 1C 2C,1C 1C / 1C 3C,1C 1C / 1C 4C,1C 1C / 1C 5C,1C 1C / 1C 6C,1C 2C / 1C 2C,1C 2C / 1C 4C,1C 2C / 1C 5C,1C 2C / 1C 10C,1C 2C / 1C 11C,1C 2C / 1C 12C,1C 2C / 1C 6C,Free Play"/>
+        <dip name="Demo Sounds" bits="8" ids="Off,On" values="1,0"/>
+        <dip name="Bonus Life" bits="9,10" ids="20000 50000,20000 80000,20000,None"/>
+        <dip name="Second Practice" bits="11" ids="Off,On" values="1,0"/>
+        <dip name="Freeze" bits="15" ids="Off,On"/>
+        <dip name="Service Mode" bits="21" ids="Off,On"/>
+    </switches>
+
+    <!-- Index 1: Config -->
+    <rom index="1">
+        <part>
+            01 01 00 05 02 70 00 00 00 FF 00 01 80 80 02 80
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            04 03 01 02 05 00 00 00 0C 0B 09 0A 0D 00 00 00
+            11 12 13 14 00 00 00 16 00 00 00 00 00 00 00 00
+        </part>
+    </rom>
+
+    <!-- Index 0: ROM -->
+    <rom index="0" md5="none" zip="banbam.zip">
+        <part crc="a5aeef6e" name="ban-rom2.ic7" offset="0x0" length="0x2000"/>
+        <part crc="f91472bf" name="ban-rom3.ic8"/>
+        <part crc="436a09ef" name="ban-rom4.ic9"/>
+        <part crc="45205f86" name="ban-rom5.ic10"/>
+        <part crc="a5aeef6e" name="ban-rom2.ic7" offset="0x2000" length="0x2000"/>
+        <part crc="e36009f6" name="ban-rom1.ic2"/>
+        <part repeat="0x4000">00</part>
+        <part crc="41fc44df" name="ban-rom6.ic90"/>
+        <part crc="8b429c5b" name="ban-rom7.ic92"/>
+        <part crc="76c02d6b" name="ban-rom8.ic94"/>
+        <part repeat="0x6000">00</part>
+        <part crc="aa827c57" name="ban-rom11.ic102"/>
+        <part crc="51bd1c5c" name="ban-rom10.ic101"/>
+        <part crc="c0a5a4c8" name="ban-rom9.ic100"/>
+        <part repeat="0x6000">00</part>
+        <part crc="044bb2f6" name="ban-rom12.ic2" offset="0x0" length="0x1000"/>
+        <part repeat="0x1000">00</part>
+        <part crc="8869611e" name="sun-8212.ic3"/>
+        <part crc="dbcd3bec" name="16-3.66"/>
+        <part crc="9eb7b6cf" name="16-4.67"/>
+        <part crc="9b30a7f3" name="16-5.68"/>
+        <part crc="777e2770" name="16-1.148"/>
+        <part crc="7f95d4b2" name="16-2.97"/>
+        <part repeat="0x100">00</part>
+        <part crc="ec4faf5b" name="16-6.59"/>
+    </rom>
+
+    <!-- Index 3: Hiscore -->
+    <rom index="3" md5="none">
+        <part>
+            00 28 F0 00 00 FF 00 02 00 02 00 01 11 11 00 00
+            00 00 C0 C2 00 1E 20 00
+        </part>
+    </rom>
+    <!-- Index 4: NVRAM -->
+    <rom index="4"></rom>
+    <nvram index="4" size="30"></nvram>
+
+    <remark>BanBam (Sun Electronics)</remark>
+    <mratimestamp>20261030000000</mratimestamp>
+</misterromdescription>

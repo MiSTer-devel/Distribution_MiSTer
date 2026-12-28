@@ -1,0 +1,73 @@
+<misterromdescription>
+    <name>Sky Lancer</name>
+    <region>World</region>
+    <homebrew>no</homebrew>
+    <bootleg>no</bootleg>
+    <version></version>
+    <alternative></alternative>
+    <platform></platform>
+    <series>Sky Lancer</series>
+    <year>1983</year>
+    <manufacturer>Orca</manufacturer>
+    <category>Shooter</category>
+
+    <setname>skylancr</setname>
+    <parent>skylancr</parent>
+    <mameversion>0289</mameversion>
+    <rbf>Vastar</rbf>
+    <about></about>
+
+    <resolution>15kHz</resolution>
+    <rotation>vertical (cw)</rotation>
+    <flip>yes</flip>
+
+    <players>2 (alternating)</players>
+    <joystick>8-way</joystick>
+    <special_controls></special_controls>
+    <num_buttons>1</num_buttons>
+    <buttons names="Fire,-,-,-,Coin,Start 1P,Start 2P,Pause,-,-,-" default="A,Select,Start,R,L"/>
+
+    <switches default="E4,5F">
+        <dip name="Freeze" bits="5" ids="Off,On" values="1,0"/>
+        <dip name="Coin A" bits="8,9" ids="1C/1C,1C/2C,1C/3C,1C/6C" values="3,2,1,0"/>
+        <dip name="Coin B" bits="10,11" ids="2C/1C,1C/1C,2C/3C,1C/6C" values="2,3,1,0"/>
+        <dip name="Lives" bits="12,13" ids="1,2,3,4" values="3,2,1,0"/>
+        <dip name="Cabinet" bits="15" ids="Upright,Cocktail"/>
+    </switches>
+
+    <!-- Index 1: Config -->
+    <rom index="1">
+        <part>
+            41 90 00 00 E4 00 FF 5F 00 FF 00 80 80 01 80 80
+            11 12 00 13 14 00 00 00 03 04 01 02 05 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            0B 0C 09 0A 0D 00 00 00 00 00 00 00 00 00 00 00
+        </part>
+    </rom>
+
+    <!-- Index 0: ROM -->
+    <rom index="0" md5="none" zip="skylancr.zip">
+        <part crc="e80b315e" name="1sl.5a"/>
+        <part crc="9d70567b" name="2sl.5c"/>
+        <part crc="64c39457" name="3sl.5d"/>
+        <part repeat="0xA000">00</part>
+        <part crc="9b4469a5" name="4sl.6a"/>
+        <part crc="29afa134" name="5sl.6c"/>
+        <part crc="e645bacb" name="18s030.1a"/>
+    </rom>
+
+    <!-- Index 3: Hiscore -->
+    <rom index="3" md5="none">
+        <part>
+            01 5A 80 00 00 FF 00 02 00 02 00 01 11 11 00 00
+            00 00 82 E3 00 02 00 01
+            00 00 82 E5 00 22 00 00
+        </part>
+    </rom>
+    <!-- Index 4: NVRAM -->
+    <rom index="4"></rom>
+    <nvram index="4" size="36"></nvram>
+
+    <remark>Sky Lancer (Orca)</remark>
+    <mratimestamp>20261211000000</mratimestamp>
+</misterromdescription>

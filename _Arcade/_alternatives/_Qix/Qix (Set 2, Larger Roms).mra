@@ -1,0 +1,66 @@
+<misterromdescription>
+    <name>Qix (Set 2, Larger Roms)</name>
+    <region>World</region>
+    <homebrew>no</homebrew>
+    <bootleg>no</bootleg>
+    <version></version>
+    <alternative></alternative>
+    <platform></platform>
+    <series>Qix</series>
+    <year>1981</year>
+    <manufacturer>Taito America Corporation</manufacturer>
+    <category>Puzzle</category>
+
+    <setname>qixb</setname>
+    <parent>qix</parent>
+    <mameversion>0289</mameversion>
+    <rbf>Qix</rbf>
+    <about></about>
+
+    <resolution>15kHz</resolution>
+    <rotation>vertical (ccw)</rotation>
+    <flip>yes</flip>
+
+    <players>2 (alternating)</players>
+    <joystick>8-way</joystick>
+    <special_controls></special_controls>
+    <num_buttons>0</num_buttons>
+    <buttons names="Draw Fast,Draw Slow,Test Advance,-,Coin,Start 1P,Start 2P,Pause,-,-,-,-,Test Next Line,Test Slew Up,Test Slew Down" default="A,B,X,Select,Start,R,L"/>
+
+    <switches default="">
+
+    </switches>
+
+    <!-- Index 1: Config -->
+    <rom index="1">
+        <part>
+            00 10 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00
+        </part>
+    </rom>
+
+    <!-- Index 0: ROM -->
+    <rom index="0" md5="none" zip="qixb.zip|qix.zip">
+        <part repeat="0x2000">00</part>
+        <part crc="6d164986" name="lk14.bin"/>
+        <part crc="16c6ce0f" name="lk15.bin"/>
+        <part crc="698b1f9c" name="lk16.bin"/>
+        <part crc="7e3adde6" name="lk17.bin"/>
+        <part repeat="0x2000">00</part>
+        <part crc="7eac67d0" name="lk10.bin"/>
+        <part crc="90ccbb6a" name="lk11.bin"/>
+        <part crc="be9b9f7d" name="lk12.bin"/>
+        <part crc="51c9853b" name="lk13.bin"/>
+        <part repeat="0x2800">00</part>
+        <part crc="f3782bd0" name="qq27.u27"/>
+    </rom>
+
+    <!-- Index 4: NVRAM -->
+    <rom index="4"></rom>
+    <nvram index="4" size="1024"></nvram>
+
+    <remark>Qix (Set 2, Larger Roms) (Taito America Corporation)</remark>
+    <mratimestamp>20261030000000</mratimestamp>
+</misterromdescription>

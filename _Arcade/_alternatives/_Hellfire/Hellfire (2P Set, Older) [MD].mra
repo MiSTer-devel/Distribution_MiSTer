@@ -1,0 +1,85 @@
+<misterromdescription>
+    <name>Hellfire (2P Set, Older)</name>
+    <setname>hellfire2a</setname>
+    <rbf>Toaplan1</rbf>
+    <mameversion>0288</mameversion>
+    <year>1989</year>
+    <manufacturer>Toaplan (Taito license)</manufacturer>
+    <players>2</players>
+    <joystick>8-way</joystick>
+    <rotation>Horizontal</rotation>
+    <region>Europe</region>
+
+    <switches default="00,00,02">
+        <!-- DSWA -->
+        <!-- bit 0 Unused: Unused in MAME 0.288, left out -->
+        <dip name="Flip Screen" bits="1" ids="Off,On"/>
+        <dip name="Service Mode" bits="2" ids="Off,On"/>
+        <dip name="Demo Sounds" bits="3" ids="Off,On" values="1,0"/>
+        <dip name="Coin A (Europe)" bits="4,5" ids="4C/1C,3C/1C,2C/1C,1C/1C" values="3,2,1,0"/>
+        <dip name="Coin A (Other)" bits="4,5" ids="2C/1C,1C/1C,2C/3C,1C/2C" values="2,0,3,1"/>
+        <dip name="Coin B (Europe)" bits="6,7" ids="1C/2C,1C/3C,1C/4C,1C/6C"/>
+        <dip name="Coin B (Other)" bits="6,7" ids="2C/1C,1C/1C,2C/3C,1C/2C" values="2,0,3,1"/>
+        <!-- DSWB -->
+        <dip name="Difficulty" bits="8,9" ids="Easy,Normal,Hard,Very Hard" values="1,0,2,3"/>
+        <dip name="Bonus Life" bits="10,11" ids="70k 270k 200k+,100k 350k 250k+,100k Only,200k Only"/>
+        <dip name="Lives" bits="12,13" ids="2,3,4,5" values="3,0,2,1"/>
+        <dip name="Dip Switch Display" bits="14" ids="Off,On"/>
+        <!-- bit 15 Unused: Unused in MAME 0.288, left out -->
+        <!-- TJUMP -->
+        <dip name="Region" bits="16,17" ids="Europe,Europe,USA,Japan" values="2,3,1,0"/>
+        <!-- bit 18 Unused: Unused in MAME 0.288, left out -->
+        <!-- bit 19 Unused: Unused in MAME 0.288, left out -->
+    </switches>
+
+    <buttons names="Shot,Direction,-,-,Start,Coin,Pause,-,-,Save State" default="A,B,Start,Select,R,L"/>
+
+    <rom index="1">
+        <!-- board id; bit 4: no scroll debug (Scroll Debug hidden) -->
+        <part>13</part>
+    </rom>
+
+    <rom index="0" zip="hellfire2a.zip|hellfire.zip" md5="None">
+        <!-- maincpu - starts at 0x0 -->
+        <interleave output="16">
+            <part name="b90_01.10m" crc="c94acf53" map="01"/>
+            <part name="b90_02.9m" crc="d17f03c3" map="10"/>
+        </interleave>
+        <part repeat="0x40000"> FF</part>
+
+        <!-- gfx1 - starts at 0x80000 -->
+        <interleave output="32">
+            <part name="b90_04.7x" crc="ea6150fc" map="0001"/>
+            <part name="b90_05.7v" crc="bb52c507" map="0010"/>
+            <part name="b90_06.7t" crc="cf5b0252" map="0100"/>
+            <part name="b90_07.7r" crc="b98af263" map="1000"/>
+        </interleave>
+        <part repeat="0x80000"> FF</part>
+
+        <!-- gfx2 - starts at 0x180000 -->
+        <interleave output="32">
+            <part name="b90_11.3a" crc="c33e543c" map="0001"/>
+            <part name="b90_10.3c" crc="35fd1092" map="0010"/>
+            <part name="b90_09.3d" crc="cf01009e" map="0100"/>
+            <part name="b90_08.3f" crc="3404a5e3" map="1000"/>
+        </interleave>
+
+        <part repeat="0x80000"> 00</part>
+
+        <!-- audiocpu - starts at 0x280000 -->
+        <part name="b90_03.11e" crc="4058fa67"/>
+
+        <!-- Total 0x288000 bytes - 2592 kBytes -->
+    </rom>
+
+    <rom index="3" md5="none">
+        <!-- high scores: MAME hiscore.dat 2836416, hellfire2a; header, then address, length, first, last per line -->
+        <part>
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 04 23 00 00 C2 00 08
+            00 04 23 B9 00 01 14 14
+            00 04 25 29 00 21 2E 30
+        </part>
+    </rom>
+    <nvram index="4" size="228"/>
+</misterromdescription>

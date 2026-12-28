@@ -1,0 +1,74 @@
+<misterromdescription>
+    <name>Space Dungeon</name>
+    <region>World</region>
+    <homebrew>no</homebrew>
+    <bootleg>no</bootleg>
+    <version></version>
+    <alternative></alternative>
+    <platform></platform>
+    <series>Space Dungeon</series>
+    <year>1981</year>
+    <manufacturer>Taito America Corporation</manufacturer>
+    <category>Shooter</category>
+
+    <setname>sdungeon</setname>
+    <parent>sdungeon</parent>
+    <mameversion>0289</mameversion>
+    <rbf>Qix</rbf>
+    <about></about>
+
+    <resolution>15kHz</resolution>
+    <rotation>vertical (ccw)</rotation>
+    <flip>yes</flip>
+
+    <players>2 (alternating)</players>
+    <joystick>8-way</joystick>
+    <special_controls></special_controls>
+    <num_buttons>0</num_buttons>
+    <buttons names="-,-,Test Advance,-,Coin,Start 1P,Start 2P,Pause,-,-,-,-,Test Next Line,Test Slew Up,Test Slew Down" default="X,Select,Start,R,L"/>
+
+    <switches default="">
+
+    </switches>
+
+    <!-- Index 1: Config -->
+    <rom index="1">
+        <part>
+            02 10 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00
+        </part>
+    </rom>
+
+    <!-- Index 0: ROM -->
+    <rom index="0" md5="none" zip="sdungeon.zip">
+        <part crc="7024b55a" name="sd14.u14"/>
+        <part crc="a3ac9040" name="sd15.u15"/>
+        <part crc="cc20b580" name="sd16.u16"/>
+        <part crc="4663e4b8" name="sd17.u17"/>
+        <part crc="7ef1ffc0" name="sd18.u18"/>
+        <part crc="7b20b7ac" name="sd19.u19"/>
+        <part crc="0b2bf48e" name="sd05.u5"/>
+        <part crc="f86db512" name="sd06.u6"/>
+        <part crc="7b796831" name="sd07.u7"/>
+        <part crc="5fbe7068" name="sd08.u8"/>
+        <part crc="89bc51ea" name="sd09.u9"/>
+        <part crc="754de734" name="sd10.u10"/>
+        <part repeat="0x2000">00</part>
+        <part crc="3df8630d" name="sd26.u26"/>
+        <part crc="0386f351" name="sd27.u27"/>
+    </rom>
+
+    <!-- Index 2: ROM -->
+    <rom index="2" md5="none" zip="sdungeon.zip">
+        <part crc="e255af9a" name="sd101"/>
+    </rom>
+
+    <!-- Index 4: NVRAM -->
+    <rom index="4"></rom>
+    <nvram index="4" size="1024"></nvram>
+
+    <remark>Space Dungeon (Taito America Corporation)</remark>
+    <mratimestamp>20261030000000</mratimestamp>
+</misterromdescription>

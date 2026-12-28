@@ -1,0 +1,69 @@
+<misterromdescription>
+    <name>Complex X</name>
+    <region>World</region>
+    <homebrew>no</homebrew>
+    <bootleg>no</bootleg>
+    <version></version>
+    <alternative></alternative>
+    <platform></platform>
+    <series>Complex X</series>
+    <year>1984</year>
+    <manufacturer>Taito America Corporation</manufacturer>
+    <category>Shooter</category>
+
+    <setname>complexx</setname>
+    <parent>complexx</parent>
+    <mameversion>0289</mameversion>
+    <rbf>Qix</rbf>
+    <about></about>
+
+    <resolution>15kHz</resolution>
+    <rotation>vertical (ccw)</rotation>
+    <flip>yes</flip>
+
+    <players>2 (alternating)</players>
+    <joystick>8-way</joystick>
+    <special_controls></special_controls>
+    <num_buttons>0</num_buttons>
+    <buttons names="Jump,-,Test Advance,-,Coin,Start 1P,Start 2P,Pause,-,-,-,-,Test Next Line,Test Slew Up,Test Slew Down" default="R,X,Select,Start,Y,L"/>
+
+    <switches default="">
+
+    </switches>
+
+    <!-- Index 1: Config -->
+    <rom index="1">
+        <part>
+            01 10 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00
+        </part>
+    </rom>
+
+    <!-- Index 0: ROM -->
+    <rom index="0" md5="none" zip="complexx.zip">
+        <part crc="f123a0de" name="cx14.bin"/>
+        <part crc="0fcb966f" name="cx15.bin"/>
+        <part crc="aa11e0e3" name="cx16.bin"/>
+        <part crc="f610856e" name="cx17.bin"/>
+        <part crc="8f8c3984" name="cx18.bin"/>
+        <part crc="13af3ba8" name="cx19.bin"/>
+        <part crc="62a2b87b" name="cx5.bin"/>
+        <part crc="dfa7c088" name="cx6.bin"/>
+        <part crc="c8bd6759" name="cx7.bin"/>
+        <part crc="14a57221" name="cx8.bin"/>
+        <part crc="fc2d4a9f" name="cx9.bin"/>
+        <part crc="96e0c1ad" name="cx10.bin"/>
+        <part repeat="0x1000">00</part>
+        <part crc="f4f19c9b" name="cx26.bin"/>
+        <part crc="7e177328" name="cx27.bin"/>
+    </rom>
+
+    <!-- Index 4: NVRAM -->
+    <rom index="4"></rom>
+    <nvram index="4" size="1024"></nvram>
+
+    <remark>Complex X (Taito America Corporation)</remark>
+    <mratimestamp>20261030000000</mratimestamp>
+</misterromdescription>

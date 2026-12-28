@@ -1,0 +1,51 @@
+<misterromdescription>
+    <name>Ghox (joystick, older)</name>
+    <setname>ghoxjo</setname>
+    <rbf>Toaplan2</rbf>
+    <mameversion>0288</mameversion>
+    <year>1991</year>
+    <manufacturer>Toaplan</manufacturer>
+    <players>2</players>
+    <joystick>8-way</joystick>
+    <rotation>Vertical (CCW)</rotation>
+    <region>Europe</region>
+
+    <buttons names="Shot,Bomb,-,Start,Coin,Pause,-,-,-,Savestates,Service,Test" default="A,B,Start,Select,R,L,,"/>
+    <switches default="00,00,02,00">
+        <dip name="Unused" bits="0" ids="Off,On" values="0,1"/>
+        <dip name="Flip Screen" bits="1" ids="Off,On" values="0,1"/>
+        <dip name="Service Mode" bits="2" ids="Off,On" values="0,1"/>
+        <dip name="Demo Sounds" bits="3" ids="Off,On" values="1,0"/>
+        <dip name="Coin A (Europe)" bits="4,5" ids="4C/1C,3C/1C,2C/1C,1C/1C" values="3,2,1,0"/>
+        <dip name="Coin A (Other)" bits="4,5" ids="2C/1C,1C/1C,2C/3C,1C/2C" values="2,0,3,1"/>
+        <dip name="Coin B (Europe)" bits="6,7" ids="1C/2C,1C/3C,1C/4C,1C/6C" values="0,1,2,3"/>
+        <dip name="Coin B (Other)" bits="6,7" ids="2C/1C,1C/1C,2C/3C,1C/2C" values="2,0,3,1"/>
+        <dip name="Difficulty" bits="8,9" ids="Easy,Normal,Hard,Very Hard" values="1,0,2,3"/>
+        <dip name="Bonus Life" bits="10,11" ids="None,100k only,100k and 300k,100k/200k" values="3,2,1,0"/>
+        <dip name="Lives" bits="12,13" ids="1,2,3,5" values="3,2,0,1"/>
+        <dip name="Stop Mode" bits="14" ids="Off,On" values="0,1"/>
+        <dip name="Unused" bits="15" ids="Off,On" values="0,1"/>
+        <dip name="Region" bits="16,19" ids="Europe,USA,Japan,Hong Kong (Honest),Korea,Taiwan,Spain/Portugal (APM),Italy (Star Elec.),UK (JP Leisure),USA (Romstar Inc.),Europe (Nova),Japan (Unused) [b],Japan (Unused) [c],Japan (Unused) [d],Japan (Unused) [e],Japan (Unused) [f]" values="2,1,0,3,4,5,6,7,8,9,10,11,12,13,14,15"/>
+    </switches>
+
+    <rom index="1">
+        <part>04 01</part>
+    </rom>
+    <rom index="5">
+        <part>01 02 04 00 76 c9 83 94 05 a4 00 64 00 8e 00 06 00 04 00 00</part>
+    </rom>
+    <nvram index="2" size="112"/>
+    <rom index="0" zip="ghoxjo.zip|ghox.zip">
+        <interleave output="16">
+            <part name="tp021-01.ghoxsticker.u10" crc="ad3a8817" map="01"/>
+            <part name="tp021-02.ghoxsticker.u11" crc="2340e981" map="10"/>
+        </interleave>
+        <part repeat="0x40000">FF</part>
+        <part name="tp021-03.u36" crc="a15d8e9d"/>
+        <part repeat="0x100000">FF</part>
+        <part name="tp021-04.u37" crc="26ed1c9a"/>
+        <part repeat="0x100000">FF</part>
+        <part name="hd647180.021" crc="6ab59e5b"/>
+        <part repeat="0x78000">FF</part>
+    </rom>
+</misterromdescription>

@@ -1,0 +1,119 @@
+<misterromdescription>
+    <name>Top Racer (No MB8841 + MB8842)</name>
+    <region>World</region>
+    <homebrew>no</homebrew>
+    <bootleg>yes</bootleg>
+    <version></version>
+    <alternative></alternative>
+    <platform></platform>
+    <series>Pole Position</series>
+    <year>1982</year>
+    <manufacturer>bootleg</manufacturer>
+    <category>Driving</category>
+
+    <setname>topracern</setname>
+    <parent>polepos</parent>
+    <mameversion>0289</mameversion>
+    <rbf>PolePosition</rbf>
+    <about></about>
+
+    <resolution>15kHz</resolution>
+    <rotation>horizontal</rotation>
+    <flip>yes</flip>
+
+    <players>1</players>
+    <joystick>8-way</joystick>
+    <special_controls></special_controls>
+    <num_buttons>4</num_buttons>
+    <buttons names="Accelerate,Brake,Gear,Service Mode,Coin,Start 1P,Start 2P,Pause,-,-,-" default="A,B,X,Y,Select,Start,R,L"/>
+
+    <switches default="FF,7F">
+        <dip name="Coin A" bits="0,2" ids="3C/1C,2C/1C,1C/1C,2C/3C,1C/2C,1C/3C,1C/5C,1C/6C" values="5,3,7,4,6,2,0,1"/>
+        <dip name="Coin B" bits="3,4" ids="2C/1C,1C/1C,2C/3C,1C/2C" values="2,3,0,1"/>
+        <dip name="Game Time" bits="5,6" ids="90 secs.,100 secs.,110 secs.,120 secs." values="3,1,2,0"/>
+        <dip name="Racing Laps" bits="7" ids="3,4" values="1,0"/>
+        <dip name="Extended Rank" bits="8,10" ids="A,B,C,D,E,F,G,H" values="7,3,5,1,6,2,4,0"/>
+        <dip name="Practice Rank" bits="11,13" ids="A,B,C,D,E,F,G,H" values="7,3,5,1,6,2,4,0"/>
+        <dip name="Unknown" bits="14" ids="Off,On" values="1,0"/>
+        <dip name="Demo Sounds" bits="15" ids="Off,On" values="1,0"/>
+    </switches>
+
+    <!-- Index 1: Config -->
+    <rom index="1">
+        <part>
+            02 00 00 00 FF FF 7F FF FF FF 80 00 01 80 80 80
+            00 00 00 00 00 07 11 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+        </part>
+    </rom>
+
+    <!-- Index 0: ROM -->
+    <rom index="0" md5="none" zip="topracern.zip|polepos.zip|namco51.zip|namco53.zip|namco54.zip|namco52.zip">
+        <part crc="caab829a" name="a5.bin"/>
+        <part crc="148f5000" name="a6.bin"/>
+        <part repeat="0x1000">00</part>
+        <part crc="6bd4ff6b" name="a2.bin"/>
+        <part repeat="0x2000">00</part>
+        <part crc="127f0750" name="a1.bin"/>
+        <part repeat="0x2000">00</part>
+        <part crc="932bb5a7" name="pole-d"/>
+        <part repeat="0x2000">00</part>
+        <part crc="4e5f7b9c" name="a3.bin"/>
+        <part repeat="0x2000">00</part>
+        <part crc="b8217c96" name="13.bin" offset="0x0" length="0x1000"/>
+        <part crc="b8217c96" name="13.bin" offset="0x0" length="0x1000"/>
+        <part crc="c6e15c21" name="12.bin" offset="0x0" length="0x1000"/>
+        <part crc="c6e15c21" name="12.bin" offset="0x0" length="0x1000"/>
+        <part crc="301117d2" name="5.bin"/>
+        <part crc="3c9db014" name="6.bin"/>
+        <part crc="613ab0df" name="1.bin"/>
+        <part crc="f8e7f551" name="2.bin"/>
+        <part crc="17c798b0" name="3.bin"/>
+        <part repeat="0x2000">00</part>
+        <part crc="5fd933e3" name="7.bin"/>
+        <part crc="7053e219" name="8.bin"/>
+        <part crc="5fe9b365" name="9.bin"/>
+        <part repeat="0x2000">00</part>
+        <part crc="ee6b3315" name="11.bin"/>
+        <part crc="6d1e7042" name="10.bin"/>
+        <part crc="4e97f101" name="14.bin"/>
+        <part crc="a61bff15" name="15.bin"/>
+        <part crc="f07ff2ad" name="24s10.5"/>
+        <part crc="adbde7d7" name="24s10.4"/>
+        <part crc="ddac786a" name="24s10.3"/>
+        <part crc="5af3f710" name="24s10.2"/>
+        <part crc="8c90e36e" name="24s10.1"/>
+        <part crc="2d502464" name="24s10.8"/>
+        <part crc="027aa62c" name="24s10.7"/>
+        <part crc="1f8d0df3" name="24s10.6"/>
+        <part crc="7afc7cfc" name="7643.1"/>
+        <part crc="2f1079ee" name="7643.2"/>
+        <part crc="4330a51b" name="7603.1"/>
+        <part crc="4330a51b" name="7603.2"/>
+        <part crc="8568decc" name="136014.118"/>
+        <part repeat="0xEC0">00</part>
+        <part crc="b5ad4d5f" name="a.bin"/>
+        <part crc="8fdd2f6f" name="b.bin"/>
+        <part repeat="0x8000">00</part>
+        <part crc="c2f57ef8" name="51xx.bin"/>
+        <part crc="b326fecb" name="53xx.bin"/>
+        <part crc="ee7357e0" name="54xx.bin"/>
+        <part crc="3257d11e" name="52xx.bin"/>
+    </rom>
+
+    <!-- Index 3: Hiscore -->
+    <rom index="3" md5="none">
+        <part>
+            01 FF FF FF 00 FF 00 02 00 02 00 01 00 FF 00 00
+            00 00 30 00 07 F2 B0 95
+        </part>
+    </rom>
+
+    <!-- Index 4: NVRAM -->
+    <rom index="4"></rom>
+    <nvram index="4" size="2034"></nvram>
+
+    <remark>Top Racer (No MB8841 + MB8842) (Bootleg)</remark>
+    <mratimestamp>20261030000000</mratimestamp>
+</misterromdescription>

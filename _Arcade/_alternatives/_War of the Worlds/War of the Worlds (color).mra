@@ -1,0 +1,33 @@
+<misterromdescription>
+	<name>War of the Worlds (color)</name>
+	<setname>wotwc</setname>
+	<year>1981</year>
+	<manufacturer>Cinematronics</manufacturer>
+	<category>Shooter</category>
+	<rbf>CineColor</rbf>
+	<rotation>horizontal</rotation>
+	<players>2</players>
+	<joystick>2-way horizontal</joystick>
+	<num_buttons>2</num_buttons>
+	<mameversion>0244</mameversion>
+	<buttons names="Fire,Shield,Start 1,Start 2,Coin,Pause" default="A,B,Start,Select,R,L"/>
+	<switches default="FC">
+		<dip name="Lives" bits="0" ids="3,5" values="0,1"/>
+		<dip name="Shield Time" bits="1,2" ids="Shortest,Short,Long,Longest" values="0,1,2,3"/>
+		<dip name="Coinage" bits="3" ids="1 Coin 1 Credit,2 Coins 3 Credits" values="1,0"/>
+		<dip name="Demo Sounds" bits="4" ids="Off,On" values="1,0"/>
+		<dip name="Free Play" bits="5" ids="Off,On" values="1,0"/>
+		<dip name="Test Pattern" bits="6" ids="Off,On" values="1,0"/>
+	</switches>
+	<rom index="1"><part>00</part></rom>
+	<rom index="0" zip="wotwc.zip|wotw.zip" type="merged|nonmerged" md5="none">
+		<interleave output="16">
+			<part name="wow_le.t7" crc="b16440f9" map="01"/>
+			<part name="wow_lo.p7" crc="bfdf4a5a" map="10"/>
+		</interleave>
+		<interleave output="16">
+			<part name="wow_ue.u7" crc="9b5cea48" map="01"/>
+			<part name="wow_uo.r7" crc="c9d3c866" map="10"/>
+		</interleave>
+	</rom>
+</misterromdescription>

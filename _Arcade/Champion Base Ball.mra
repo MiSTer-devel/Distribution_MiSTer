@@ -1,0 +1,80 @@
+<misterromdescription>
+    <name>Champion Base Ball</name>
+    <region>World</region>
+    <homebrew>no</homebrew>
+    <bootleg>no</bootleg>
+    <version></version>
+    <alternative></alternative>
+    <platform></platform>
+    <series>Champion Base Ball</series>
+    <year>1983</year>
+    <manufacturer>Alpha Denshi Co. (Sega license)</manufacturer>
+    <category>Sports</category>
+
+    <setname>champbas</setname>
+    <parent>champbas</parent>
+    <mameversion>0289</mameversion>
+    <rbf>ChampionBaseball</rbf>
+    <about></about>
+
+    <resolution>15kHz</resolution>
+    <rotation>horizontal</rotation>
+    <flip>yes</flip>
+
+    <players>2 (alternating)</players>
+    <joystick>8-way</joystick>
+    <special_controls></special_controls>
+    <num_buttons>3</num_buttons>
+    <buttons names="Throw,Steal,Changes,-,Coin,Start 1P,Start 2P,Pause,-,-,-" default="A,B,X,Select,Start,R,L"/>
+
+    <switches default="26">
+        <dip name="Coinage" bits="0,1" ids="A 2/1 B 3/2,A 1/1 B 2/1,A 1/2 B 1/6,A 1/3 B 1/6" values="3,2,1,0"/>
+        <dip name="Flip Screen" bits="2" ids="Off,On" values="1,0"/>
+        <dip name="Demo Sounds" bits="3" ids="Off,On" values="1,0"/>
+        <dip name="Cabinet" bits="4" ids="Upright,Cocktail"/>
+        <dip name="Difficulty" bits="5" ids="Easy,Hard" values="1,0"/>
+    </switches>
+
+    <!-- Index 1: Config -->
+    <rom index="1">
+        <part>
+            00 00 00 00 FF FF FF 26 FF FF 80 80 80 00 80 80
+            05 00 07 06 01 03 04 02 0D 00 0F 0E 09 0B 0C 0A
+            13 14 11 12 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+        </part>
+    </rom>
+
+    <!-- Index 0: ROM -->
+    <rom index="0" md5="none" zip="champbas.zip">
+        <part crc="218de21e" name="champbb.1"/>
+        <part crc="5ddd872e" name="champbb.2"/>
+        <part crc="f39a7046" name="champbb.3"/>
+        <part repeat="0x2000">00</part>
+        <part crc="26ab3e16" name="champbb.6"/>
+        <part crc="7c01715f" name="champbb.7"/>
+        <part crc="3c911786" name="champbb.8"/>
+        <part repeat="0xA000">00</part>
+        <part crc="1930fb52" name="champbb.4"/>
+        <part repeat="0x2000">00</part>
+        <part crc="a4cef5a1" name="champbb.5"/>
+        <part repeat="0x4000">00</part>
+        <part crc="2585ffb0" name="champbb.pr2"/>
+        <part crc="872dd450" name="champbb.pr1"/>
+    </rom>
+
+    <!-- Index 3: Hiscore -->
+    <rom index="3" md5="none">
+        <part>
+            02 9C 40 00 00 FF 00 02 00 02 00 01 11 11 00 00
+            00 00 8C 30 00 2F 40 00
+            00 00 8C 5C 00 01 05 05
+        </part>
+    </rom>
+    <!-- Index 4: NVRAM -->
+    <rom index="4"></rom>
+    <nvram index="4" size="48"></nvram>
+
+    <remark>Champion Base Ball (Alpha Denshi Co. (Sega License))</remark>
+    <mratimestamp>20261030000000</mratimestamp>
+</misterromdescription>

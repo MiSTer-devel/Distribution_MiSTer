@@ -309,7 +309,7 @@ def process_core(core: CoreProps, delme: str, target: str, metadata_props: Metad
     category = core['category']
     url = core['url']
 
-    path = download_mister_devel_repository(url, delme, category)
+    path = download_mister_devel_repository(url, f"{delme}/{core.get('home', '')}", category)
 
     if not Path(get_releases_dir(path, url)).exists():
         print(f'Warning! Ignored {category}: {url}')

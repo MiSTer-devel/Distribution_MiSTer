@@ -845,7 +845,7 @@ class DatabaseBuilder:
             if datepart != '':
                 self._files[strfile]['tangle'] = [f'{core_name}_core']
 
-        if file.name.lower() in ['boot.rom', 'boot1.rom', 'boot0.rom'] and not strfile.startswith('games/AO486/'):
+        if file.name.lower() in ['boot.rom', 'boot1.rom', 'boot0.rom'] and not strfile.startswith('games/AO486/') and 'overwrite' not in description:
             self._files[strfile]['overwrite'] = False
 
         if strfile in self.main_binaries or strfile.startswith('linux/'):

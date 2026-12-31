@@ -616,8 +616,9 @@ def is_rbf(path: str) -> bool:
     return Path(path).suffix.lower() == '.rbf'
 
 def get_latest_release(folder: str, bin: str) -> str:
+    dated_name = re.compile(re.escape(bin) + r'_\d{8}', re.IGNORECASE)
     files = [without_folder(folder, f) for f in list_files(folder, recursive=False)]
-    releases = sorted([f for f in files if bin.lower() in f.lower() and remove_date(f).lower() != f.lower()])
+    releases = sorted([f for f in files if dated_name.fullmatch(Path(f).stem)])
     return releases[-1]
 
 def uniq_files_with_stripped_date(folder: str) -> List[str]:
@@ -716,7 +717,7 @@ def download_mister_devel_repository(input_url: str, delme: str, category: str) 
     branch = get_branch(input_url)
     relative_path = get_repository_relative_path(input_url)
 
-    path = f'{delme}/{name}'
+    path = f'{tempfile.mkdtemp(dir=delme)}/{name}'
 
     if category[0] == '_':
         path = path + category

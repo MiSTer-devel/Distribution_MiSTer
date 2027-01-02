@@ -1,0 +1,90 @@
+<misterromdescription>
+    <name>Truxton / Tatsujin</name>
+    <setname>truxton</setname>
+    <rbf>Toaplan1</rbf>
+    <mameversion>0288</mameversion>
+    <year>1988</year>
+    <manufacturer>Toaplan / Taito Corporation</manufacturer>
+    <players>2</players>
+    <joystick>8-way</joystick>
+    <rotation>Vertical (CCW)</rotation>
+    <region>Europe</region>
+
+    <switches default="01,00,02">
+        <!-- DSWA -->
+        <dip name="Cabinet" bits="0" ids="Upright,Cocktail" values="1,0"/>
+        <dip name="Flip Screen" bits="1" ids="Off,On"/>
+        <dip name="Service Mode" bits="2" ids="Off,On"/>
+        <dip name="Demo Sounds" bits="3" ids="Off,On" values="1,0"/>
+        <dip name="Coin A (Europe)" bits="4,5" ids="4C/1C,3C/1C,2C/1C,1C/1C" values="3,2,1,0"/>
+        <dip name="Coin A (Other)" bits="4,5" ids="2C/1C,1C/1C,2C/3C,1C/2C" values="2,0,3,1"/>
+        <dip name="Coin B (Europe)" bits="6,7" ids="1C/2C,1C/3C,1C/4C,1C/6C"/>
+        <dip name="Coin B (Other)" bits="6,7" ids="2C/1C,1C/1C,2C/3C,1C/2C" values="2,0,3,1"/>
+        <!-- DSWB -->
+        <dip name="Difficulty" bits="8,9" ids="Easy,Normal,Hard,Very Hard" values="1,0,2,3"/>
+        <dip name="Bonus Life" bits="10,11" ids="50k 200k 150k+,70k 270k 200k+,100k Only,None" values="1,0,2,3"/>
+        <dip name="Lives" bits="12,13" ids="2,3,4,5" values="3,0,2,1"/>
+        <dip name="Dip Switch Display" bits="14" ids="Off,On"/>
+        <dip name="Allow Continue" bits="15" ids="No,Yes" values="1,0"/>
+        <!-- TJUMP -->
+        <dip name="Region" bits="16,18" ids="Europe,Europe (Other coins),Europe,Europe (Other coins),USA,USA,USA (Romstar),Japan" values="2,3,6,7,5,4,1,0"/>
+        <!-- bit 19 Unused: Unused in MAME 0.288, left out -->
+    </switches>
+
+    <buttons names="Shot,Bomb,-,-,Start,Coin,Pause,-,-,Save State" default="A,B,Start,Select,R,L"/>
+
+    <rom index="1">
+        <!-- board id; bit 4: no scroll debug (Scroll Debug hidden) -->
+        <part>14</part>
+    </rom>
+
+    <rom index="0" zip="truxton.zip" md5="None">
+        <!-- maincpu - starts at 0x0 -->
+        <interleave output="16">
+            <part name="b65_11.7k" crc="1a62379a" map="01"/>
+            <part name="b65_10.7l" crc="aff5195d" map="10"/>
+        </interleave>
+        <part repeat="0x40000"> FF</part>
+
+        <!-- gfx1 - starts at 0x80000 -->
+        <interleave output="32">
+            <part name="b65_08.13e" crc="d2315b37" map="0001"/>
+            <part name="b65_07.11e" crc="fb83252a" map="0010"/>
+            <part name="b65_06.10e" crc="36cedcbe" map="0100"/>
+            <part name="b65_05.8e" crc="81cd95f1" map="1000"/>
+        </interleave>
+        <part repeat="0x80000"> FF</part>
+
+        <!-- gfx2 - starts at 0x180000 -->
+        <interleave output="32">
+            <part name="b65_04.20c" crc="8c6ff461" map="0001"/>
+            <part name="b65_03.20b" crc="58b1350b" map="0010"/>
+            <part name="b65_02.20ab" crc="1dd55161" map="0100"/>
+            <part name="b65_01.20a" crc="e974937f" map="1000"/>
+        </interleave>
+
+        <part repeat="0x80000"> 00</part>
+
+        <!-- audiocpu - starts at 0x280000 -->
+        <part name="b65_09.2f" crc="1bdd4ddc"/>
+
+        <!-- Total 0x284000 bytes - 2576 kBytes -->
+    </rom>
+
+    <rom index="3" md5="none">
+        <!-- high scores: MAME hiscore.dat 2836416, truxton; header, then address, length, first, last per line -->
+        <part>
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 08 19 DE 01 6C 00 0B
+            00 08 1C 53 00 01 2D 2D
+            00 08 1C 57 00 01 2D 2D
+            00 08 1C 5B 00 01 2D 2D
+            00 08 1C 5F 00 01 2D 2D
+            00 08 1C 63 00 01 05 05
+            00 08 1C 67 00 01 00 00
+            00 08 1C 6B 00 01 00 00
+            00 08 1C 6F 00 01 00 00
+        </part>
+    </rom>
+    <nvram index="4" size="372"/>
+</misterromdescription>

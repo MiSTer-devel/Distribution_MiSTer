@@ -1,0 +1,90 @@
+<misterromdescription>
+    <name>Vastar</name>
+    <region>World</region>
+    <homebrew>no</homebrew>
+    <bootleg>no</bootleg>
+    <version></version>
+    <alternative></alternative>
+    <platform></platform>
+    <series>Vastar</series>
+    <year>1983</year>
+    <manufacturer>Orca (Sesame Japan license)</manufacturer>
+    <category>Shooter</category>
+
+    <setname>vastar</setname>
+    <parent>vastar</parent>
+    <mameversion>0289</mameversion>
+    <rbf>Vastar</rbf>
+    <about></about>
+
+    <resolution>15kHz</resolution>
+    <rotation>vertical (cw)</rotation>
+    <flip>yes</flip>
+
+    <players>2 (alternating)</players>
+    <joystick>8-way</joystick>
+    <special_controls></special_controls>
+    <num_buttons>2</num_buttons>
+    <buttons names="Fire,Bomb,-,-,Coin,Start 1P,Start 2P,Pause,-,-,-" default="A,B,Select,Start,R,L"/>
+
+    <switches default="BF,FF">
+        <dip name="Lives" bits="0,1" ids="3,4,5,6" values="3,2,1,0"/>
+        <dip name="Unknown" bits="2" ids="Off,On"/>
+        <dip name="Show Author Credits" bits="3" ids="No,Yes" values="1,0"/>
+        <dip name="Slow Motion (Cheat)" bits="4" ids="Off,On" values="1,0"/>
+        <dip name="Bonus Life" bits="5" ids="20000 50000,40000 70000" values="1,0"/>
+        <dip name="Cabinet" bits="6" ids="Upright,Cocktail"/>
+        <dip name="Freeze" bits="7" ids="Off,On" values="1,0"/>
+        <dip name="Coin A" bits="8,10" ids="2C/1C,3C/2C,1C/1C,1C/2C,1C/3C,1C/4C,1C/6C,Free Play" values="2,1,7,6,5,4,3,0"/>
+        <dip name="Coin B" bits="11,13" ids="5C/1C,4C/1C,3C/1C,2C/1C,1C/1C,3C/4C,1C/2C,1C/3C" values="0,1,2,3,7,4,6,5"/>
+        <dip name="Unknown" bits="14" ids="Off,On"/>
+        <dip name="Unknown" bits="15" ids="Off,On"/>
+    </switches>
+
+    <!-- Index 1: Config -->
+    <rom index="1">
+        <part>
+            00 90 00 00 00 00 00 BF FF FF 80 80 80 00 01 80
+            03 04 01 02 05 06 00 00 0B 0C 09 0A 0D 0E 00 00
+            11 12 17 13 14 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+        </part>
+    </rom>
+
+    <!-- Index 0: ROM -->
+    <rom index="0" md5="none" zip="vastar.zip">
+        <part crc="45fa5075" name="e_f4.rom"/>
+        <part crc="84531982" name="e_k4.rom"/>
+        <part crc="94a4f778" name="e_h4.rom"/>
+        <part crc="40e4d57b" name="e_l4.rom"/>
+        <part crc="bd607651" name="e_j4.rom"/>
+        <part crc="7a3779a4" name="e_n4.rom"/>
+        <part crc="31b6be39" name="e_n7.rom"/>
+        <part crc="f63f0e78" name="e_n5.rom"/>
+        <part crc="713478d8" name="e_f2.rom"/>
+        <part crc="e4535442" name="e_j2.rom"/>
+        <part crc="34f067b6" name="c_c9.rom"/>
+        <part crc="edbf3b13" name="c_f7.rom"/>
+        <part crc="8f309e22" name="c_f9.rom"/>
+        <part crc="b5f9c866" name="c_n4.rom"/>
+        <part crc="c9fbbfc9" name="c_s4.rom"/>
+        <part crc="a712d73a" name="tbp24s10.6p"/>
+        <part crc="0a7d48ec" name="tbp24s10.6s"/>
+        <part crc="4c3db907" name="tbp24s10.6m"/>
+        <part crc="b5297a3b" name="tbp24s10.8n"/>
+    </rom>
+
+    <!-- Index 3: Hiscore -->
+    <rom index="3" md5="none">
+        <part>
+            00 00 FF FF 00 FF 00 02 00 02 00 01 11 11 00 00
+            00 00 F1 27 00 86 00 16
+        </part>
+    </rom>
+    <!-- Index 4: NVRAM -->
+    <rom index="4"></rom>
+    <nvram index="4" size="134"></nvram>
+
+    <remark>Vastar (Set 1) (Orca (Sesame Japan License))</remark>
+    <mratimestamp>20261211000000</mratimestamp>
+</misterromdescription>

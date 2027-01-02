@@ -1,0 +1,66 @@
+<misterromdescription>
+	<name>Gravitar</name>
+	<region></region>
+	<homebrew>no</homebrew>
+	<bootleg>no</bootleg>
+	<version>Ver 1</version>
+	<alternative>Gravitar</alternative>
+	<platform></platform>
+	<series></series>
+	<year>1982</year>
+	<manufacturer>Atari</manufacturer>
+	<category>Lander</category>
+
+	<setname>gravitar1</setname>
+	<parent>gravitar</parent>
+	<mameversion>0228</mameversion>
+	<rbf>blackwidow</rbf>
+	<about></about>
+
+	<resolution>31kHz</resolution>
+	<rotation>horizontal</rotation>
+	<flip></flip>
+
+	<players>2 (alternating)</players>
+	<joystick>2-way horizontal</joystick>
+	<special_controls></special_controls>
+	<num_buttons>3</num_buttons>
+	<buttons default="A,B,Y,Start,Select,R,L" names="Fire,Thrust,-,Shield,Start 1P,Start 2P,Coin,Pause,Aux Coin,Coin Right"></buttons>
+
+	<switches default="14,00,00">
+		<dip bits="8,9" ids="1 Coin 1 Credit,2 Coins 1 Credit,Free Play,1 Coin 2 Credits" name="Coinage"></dip>
+		<dip bits="10,11" ids="1,4,5,6" name="Coin Right"></dip>
+		<dip bits="12" ids="1,2" name="Coin Left"></dip>
+		<dip bits="13,15" ids="None,1 each 2,1 each 4,2 each 4,1 each 5,1 each 3,None,None" name="Bonus Coins"></dip>
+		<dip bits="2,3" ids="3,4,5,6" name="Lives"></dip>
+		<dip bits="4" ids="Easy,Hard" name="Difficulty" values="1,0"></dip>
+		<dip bits="6,7" ids="10000,20000,30000,None" name="Bonus Life"></dip>
+		<dip bits="16" ids="Off,On" name="Service"></dip>
+		<dip bits="17" ids="Off,On" name="Diagnostic Step"></dip>
+		<dip bits="18,20" ids="1 WDDIS,2 HALT,3 Long Vector,4 Jump+Long,5 Short Vector,6 JSRL/RTSL,Blank 6,Blank 7" name="Vector Test"></dip>
+	</switches>
+
+	<rom index="1">
+		<part>1</part>
+	</rom>
+	<rom index="0" md5="63caba9be152ae18ec88946270eaf252" type="merged|nonmerged" zip="gravitar1.zip|gravitar.zip">
+		<part crc="acbc0e2c" name="136010-101.d1"></part>
+		<part crc="88f98f8f" name="136010-102.ef1"></part>
+		<part crc="68a85703" name="136010-103.h1"></part>
+		<part crc="33d19ef6" name="136010-104.j1"></part>
+		<part crc="032b5806" name="136010-105.kl1"></part>
+		<part crc="47fe97a0" name="136010-106.m1"></part>
+		<part crc="1da0d845" name="136010-110.l7"></part>
+		<part crc="1da0d845" name="136010-110.l7"></part>
+		<part crc="650ba31e" name="136010-107.mn7"></part>
+		<part crc="5119c0b2" name="136010-108.np7"></part>
+		<part crc="defa8cbc" name="136010-109.r7"></part>
+		<part crc="5903af03" name="136002-125.n4"></part>
+	</rom>
+
+	<nvram index="4" size="64"></nvram>
+
+	<remark>Official Atari Gravitar version 1 ROM set.</remark>
+
+	<mratimestamp>20261231000000</mratimestamp>
+</misterromdescription>

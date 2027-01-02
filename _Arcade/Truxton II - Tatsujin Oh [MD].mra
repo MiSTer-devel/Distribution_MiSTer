@@ -1,0 +1,46 @@
+<misterromdescription>
+    <name>Truxton II / Tatsujin Oh</name>
+    <setname>truxton2</setname>
+    <rbf>Toaplan2</rbf>
+    <mameversion>0288</mameversion>
+    <year>1992</year>
+    <manufacturer>Toaplan</manufacturer>
+    <players>2</players>
+    <joystick>8-way</joystick>
+    <rotation>Vertical (CCW)</rotation>
+    <region>Europe</region>
+
+    <buttons names="Shoot,Bomb,Kill Player (No-Death),Start,Coin,Pause,-,-,-,Savestates,Service,Test" default="A,B,X,Start,Select,R,L,,"/>
+    <switches default="00,00,02,00">
+        <dip name="Rapid Fire" bits="0" ids="Off,On" values="1,0"/>
+        <dip name="Flip Screen" bits="1" ids="Off,On" values="0,1"/>
+        <dip name="Service Mode" bits="2" ids="Off,On" values="0,1"/>
+        <dip name="Demo Sounds" bits="3" ids="Off,On" values="1,0"/>
+        <dip name="Coin A (Europe)" bits="4,5" ids="4C/1C,3C/1C,2C/1C,1C/1C" values="3,2,1,0"/>
+        <dip name="Coin A (Other)" bits="4,5" ids="2C/1C,1C/1C,2C/3C,1C/2C" values="2,0,3,1"/>
+        <dip name="Coin B (Europe)" bits="6,7" ids="1C/2C,1C/3C,1C/4C,1C/6C" values="0,1,2,3"/>
+        <dip name="Coin B (Other)" bits="6,7" ids="2C/1C,1C/1C,2C/3C,1C/2C" values="2,0,3,1"/>
+        <dip name="Difficulty" bits="8,9" ids="Easy,Normal,Hard,Very Hard" values="1,0,2,3"/>
+        <dip name="Bonus Life" bits="10,11" ids="70k/200k,100k/250k,100k only,200k only" values="0,1,2,3"/>
+        <dip name="Lives" bits="12,13" ids="2,3,4,5" values="3,0,2,1"/>
+        <dip name="No-Death &amp; Stop Mode" bits="14" ids="Off,On" values="0,1"/>
+        <dip name="Allow Continue" bits="15" ids="No,Yes" values="1,0"/>
+        <dip name="Region" bits="16,19" ids="Europe,USA,Japan,Hong Kong,Korea,Taiwan,SE Asia (Charterfld),USA (Romstar Inc.),Hong Kong (Honest),Korea (JC Trading),USA (Fabtek),Japan (Taito Corp.)" values="2,1,0,3,4,5,6,7,8,9,10,15"/>
+    </switches>
+
+    <rom index="1">
+        <part>00 00</part>
+    </rom>
+    <rom index="5">
+        <part>01 01 00 00 30 fd 1a 02 03 00 00 7c 00 01</part>
+    </rom>
+    <nvram index="2" size="132"/>
+    <rom index="0" zip="truxton2.zip">
+        <part name="tp024_1.bin" crc="f5cfe6ee"/>
+        <part name="tp024_4.bin" crc="805c449e"/>
+        <part repeat="0x80000">FF</part>
+        <part name="tp024_3.bin" crc="47587164"/>
+        <part repeat="0x80000">FF</part>
+        <part name="tp024_2.bin" crc="f2f6cae4"/>
+    </rom>
+</misterromdescription>

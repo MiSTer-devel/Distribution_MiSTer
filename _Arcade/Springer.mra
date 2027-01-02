@@ -1,0 +1,86 @@
+<misterromdescription>
+    <name>Springer</name>
+    <region>World</region>
+    <homebrew>no</homebrew>
+    <bootleg>no</bootleg>
+    <version></version>
+    <alternative></alternative>
+    <platform></platform>
+    <series>Springer</series>
+    <year>1982</year>
+    <manufacturer>Orca</manufacturer>
+    <category>Platform</category>
+
+    <setname>springer</setname>
+    <parent>springer</parent>
+    <mameversion>0289</mameversion>
+    <rbf>Vastar</rbf>
+    <about></about>
+
+    <resolution>15kHz</resolution>
+    <rotation>vertical (ccw)</rotation>
+    <flip>yes</flip>
+
+    <players>2 (alternating)</players>
+    <joystick>8-way</joystick>
+    <special_controls></special_controls>
+    <num_buttons>1</num_buttons>
+    <buttons names="Fire,-,-,-,Coin,Start 1P,Start 2P,Pause,-,-,-" default="A,Select,Start,R,L"/>
+
+    <switches default="40">
+        <dip name="Lives" bits="0,1" ids="3,4,5,6"/>
+        <dip name="Coinage" bits="2,4" ids="1C/1C,Free Play" values="0,7"/>
+        <dip name="Bonus Life" bits="5" ids="20000 50000,40000 70000"/>
+        <dip name="Cabinet" bits="6" ids="Upright,Cocktail" values="1,0"/>
+        <dip name="Unknown" bits="7" ids="Off,On"/>
+    </switches>
+
+    <!-- Index 1: Config -->
+    <rom index="1">
+        <part>
+            20 10 00 02 00 00 00 40 FF FF 80 80 80 00 80 80
+            01 02 00 00 00 00 03 04 09 0A 00 00 00 00 0B 0C
+            11 00 13 14 05 0D 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+        </part>
+    </rom>
+
+    <!-- Index 0: ROM -->
+    <rom index="0" md5="none" zip="springer.zip">
+        <part crc="0794103a" name="springer.1"/>
+        <part crc="f4aecd9a" name="springer.2"/>
+        <part crc="2f452371" name="springer.3"/>
+        <part crc="859d1bf5" name="springer.4"/>
+        <part crc="72adbbe3" name="springer.5"/>
+        <part repeat="0x7000">00</part>
+        <part crc="fa302775" name="springer.9"/>
+        <part repeat="0x1000">00</part>
+        <part crc="a54bafdc" name="springer.8"/>
+        <part repeat="0x1000">00</part>
+        <part crc="6a961833" name="springer.6"/>
+        <part crc="95ab8fc0" name="springer.7"/>
+        <part repeat="0x2000">00</part>
+        <part crc="a2f935aa" name="1b.vid"/>
+        <part crc="b95421f4" name="1c.vid"/>
+    </rom>
+
+    <!-- Index 3: Hiscore -->
+    <rom index="3" md5="none">
+        <part>
+            00 E0 A3 D7 00 FF 00 02 00 02 00 01 11 11 00 00
+            00 00 8A FA 00 05 00 00
+            00 00 8B 1A 00 05 00 00
+            00 00 8B 3A 00 05 02 02
+            00 00 8B 5A 00 05 00 00
+            00 00 8B 7A 00 05 00 00
+            00 00 8B 9A 00 05 00 00
+            00 00 8B BA 00 05 00 00
+        </part>
+    </rom>
+    <!-- Index 4: NVRAM -->
+    <rom index="4"></rom>
+    <nvram index="4" size="35"></nvram>
+
+    <remark>Springer (Orca)</remark>
+    <mratimestamp>20261211000000</mratimestamp>
+</misterromdescription>

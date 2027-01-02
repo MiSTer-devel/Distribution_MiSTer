@@ -1,0 +1,161 @@
+<misterromdescription>
+	<name>Chase H.Q. (World)</name>
+	<setname>chasehq</setname>
+	<year>1988</year>
+	<manufacturer>Taito Corporation Japan</manufacturer>
+	<rbf>TaitoZ</rbf>
+	<rotation>horizontal</rotation>
+	<mameversion>277</mameversion>
+	<buttons default="B,A,X,Y,Start,Select" names="Accelerator,Brake,Nitro,Gear,-,-,Start,Coin,Pause,SS"/>
+	<switches default="FF,FF">
+		<dip name="Cabinet" bits="0,1" values="3,2,1,0" ids="Upright Lock,Upright No Lock,Cockpit,Deluxe"/>
+		<dip name="Service Mode" bits="2" values="1,0" ids="Off,On"/>
+		<dip name="Demo Sounds" bits="3" values="0,1" ids="Off,On"/>
+		<dip name="Coin A" bits="4,5" values="0,1,2,3" ids="4C/1C,3C/1C,2C/1C,1C/1C"/>
+		<dip name="Coin B" bits="6,7" values="3,2,1,0" ids="1C/2C,1C/3C,1C/4C,1C/6C"/>
+		<dip name="Difficulty" bits="8,9" values="2,3,1,0" ids="Easy,Medium,Hard,Hardest"/>
+		<dip name="Timer Setting" bits="10,11" values="2,1,3,0" ids="70 Seconds,65 Seconds,60 Seconds,55 Seconds"/>
+		<dip name="Turbos Stocked" bits="12" values="1,0" ids="3,5"/>
+		<dip name="Continue Price" bits="13" values="1,0" ids="Same,Discount"/>
+		<dip name="Clear Dmg on Cont." bits="14" values="0,1" ids="Off,On"/>
+		<dip name="Allow Continue" bits="15" values="0,1" ids="Off,On"/>
+	</switches>
+	<rom index="0" address="0x30000000" zip="chasehq.zip">
+		<part>01 00</part>
+		<!--Region: maincpu, Size: 524288 bytes-->
+		<part>00080000</part>
+		<interleave output="16">
+			<part crc="4e7beb46" name="b52-130.36" map="10"/>
+			<part crc="2f414df0" name="b52-136.29" map="01"/>
+		</interleave>
+		<interleave output="16">
+			<part crc="aa945d83" name="b52-131.37" map="10"/>
+			<part crc="0eaebc08" name="b52-129.30" map="01"/>
+		</interleave>
+		<!--Region: sub, Size: 131072 bytes-->
+		<part>07020000</part>
+		<interleave output="16">
+			<part crc="a2f54789" name="b52-132.39" map="10"/>
+			<part crc="12232f95" name="b52-133.55" map="01"/>
+		</interleave>
+		<!--Region: audiocpu, Size: 65536 bytes-->
+		<part>03010000</part>
+		<part crc="37abb74a" name="b52-137.51"/>
+		<!--Region: tc0100scn, Size: 524288 bytes-->
+		<part>01080000</part>
+		<part crc="8366d27c" name="b52-29.27"/>
+		<!--Region: sprites, Size: 2097152 bytes-->
+		<part>02200000</part>
+		<interleave output="64">
+			<part crc="7d8dce36" name="b52-34.5" map="00000021"/>
+			<part crc="78eeec0d" name="b52-35.7" map="00002100"/>
+			<part crc="61e89e91" name="b52-36.9" map="00210000"/>
+			<part crc="f02e47b9" name="b52-37.11" map="21000000"/>
+		</interleave>
+		<!--Region: tc0150rod, Size: 524288 bytes-->
+		<part>06080000</part>
+		<part crc="963bc82b" name="b52-28.4"/>
+		<!--Region: sprites2, Size: 2097152 bytes-->
+		<part>0b200000</part>
+		<interleave output="64">
+			<part crc="1b8cc647" name="b52-30.4" map="00000021"/>
+			<part crc="f1998e20" name="b52-31.6" map="00002100"/>
+			<part crc="8620780c" name="b52-32.8" map="00210000"/>
+			<part crc="e6f4b8c4" name="b52-33.10" map="21000000"/>
+		</interleave>
+		<!--Region: spritemap, Size: 524288 bytes-->
+		<part>08080000</part>
+		<part crc="5b5bf7f6" name="b52-38.34"/>
+		<!--Region: ymsnd:adpcma, Size: 1572864 bytes-->
+		<part>04180000</part>
+		<part crc="4e117e93" name="b52-115.71"/>
+		<part crc="3a73d6b1" name="b52-114.72"/>
+		<part crc="2c6a3a05" name="b52-113.73"/>
+		<!--Region: ymsnd:adpcmb, Size: 524288 bytes-->
+		<part>05080000</part>
+		<part crc="ad46983c" name="b52-116.70"/>
+		<!--Region: user2, Size: 256 bytes-->
+		<part>0a000100</part>
+		<part crc="89719d17" name="b52-01.7"/>
+		<!--Region: user2, Size: 73728 bytes-->
+		<part>09012000</part>
+		<part crc="c189781c" name="b52-50.66"/>
+		<part crc="60dd2ed1" name="b52-49.68"/>
+		<!--Unknown regions:-->
+		<!--Region 'motorcpu': 27c256.ic17 (size=32768, crc=e52dfee1)-->
+		<!--Region 'user2': b52-03.135 (size=1024, crc=a3f8490d), b52-06.24 (size=256, crc=fbf81f30), b52-18.93 (size=256, crc=60bdaf1a), b52-18a (size=256, crc=6271be0d), b52-51.65 (size=65536, crc=30cc1f79), b52-126.136 (size=1024, crc=fa2f840e), b52-127.156 (size=1024, crc=77682a4f)-->
+		<!--Region 'plds': pal20l8b-b52-17.ic18 (size=324, crc=4851316d), pal20l8b-b52-17.ic16 (size=324, crc=4851316d), pal20l8b-b52-17.ic53 (size=324, crc=4851316d), pal20l8b-b52-17.ic55 (size=324, crc=4851316d), pal16l8b-b52-19.ic33 (size=260, crc=3ba292dc), pal16l8b-b52-20.ic35 (size=260, crc=bd39ad73), pal16l8b-b52-21.ic51 (size=260, crc=2fe76aa4), pal20l8b-b52-25.ic123 (size=324, crc=372b632d), pal20l8b-b52-26.ic15 (size=324, crc=d94f2bc2), pal20l8b-b52-26.ic18 (size=324, crc=d94f2bc2), pal20l8b-b52-26.ic52 (size=324, crc=d94f2bc2), pal20l8b-b52-26.ic54 (size=324, crc=d94f2bc2), pal20l8b-b52-27.ic64 (size=324, crc=61c2ab26), pal20l8b-b52-118.ic20 (size=324, crc=9c5fe4af), pal20l8b-b52-119.ic21 (size=324, crc=8b8e2106), pal16l8b-b52-120.ic56 (size=260, crc=3e7effa0), pal20l8b-b52-121.ic57 (size=324, crc=7056fd1d), pal16l8b-b52-122.ic124 (size=260, crc=04c0fb04), pal16l8b-b52-123.ic125 (size=260, crc=3865d1c8), pal16l8b-b52-124.ic180 (size=260, crc=d448a25a), pal16l8b-b52-125.ic112 (size=260, crc=7628c557)-->
+	</rom>
+	<rom index="1">
+		<!--Gear indicator: low, 16x32 pixels, 1 bit visible and 5 bits each of RGB-->
+		<part>
+			E989 E989 E989 E989 E989 E989 E989 E989 E989 E989 E989 E989 E989 E989 E989 E989
+			E989 FFEC 0000 0000 0000 FFEC FFEC FFEC 0000 FFEC 0000 0000 0000 FFEC 0000 E989
+			E989 FFEC 0000 0000 0000 FFEC 0000 FFEC 0000 FFEC 0000 0000 0000 FFEC 0000 E989
+			E989 FFEC 0000 0000 0000 FFEC 0000 FFEC 0000 FFEC 0000 FFEC 0000 FFEC 0000 E989
+			E989 FFEC 0000 0000 0000 FFEC 0000 FFEC 0000 FFEC 0000 FFEC 0000 FFEC 0000 E989
+			E989 FFEC FFEC FFEC 0000 FFEC FFEC FFEC 0000 0000 FFEC 0000 FFEC 0000 0000 E989
+			E989 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 E989
+			E989 0000 0000 0000 0000 0000 E989 E989 E989 E989 0000 0000 0000 0000 0000 E989
+			E989 0000 0000 0000 0000 E989 E989 E989 E989 E989 E989 0000 0000 0000 0000 E989
+			E989 0000 0000 0000 E989 E989 E989 E989 E989 E989 E989 E989 0000 0000 0000 E989
+			E989 0000 0000 0000 E989 E989 E989 E989 E989 E989 E989 E989 0000 0000 0000 E989
+			E989 0000 0000 0000 E989 E989 E989 E989 E989 E989 E989 E989 0000 0000 0000 E989
+			E989 0000 0000 0000 E989 E989 E989 E989 E989 E989 E989 E989 0000 0000 0000 E989
+			E989 0000 0000 0000 0000 E989 E989 E989 E989 E989 E989 0000 0000 0000 0000 E989
+			E989 0000 0000 0000 0000 0000 E989 E989 E989 E989 0000 0000 0000 0000 0000 E989
+			E989 0000 0000 0000 0000 0000 0000 B9F0 B9F0 0000 0000 0000 0000 0000 0000 E989
+			E989 0000 0000 0000 0000 0000 0000 B9F0 B9F0 0000 0000 0000 0000 0000 0000 E989
+			E989 0000 0000 0000 0000 0000 0000 B9F0 B9F0 0000 0000 0000 0000 0000 0000 E989
+			E989 0000 0000 0000 0000 0000 0000 B9F0 B9F0 0000 0000 0000 0000 0000 0000 E989
+			E989 0000 0000 0000 0000 0000 0000 B9F0 B9F0 0000 0000 0000 0000 0000 0000 E989
+			E989 0000 0000 0000 0000 0000 0000 B9F0 B9F0 0000 0000 0000 0000 0000 0000 E989
+			E989 0000 0000 0000 0000 0000 0000 B9F0 B9F0 0000 0000 0000 0000 0000 0000 E989
+			E989 0000 0000 0000 0000 0000 0000 B9F0 B9F0 0000 0000 0000 0000 0000 0000 E989
+			E989 0000 0000 0000 0000 0000 0000 B9F0 B9F0 0000 0000 0000 0000 0000 0000 E989
+			E989 0000 0000 0000 0000 0000 0000 B9F0 B9F0 0000 0000 0000 0000 0000 0000 E989
+			E989 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 E989
+			E989 FFFF 0000 FFFF 0000 FFFF 0000 FFFF FFFF FFFF 0000 FFFF 0000 FFFF 0000 E989
+			E989 FFFF 0000 FFFF 0000 FFFF 0000 FFFF 0000 0000 0000 FFFF 0000 FFFF 0000 E989
+			E989 FFFF FFFF FFFF 0000 FFFF 0000 FFFF 0000 FFFF 0000 FFFF FFFF FFFF 0000 E989
+			E989 FFFF 0000 FFFF 0000 FFFF 0000 FFFF 0000 FFFF 0000 FFFF 0000 FFFF 0000 E989
+			E989 FFFF 0000 FFFF 0000 FFFF 0000 FFFF FFFF FFFF 0000 FFFF 0000 FFFF 0000 E989
+			E989 E989 E989 E989 E989 E989 E989 E989 E989 E989 E989 E989 E989 E989 E989 E989
+		</part>
+		<!--Gear indicator: high, 16x32 pixels, 1 bit visible and 5 bits each of RGB-->
+		<part>
+			E989 E989 E989 E989 E989 E989 E989 E989 E989 E989 E989 E989 E989 E989 E989 E989
+			E989 FFFF 0000 0000 0000 FFFF FFFF FFFF 0000 FFFF 0000 0000 0000 FFFF 0000 E989
+			E989 FFFF 0000 0000 0000 FFFF 0000 FFFF 0000 FFFF 0000 0000 0000 FFFF 0000 E989
+			E989 FFFF 0000 0000 0000 FFFF 0000 FFFF 0000 FFFF 0000 FFFF 0000 FFFF 0000 E989
+			E989 FFFF 0000 0000 0000 FFFF 0000 FFFF 0000 FFFF 0000 FFFF 0000 FFFF 0000 E989
+			E989 FFFF FFFF FFFF 0000 FFFF FFFF FFFF 0000 0000 FFFF 0000 FFFF 0000 0000 E989
+			E989 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 E989
+			E989 0000 0000 0000 0000 0000 0000 B9F0 B9F0 0000 0000 0000 0000 0000 0000 E989
+			E989 0000 0000 0000 0000 0000 0000 B9F0 B9F0 0000 0000 0000 0000 0000 0000 E989
+			E989 0000 0000 0000 0000 0000 0000 B9F0 B9F0 0000 0000 0000 0000 0000 0000 E989
+			E989 0000 0000 0000 0000 0000 0000 B9F0 B9F0 0000 0000 0000 0000 0000 0000 E989
+			E989 0000 0000 0000 0000 0000 0000 B9F0 B9F0 0000 0000 0000 0000 0000 0000 E989
+			E989 0000 0000 0000 0000 0000 0000 B9F0 B9F0 0000 0000 0000 0000 0000 0000 E989
+			E989 0000 0000 0000 0000 0000 0000 B9F0 B9F0 0000 0000 0000 0000 0000 0000 E989
+			E989 0000 0000 0000 0000 0000 0000 B9F0 B9F0 0000 0000 0000 0000 0000 0000 E989
+			E989 0000 0000 0000 0000 0000 0000 B9F0 B9F0 0000 0000 0000 0000 0000 0000 E989
+			E989 0000 0000 0000 0000 0000 0000 B9F0 B9F0 0000 0000 0000 0000 0000 0000 E989
+			E989 0000 0000 0000 0000 0000 E989 E989 E989 E989 0000 0000 0000 0000 0000 E989
+			E989 0000 0000 0000 0000 E989 E989 E989 E989 E989 E989 0000 0000 0000 0000 E989
+			E989 0000 0000 0000 E989 E989 E989 E989 E989 E989 E989 E989 0000 0000 0000 E989
+			E989 0000 0000 0000 E989 E989 E989 E989 E989 E989 E989 E989 0000 0000 0000 E989
+			E989 0000 0000 0000 E989 E989 E989 E989 E989 E989 E989 E989 0000 0000 0000 E989
+			E989 0000 0000 0000 E989 E989 E989 E989 E989 E989 E989 E989 0000 0000 0000 E989
+			E989 0000 0000 0000 0000 E989 E989 E989 E989 E989 E989 0000 0000 0000 0000 E989
+			E989 0000 0000 0000 0000 0000 E989 E989 E989 E989 0000 0000 0000 0000 0000 E989
+			E989 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 E989
+			E989 FFEC 0000 FFEC 0000 FFEC 0000 FFEC FFEC FFEC 0000 FFEC 0000 FFEC 0000 E989
+			E989 FFEC 0000 FFEC 0000 FFEC 0000 FFEC 0000 0000 0000 FFEC 0000 FFEC 0000 E989
+			E989 FFEC FFEC FFEC 0000 FFEC 0000 FFEC 0000 FFEC 0000 FFEC FFEC FFEC 0000 E989
+			E989 FFEC 0000 FFEC 0000 FFEC 0000 FFEC 0000 FFEC 0000 FFEC 0000 FFEC 0000 E989
+			E989 FFEC 0000 FFEC 0000 FFEC 0000 FFEC FFEC FFEC 0000 FFEC 0000 FFEC 0000 E989
+			E989 E989 E989 E989 E989 E989 E989 E989 E989 E989 E989 E989 E989 E989 E989 E989
+		</part>
+	</rom>
+</misterromdescription>

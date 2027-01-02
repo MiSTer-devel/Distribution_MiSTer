@@ -1,0 +1,67 @@
+<misterromdescription>
+    <name>Space Dungeon (Larger Roms)</name>
+    <region>World</region>
+    <homebrew>no</homebrew>
+    <bootleg>no</bootleg>
+    <version></version>
+    <alternative></alternative>
+    <platform></platform>
+    <series>Space Dungeon</series>
+    <year>1981</year>
+    <manufacturer>Taito America Corporation</manufacturer>
+    <category>Shooter</category>
+
+    <setname>sdungeona</setname>
+    <parent>sdungeon</parent>
+    <mameversion>0289</mameversion>
+    <rbf>Qix</rbf>
+    <about></about>
+
+    <resolution>15kHz</resolution>
+    <rotation>vertical (ccw)</rotation>
+    <flip>yes</flip>
+
+    <players>2 (alternating)</players>
+    <joystick>8-way</joystick>
+    <special_controls></special_controls>
+    <num_buttons>0</num_buttons>
+    <buttons names="-,-,Test Advance,-,Coin,Start 1P,Start 2P,Pause,-,-,-,-,Test Next Line,Test Slew Up,Test Slew Down" default="X,Select,Start,R,L"/>
+
+    <switches default="">
+
+    </switches>
+
+    <!-- Index 1: Config -->
+    <rom index="1">
+        <part>
+            02 10 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00
+        </part>
+    </rom>
+
+    <!-- Index 0: ROM -->
+    <rom index="0" md5="none" zip="sdungeona.zip|sdungeon.zip">
+        <part crc="8fe3e3c6" name="1514.1j"/>
+        <part crc="9976fe14" name="1716.1k"/>
+        <part crc="d56a40b0" name="1819.1l"/>
+        <part crc="4b567837" name="65.1h"/>
+        <part crc="9298778b" name="87.1f"/>
+        <part crc="7437a6f1" name="109.1e"/>
+        <part repeat="0x2000">00</part>
+        <part crc="1f830dff" name="2627.2d"/>
+    </rom>
+
+    <!-- Index 2: ROM -->
+    <rom index="2" md5="none" zip="sdungeona.zip|sdungeon.zip">
+        <part crc="e255af9a" name="sd101"/>
+    </rom>
+
+    <!-- Index 4: NVRAM -->
+    <rom index="4"></rom>
+    <nvram index="4" size="1024"></nvram>
+
+    <remark>Space Dungeon (Larger Roms) (Taito America Corporation)</remark>
+    <mratimestamp>20261030000000</mratimestamp>
+</misterromdescription>

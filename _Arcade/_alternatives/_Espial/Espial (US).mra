@@ -1,0 +1,83 @@
+<misterromdescription>
+    <name>Espial (US?)</name>
+    <region>US</region>
+    <homebrew>no</homebrew>
+    <bootleg>no</bootleg>
+    <version></version>
+    <alternative></alternative>
+    <platform></platform>
+    <series>Espial</series>
+    <year>1983</year>
+    <manufacturer>Orca / Thunderbolt</manufacturer>
+    <category>Shooter</category>
+
+    <setname>espialu</setname>
+    <parent>espial</parent>
+    <mameversion>0289</mameversion>
+    <rbf>Vastar</rbf>
+    <about></about>
+
+    <resolution>15kHz</resolution>
+    <rotation>horizontal</rotation>
+    <flip>yes</flip>
+
+    <players>2 (alternating)</players>
+    <joystick>8-way</joystick>
+    <special_controls></special_controls>
+    <num_buttons>2</num_buttons>
+    <buttons names="Fire,Button 2,-,-,Coin,Start 1P,Start 2P,Pause,-,-,-" default="A,B,Select,Start,R,L"/>
+
+    <switches default="02,40">
+        <dip name="Number of Buttons" bits="0" ids="1,2" values="1,0"/>
+        <dip name="Enemy Bullets Vulnerable" bits="1" ids="Off,On"/>
+        <dip name="Lives" bits="8,9" ids="3,4,5,6"/>
+        <dip name="Coinage" bits="10,12" ids="2C/1C,3C/2C,1C/1C,1C/2C,1C/3C,1C/4C,1C/6C,Free Play" values="5,6,0,1,2,3,4,7"/>
+        <dip name="Bonus Life" bits="13" ids="20k 70k 70k+,50k 100k 100k+"/>
+        <dip name="Cabinet" bits="14" ids="Upright,Cocktail" values="1,0"/>
+        <dip name="Reset on Check Error" bits="15" ids="No,Yes" values="1,0"/>
+    </switches>
+
+    <!-- Index 1: Config -->
+    <rom index="1">
+        <part>
+            94 00 00 00 00 00 02 40 FF FF 80 80 00 01 80 80
+            13 14 0B 0C 09 02 0A 0D 00 11 00 04 01 0E 06 03
+            00 00 00 00 00 00 05 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+        </part>
+    </rom>
+
+    <!-- Index 0: ROM -->
+    <rom index="0" md5="none" zip="espialu.zip|espial.zip">
+        <part crc="10f1da30" name="espial3.4f"/>
+        <part crc="d2adbe39" name="espial4.4h"/>
+        <part crc="baa60bc1" name="espial.6"/>
+        <part crc="6d7bbfc1" name="espial.5"/>
+        <part repeat="0x2000">00</part>
+        <part crc="1e5ec20b" name="espial1.4n"/>
+        <part crc="3431bb97" name="espial2.4r"/>
+        <part repeat="0x2000">00</part>
+        <part crc="de80fbc1" name="espial10.4e"/>
+        <part crc="48c258a0" name="espial9.4d"/>
+        <part repeat="0x2000">00</part>
+        <part crc="2f43036f" name="espial8.4b"/>
+        <part crc="ebfef046" name="espial7.4a"/>
+        <part repeat="0x1000">00</part>
+        <part crc="d12de557" name="mmi6301.1f"/>
+        <part crc="4c84fe70" name="mmi6301.1h"/>
+    </rom>
+
+    <!-- Index 3: Hiscore -->
+    <rom index="3" md5="none">
+        <part>
+            06 7A 40 00 00 FF 00 02 00 02 00 01 11 11 00 00
+            00 00 58 42 00 78 00 27
+        </part>
+    </rom>
+    <!-- Index 4: NVRAM -->
+    <rom index="4"></rom>
+    <nvram index="4" size="120"></nvram>
+
+    <remark>Espial (US?) (Orca / Thunderbolt)</remark>
+    <mratimestamp>20261211000000</mratimestamp>
+</misterromdescription>

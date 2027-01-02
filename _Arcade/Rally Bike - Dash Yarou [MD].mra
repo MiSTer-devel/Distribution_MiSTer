@@ -1,0 +1,88 @@
+<misterromdescription>
+    <name>Rally Bike / Dash Yarou</name>
+    <setname>rallybik</setname>
+    <rbf>Toaplan1</rbf>
+    <mameversion>0288</mameversion>
+    <year>1988</year>
+    <manufacturer>Toaplan / Taito Corporation</manufacturer>
+    <players>2</players>
+    <joystick>8-way</joystick>
+    <rotation>Vertical (CCW)</rotation>
+    <region>Europe</region>
+
+    <switches default="01,20,00">
+        <!-- DSWA -->
+        <dip name="Cabinet" bits="0" ids="Upright,Cocktail" values="1,0"/>
+        <dip name="Flip Screen" bits="1" ids="Off,On"/>
+        <dip name="Service Mode" bits="2" ids="Off,On"/>
+        <dip name="Demo Sounds" bits="3" ids="Off,On" values="1,0"/>
+        <dip name="Coin A (Europe)" bits="4,5" ids="4C/1C,3C/1C,2C/1C,1C/1C" values="3,2,1,0"/>
+        <dip name="Coin A (Other)" bits="4,5" ids="2C/1C,1C/1C,2C/3C,1C/2C" values="2,0,3,1"/>
+        <dip name="Coin B (Europe)" bits="6,7" ids="1C/2C,1C/3C,1C/4C,1C/6C"/>
+        <dip name="Coin B (Other)" bits="6,7" ids="2C/1C,1C/1C,2C/3C,1C/2C" values="2,0,3,1"/>
+        <!-- DSWB -->
+        <dip name="Difficulty" bits="8,9" ids="Easy,Normal,Hard,Very Hard" values="1,0,2,3"/>
+        <!-- bit 10 Unused: Unused in MAME 0.288, left out -->
+        <!-- bit 11 Unused: Unused in MAME 0.288, left out -->
+        <dip name="Region" bits="12,13" ids="Europe,USA,USA (Romstar),Japan" values="2,1,3,0"/>
+        <dip name="Dip Switch Display" bits="14" ids="Off,On"/>
+        <dip name="Allow Continue" bits="15" ids="No,Yes" values="1,0"/>
+    </switches>
+
+    <buttons names="Accelerator,Brake,-,-,Start,Coin,Pause,Slow Scroll,-,Save State" default="A,B,Start,Select,R,Y,L"/>
+
+    <rom index="1">
+        <part>07</part>
+    </rom>
+
+    <rom index="0" zip="rallybik.zip" md5="None">
+        <!-- maincpu - starts at 0x0 -->
+        <interleave output="16">
+            <part name="b45-02.rom" crc="383386d7" map="01"/>
+            <part name="b45-01.rom" crc="7602f6a7" map="10"/>
+        </interleave>
+        <part repeat="0x30000"> FF</part>
+        <interleave output="16">
+            <part name="b45-04.rom" crc="e9b005b1" map="01"/>
+            <part name="b45-03.rom" crc="555344ce" map="10"/>
+        </interleave>
+
+        <!-- gfx1 - starts at 0x80000 -->
+        <interleave output="32">
+            <part name="b45-09.bin" crc="1dc7b010" map="0001"/>
+            <part name="b45-08.bin" crc="fab661ba" map="0010"/>
+            <part name="b45-07.bin" crc="cd3748b4" map="0100"/>
+            <part name="b45-06.bin" crc="144b085c" map="1000"/>
+        </interleave>
+        <part repeat="0x80000"> FF</part>
+
+        <!-- scu - starts at 0x180000 -->
+        <part name="b45-11.rom" crc="0d56e8bb"/>
+        <part name="b45-10.rom" crc="dbb7c57e"/>
+        <part name="b45-12.rom" crc="cf5aae4e"/>
+        <part name="b45-13.rom" crc="1683b07c"/>
+        <part repeat="0x40000"> FF</part>
+
+        <part repeat="0x80000"> 00</part>
+
+        <!-- audiocpu - starts at 0x280000 -->
+        <part name="b45-05.rom" crc="10814601"/>
+
+        <!-- Total 0x284000 bytes - 2576 kBytes -->
+    </rom>
+
+    <rom index="3" md5="none">
+        <!-- high scores: MAME hiscore.dat 2836416, rallybik; header, then address, length, first, last per line -->
+        <part>
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 08 01 AC 03 24 00 40
+            00 08 05 3D 00 01 17 17
+            00 08 05 55 00 01 04 04
+            00 08 05 6D 00 01 00 00
+            00 08 05 85 00 01 00 00
+            00 08 05 9D 00 01 00 00
+            00 08 05 B5 00 01 00 00
+        </part>
+    </rom>
+    <nvram index="4" size="810"/>
+</misterromdescription>

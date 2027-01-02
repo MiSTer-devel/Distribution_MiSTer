@@ -1,0 +1,73 @@
+<misterromdescription>
+    <name>Qix</name>
+    <region>World</region>
+    <homebrew>no</homebrew>
+    <bootleg>no</bootleg>
+    <version></version>
+    <alternative></alternative>
+    <platform></platform>
+    <series>Qix</series>
+    <year>1981</year>
+    <manufacturer>Taito America Corporation</manufacturer>
+    <category>Puzzle</category>
+
+    <setname>qix</setname>
+    <parent>qix</parent>
+    <mameversion>0289</mameversion>
+    <rbf>Qix</rbf>
+    <about></about>
+
+    <resolution>15kHz</resolution>
+    <rotation>vertical (ccw)</rotation>
+    <flip>yes</flip>
+
+    <players>2 (alternating)</players>
+    <joystick>8-way</joystick>
+    <special_controls></special_controls>
+    <num_buttons>0</num_buttons>
+    <buttons names="Draw Fast,Draw Slow,Test Advance,-,Coin,Start 1P,Start 2P,Pause,-,-,-,-,Test Next Line,Test Slew Up,Test Slew Down" default="A,B,X,Select,Start,R,L"/>
+
+    <switches default="">
+
+    </switches>
+
+    <!-- Index 1: Config -->
+    <rom index="1">
+        <part>
+            00 10 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00
+        </part>
+    </rom>
+
+    <!-- Index 0: ROM -->
+    <rom index="0" md5="none" zip="qix.zip">
+        <part repeat="0x2000">00</part>
+        <part crc="aad35508" name="qq12_rev2.u12"/>
+        <part crc="46c13504" name="qq13_rev2.u13"/>
+        <part crc="5115e896" name="qq14_rev2.u14"/>
+        <part crc="ccd52a1b" name="qq15_rev2.u15"/>
+        <part crc="cd1c36ee" name="qq16_rev2.u16"/>
+        <part crc="1acb682d" name="qq17_rev2.u17"/>
+        <part crc="de77728b" name="qq18_rev2.u18"/>
+        <part crc="c0994776" name="qq19_rev2.u19"/>
+        <part repeat="0x2800">00</part>
+        <part crc="5b906a09" name="qq4_rev2.u4"/>
+        <part crc="254a3587" name="qq5_rev2.u5"/>
+        <part crc="ace30389" name="qq6_rev2.u6"/>
+        <part crc="8ebcfa7c" name="qq7_rev2.u7"/>
+        <part crc="b8a3c8f9" name="qq8_rev2.u8"/>
+        <part crc="26cbcd55" name="qq9_rev2.u9"/>
+        <part crc="568be942" name="qq10_rev2.u10"/>
+        <part repeat="0x2800">00</part>
+        <part crc="f3782bd0" name="qq27.u27"/>
+    </rom>
+
+    <!-- Index 4: NVRAM -->
+    <rom index="4"></rom>
+    <nvram index="4" size="1024"></nvram>
+
+    <remark>Qix (Rev 2) (Taito America Corporation)</remark>
+    <mratimestamp>20261030000000</mratimestamp>
+</misterromdescription>

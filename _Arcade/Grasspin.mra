@@ -1,0 +1,79 @@
+<misterromdescription>
+    <name>Grasspin</name>
+    <region>World</region>
+    <homebrew>no</homebrew>
+    <bootleg>no</bootleg>
+    <version></version>
+    <alternative></alternative>
+    <platform></platform>
+    <series>Grasspin</series>
+    <year>1983</year>
+    <manufacturer>Zilec Electronics / Jaleco</manufacturer>
+    <category>Maze</category>
+
+    <setname>grasspin</setname>
+    <parent>grasspin</parent>
+    <mameversion>0289</mameversion>
+    <rbf>BluePrint</rbf>
+    <about></about>
+
+    <resolution>15kHz</resolution>
+    <rotation>vertical (ccw)</rotation>
+    <flip>yes</flip>
+
+    <players>2 (alternating)</players>
+    <joystick>8-way</joystick>
+    <special_controls></special_controls>
+    <num_buttons>2</num_buttons>
+    <buttons names="Fire,Button 2,-,-,Coin,Start 1P,Start 2P,Pause,-,-,-" default="A,B,Select,Start,R,L"/>
+
+    <switches default="7F,9F">
+        <dip name="Coinage" bits="5,6" ids="2C/1C,2C/3C,1C/1C,1C/2C" values="0,2,3,1"/>
+        <dip name="Freeze" bits="7" ids="Off,On"/>
+        <dip name="Lives" bits="8,9" ids="2,3,4,5" values="0,3,2,1"/>
+        <dip name="Cabinet" bits="13" ids="Upright,Cocktail"/>
+        <dip name="Freeze" bits="14" ids="Off,On"/>
+    </switches>
+
+    <!-- Index 1: Config -->
+    <rom index="1">
+        <part>
+            01 10 00 00 00 00 7F 9F FF FF 80 80 00 01 80 80
+            11 13 06 05 03 04 01 02 12 14 0E 0D 0B 0C 09 0A
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+        </part>
+    </rom>
+
+    <!-- Index 0: ROM -->
+    <rom index="0" md5="none" zip="grasspin.zip">
+        <part crc="6fd50509" name="prom_1.4b"/>
+        <part crc="cd319007" name="jaleco-2.4c"/>
+        <part crc="ac73ccc2" name="jaleco-3.4d"/>
+        <part crc="41f6279d" name="jaleco-4.4f"/>
+        <part crc="d20aead9" name="jaleco-5.4h"/>
+        <part repeat="0x1000">00</part>
+        <part crc="bccca24c" name="jaleco-9.4p"/>
+        <part crc="9d6185ca" name="jaleco-8.3p"/>
+        <part crc="3a0765c6" name="jaleco-10.5p"/>
+        <part crc="cccfbeb4" name="jaleco-11.6p"/>
+        <part crc="615b3299" name="jaleco-12.7p"/>
+        <part crc="f58bf3b0" name="jaleco-6.4j"/>
+        <part repeat="0x1000">00</part>
+        <part crc="2d587653" name="jaleco-7.4l"/>
+    </rom>
+
+    <!-- Index 3: Hiscore -->
+    <rom index="3" md5="none">
+        <part>
+            00 48 30 00 00 FF 00 02 00 02 00 01 11 11 00 00
+            00 00 07 00 00 50 50 FD
+        </part>
+    </rom>
+    <!-- Index 4: NVRAM -->
+    <rom index="4"></rom>
+    <nvram index="4" size="80"></nvram>
+
+    <remark>Grasspin (Zilec Electronics / Jaleco)</remark>
+    <mratimestamp>20261030000000</mratimestamp>
+</misterromdescription>

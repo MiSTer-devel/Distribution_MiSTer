@@ -1,0 +1,49 @@
+<misterromdescription>
+    <name>Snow Bros. 2 - With New Elves / Otenki Paradise (Hanafram)</name>
+    <setname>snowbro2</setname>
+    <rbf>Toaplan2</rbf>
+    <mameversion>0288</mameversion>
+    <year>1994</year>
+    <manufacturer>Hanafram</manufacturer>
+    <players>4</players>
+    <joystick>8-way</joystick>
+    <rotation>Horizontal</rotation>
+    <region>Europe</region>
+
+    <buttons names="Shot,Jump,-,Start,Coin,Pause,-,-,-,Savestates,Service,Test" default="A,B,Start,Select,R,L,,"/>
+    <switches default="00,00,00,08">
+        <dip name="Continue Price" bits="0" ids="Normal,Discount" values="0,1"/>
+        <dip name="Flip Screen" bits="1" ids="Off,On" values="0,1"/>
+        <dip name="Service Mode" bits="2" ids="Off,On" values="0,1"/>
+        <dip name="Demo Sounds" bits="3" ids="Off,On" values="1,0"/>
+        <dip name="Coin A (Europe)" bits="4,5" ids="4C/1C,3C/1C,2C/1C,1C/1C" values="3,2,1,0"/>
+        <dip name="Coin A (Other)" bits="4,5" ids="2C/1C,1C/1C,2C/3C,1C/2C" values="2,0,3,1"/>
+        <dip name="Coin B (Europe)" bits="6,7" ids="1C/2C,1C/3C,1C/4C,1C/6C" values="0,1,2,3"/>
+        <dip name="Coin B (Other)" bits="6,7" ids="2C/1C,1C/1C,2C/3C,1C/2C" values="2,0,3,1"/>
+        <dip name="Difficulty" bits="8,9" ids="Easy,Normal,Hard,Very Hard" values="1,0,2,3"/>
+        <dip name="Bonus Life" bits="10,11" ids="None,200k only,100k only,100k/500k" values="3,2,0,1"/>
+        <dip name="Lives" bits="12,13" ids="1,2,3,4" values="3,2,0,1"/>
+        <dip name="Invulnerability (Cheat)" bits="14" ids="Off,On" values="0,1"/>
+        <dip name="Maximum Players" bits="15" ids="2,4" values="1,0"/>
+        <dip name="Region" bits="26,28" ids="Europe,USA,Japan,Korea,Hong Kong,Taiwan,Southeast Asia" values="2,1,0,3,4,5,6"/>
+        <dip name="Show Rights Reserved" bits="29" ids="No,Yes" values="0,1"/>
+    </switches>
+
+    <rom index="1">
+        <part>01 00</part>
+    </rom>
+    <rom index="5">
+        <part>01 01 01 00 c2 cc 5a ac 00 a0 00 28 00 45</part>
+    </rom>
+    <nvram index="2" size="48"/>
+    <rom index="0" zip="snowbro2.zip">
+        <interleave output="16">
+            <part name="pro-4" crc="4c7ee341" map="12"/>
+        </interleave>
+        <part name="rom2-l" crc="e9d366a9"/>
+        <part name="rom2-h" crc="9aab7a62"/>
+        <part name="rom3-l" crc="eb06e332"/>
+        <part name="rom3-h" crc="df4a952a"/>
+        <part name="rom4" crc="638f341e"/>
+    </rom>
+</misterromdescription>

@@ -1,0 +1,88 @@
+<misterromdescription>
+    <name>Zero Wing (2P Set)</name>
+    <setname>zerowing</setname>
+    <rbf>Toaplan1</rbf>
+    <mameversion>0288</mameversion>
+    <year>1989</year>
+    <manufacturer>Toaplan</manufacturer>
+    <players>2</players>
+    <joystick>8-way</joystick>
+    <rotation>Horizontal</rotation>
+    <region>USA</region>
+
+    <switches default="00,00,00">
+        <!-- DSWA -->
+        <!-- bit 0 Unused: Unused in MAME 0.288, left out -->
+        <dip name="Flip Screen" bits="1" ids="Off,On"/>
+        <dip name="Service Mode" bits="2" ids="Off,On"/>
+        <dip name="Demo Sounds" bits="3" ids="Off,On" values="1,0"/>
+        <dip name="Coin A (Europe)" bits="4,5" ids="4C/1C,3C/1C,2C/1C,1C/1C" values="3,2,1,0"/>
+        <dip name="Coin A (Other)" bits="4,5" ids="2C/1C,1C/1C,2C/3C,1C/2C" values="2,0,3,1"/>
+        <dip name="Coin B (Europe)" bits="6,7" ids="1C/2C,1C/3C,1C/4C,1C/6C"/>
+        <dip name="Coin B (Other)" bits="6,7" ids="2C/1C,1C/1C,2C/3C,1C/2C" values="2,0,3,1"/>
+        <!-- DSWB -->
+        <dip name="Difficulty" bits="8,9" ids="Easy,Normal,Hard,Very Hard" values="1,0,2,3"/>
+        <dip name="Bonus Life" bits="10,11" ids="200k 700k 500k+,500k 1.5M 1M+,500k Only,None"/>
+        <dip name="Lives" bits="12,13" ids="2,3,4,5" values="3,0,2,1"/>
+        <dip name="Invulnerability" bits="14" ids="Off,On"/>
+        <!-- bit 15 Unused: Unused in MAME 0.288, left out -->
+        <!-- TJUMP -->
+        <!-- bit 16 Unused: Unused in MAME 0.288, left out -->
+        <dip name="Region" bits="17" ids="USA,Europe"/>
+        <!-- bit 18 Unused: Unused in MAME 0.288, left out -->
+        <!-- bit 19 Unused: Unused in MAME 0.288, left out -->
+    </switches>
+
+    <buttons names="Shot,Prisoner Beam,-,-,Start,Coin,Pause,Slow Scroll,-,Save State" default="A,B,Start,Select,R,Y,L"/>
+
+    <rom index="1">
+        <part>00</part>
+    </rom>
+
+    <rom index="0" zip="zerowing.zip" md5="None">
+        <!-- maincpu - starts at 0x0 -->
+        <interleave output="16">
+            <part name="o15-11ii.bin" crc="e697ecb9" map="01"/>
+            <part name="o15-12ii.bin" crc="b29ee3ad" map="10"/>
+        </interleave>
+        <part repeat="0x30000"> FF</part>
+        <interleave output="16">
+            <part name="o15-09.rom" crc="13764e95" map="01"/>
+            <part name="o15-10.rom" crc="351ba71a" map="10"/>
+        </interleave>
+
+        <!-- gfx1 - starts at 0x80000 -->
+        <interleave output="32">
+            <part name="o15-05.rom" crc="4e5dd246" map="0001"/>
+            <part name="o15-06.rom" crc="c8c6d428" map="0010"/>
+            <part name="o15-07.rom" crc="efc40e99" map="0100"/>
+            <part name="o15-08.rom" crc="1b019eab" map="1000"/>
+        </interleave>
+        <part repeat="0x80000"> FF</part>
+
+        <!-- gfx2 - starts at 0x180000 -->
+        <interleave output="32">
+            <part name="o15-03.rom" crc="7f245fd3" map="0001"/>
+            <part name="o15-04.rom" crc="0b1a1289" map="0010"/>
+            <part name="o15-01.rom" crc="70570e43" map="0100"/>
+            <part name="o15-02.rom" crc="724b487f" map="1000"/>
+        </interleave>
+
+        <part repeat="0x80000"> 00</part>
+
+        <!-- audiocpu - starts at 0x280000 -->
+        <part name="o15-13.rom" crc="e7b72383"/>
+
+        <!-- Total 0x288000 bytes - 2592 kBytes -->
+    </rom>
+
+    <rom index="3" md5="none">
+        <!-- high scores: MAME hiscore.dat 2836416, zerowing; header, then address, length, first, last per line -->
+        <part>
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 08 1A 1E 00 68 00 10
+            00 08 1A 20 00 01 50 50
+        </part>
+    </rom>
+    <nvram index="4" size="105"/>
+</misterromdescription>
